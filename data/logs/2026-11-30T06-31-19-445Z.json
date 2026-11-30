@@ -1,0 +1,232 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-11-30T06:31:19.445Z",
+  "day": "2026-11-30",
+  "seconds": 65,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 2
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 0
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 0
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0,
+      "error": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 1
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0,
+      "error": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Salesforce Pricing 2026: Every Cloud, Edition and Add-On",
+      "url": "https://dev.to/billionverify/salesforce-pricing-2026-every-cloud-edition-and-add-on-2j0",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Fixing data in a before-save flow instead of blocking users with Validation Rules",
+      "url": "https://dev.to/juanma_garrido_1974/stop-blocking-users-fix-salesforce-data-in-a-before-save-flow-instead-of-a-validation-rule-ja2",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Stop Blocking Users: Fix Salesforce Data in a Before-Save Flow Instead of a Validation Rule"
+    },
+    {
+      "title": "Use a Custom Object and Screen Flow to find breaks before automating with AI",
+      "url": "https://dev.to/juanma_garrido_1974/before-an-ai-agent-automates-a-salesforce-process-let-the-team-flag-what-breaks-2h1n",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Before an AI Agent Automates a Salesforce Process, Let the Team Flag What Breaks"
+    },
+    {
+      "title": "Where the Metadata API deployment result keeps its errors and coverage warnings",
+      "url": "https://dev.to/diffbridge/salesforce-deployment-failed-with-no-errors-where-the-result-keeps-them-1af5",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Salesforce deployment failed with no errors? Where the result keeps them"
+    },
+    {
+      "title": "Salesforce Data Archiving: Keeping Your Org Fast Without Losing History",
+      "url": "https://dev.to/rohanmehta/salesforce-data-archiving-keeping-your-org-fast-without-losing-history-3lc3",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Seven building blocks of an enterprise AI agent architecture",
+      "url": "https://salesforcecodex.com/salesforce/enterprise-ai-agent-architecture/",
+      "source": "SalesforceCodex",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-11-29 for a quieter day, and printed today"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Fixing Data in a before-save Flow instead of blocking users with Validation Rules",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Use a Custom Object and Screen Flow to find breaks before automating with AI",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Where the Metadata API deployment result keeps its errors and coverage warnings",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 6,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 27444,
+        "output": 5564
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-11-30T06:32:24.127Z"
+}

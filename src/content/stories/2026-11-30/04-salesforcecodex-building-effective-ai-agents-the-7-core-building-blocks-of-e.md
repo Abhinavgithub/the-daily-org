@@ -4,7 +4,7 @@ original_title: "Building Effective AI Agents: The 7 Core Building Blocks of Ent
 url: https://salesforcecodex.com/salesforce/enterprise-ai-agent-architecture/
 source: SalesforceCodex
 source_type: community
-date: 2026-11-29
+date: 2026-11-30
 section: agentforce-and-ai
 personas:
   - architect
@@ -40,6 +40,7 @@ figure:
     - gear
     - chart
 image: https://res.cloudinary.com/duws9yaa5/image/upload/v1795852520/enterprise-ai-agent-architecture-SalesforceCodex_aznmo2.webp
+held_from: 2026-11-29
 ---
 
 The article argues that an AI agent for business is more than a language model with a good prompt. It contrasts a traditional chatbot, which explains policies and hands off to a person, with an agent that can read a booking, evaluate alternatives, calculate charges, execute an approved change through APIs and verify the result. The author frames agents as engineered enterprise systems that must run reliably, securely and within existing processes.
