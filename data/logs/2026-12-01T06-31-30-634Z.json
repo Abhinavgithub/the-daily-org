@@ -1,0 +1,321 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-01T06:31:30.634Z",
+  "day": "2026-12-01",
+  "seconds": 86,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 2
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 2
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 5
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 5
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 1
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 1
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Building Trust at Scale: An Account Executive’s Journey in Public Sector Banking",
+      "url": "https://www.salesforce.com/blog/building-trust-at-scale-an-account-executives-journey-in-public-sector-banking/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Translating Military Service Into Success at Salesforce",
+      "url": "https://www.salesforce.com/blog/translating-military-service-into-success-at-salesforce/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Meet Piper, the Go-To-Market Agent That Works Around the Clock",
+      "url": "https://www.salesforce.com/blog/piper-go-to-market-agent/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Overriding Agentforce safety classifications with named Agent Script subagents",
+      "url": "https://www.infallibletechie.com/2026/11/salesforce-agentforce-safety-classifications-override-guide.html",
+      "source": "InfallibleTechie",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Salesforce Agentforce Safety Classifications: Override Guide"
+    },
+    {
+      "title": "Headless360 uses MCP to set up Field Service through conversation",
+      "url": "https://www.salesforce.com/blog/field-service-headless-setup/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Field Service Setup In a Single Conversation: Shorten Your Time to Innovation with Headless360"
+    },
+    {
+      "title": "Counting closed Cases in Service Cloud before agreeing to per-resolution pricing",
+      "url": "https://dev.to/juanma_garrido_1974/how-to-count-resolved-cases-in-salesforce-before-you-agree-to-pay-per-resolution-26eg",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: How to Count Resolved Cases in Salesforce before You Agree to Pay per Resolution"
+    },
+    {
+      "title": "How MCP differs from Salesforce APIs and when each fits",
+      "url": "https://salesforcetime.com/2026/11/30/mcp-vs-api-what-is-the-difference-and-why-does-it-matter-for-salesforce/",
+      "source": "Salesforce Time",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: MCP vs. API: What is the Difference and Why Does It Matter for Salesforce?"
+    },
+    {
+      "title": "What Happens to Salesforce If RSA-2048 Encryption Has Been Cracked?",
+      "url": "https://www.salesforceben.com/what-happens-to-salesforce-if-rsa-2048-encryption-has-been-cracked/",
+      "source": "Salesforce Ben",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Using Plauti to find, merge and prevent duplicate records in Salesforce",
+      "url": "https://www.salesforceben.com/how-to-find-merge-and-prevent-duplicates-in-your-salesforce-org/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Developer survey shows Claude Code overtaking Copilot as technical debt persists",
+      "url": "https://www.salesforceben.com/state-of-salesforce-development-claude-code-overtook-copilot-tech-debt-didnt-budge/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "How Startups Can Reduce Churn with Smarter Renewal Management",
+      "url": "https://www.salesforce.com/blog/small-business/renewal-management-for-startups/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce plugins bring trusted data and AWS agents into Quick, Slack and Kiro",
+      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+      "source": "Salesforce News",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
+      "url": "https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/",
+      "source": "Salesforce News",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Will Salesforce’s Q3 Earnings Put Faith Back Into the AI Ecosystem?",
+      "url": "https://www.salesforceben.com/will-salesforces-q3-earnings-put-faith-back-into-the-ai-ecosystem/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce Sandbox Strategy: Choosing the Right Sandbox Type for Every Change",
+      "url": "https://dev.to/rohanmehta/salesforce-sandbox-strategy-choosing-the-right-sandbox-type-for-every-change-4mni",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "5 Steps to Make Your Salesforce Agents Examiner-Ready Before 2027",
+      "url": "https://www.salesforceben.com/5-steps-to-make-your-salesforce-agents-examiner-ready-before-2027/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Overriding Agentforce safety classifications with named Agent Script subagents",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Headless360 uses MCP to set up Field Service through conversation",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Counting closed Cases in Service Cloud before agreeing to per-resolution pricing",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "How MCP differs from Salesforce APIs and when each fits",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Using plauti to find, Merge and prevent Duplicate records in Salesforce",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Developer Survey shows Claude Code overtaking Copilot as technical debt persists",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Salesforce plugins bring trusted Data and AWS agents into Quick, Slack and Kiro",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 14,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 77017,
+        "output": 15172
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-01T06:32:57.049Z"
+}
