@@ -4,7 +4,7 @@ original_title: The Salesforce 15 18 Digit ID Conversion, Done Right (Excel Form
 url: https://dev.to/nikhar_minds/the-salesforce-15-18-digit-id-conversion-done-right-excel-formula-included-24o5
 source: dev.to
 source_type: community
-date: 2026-11-29
+date: 2026-12-02
 section: apex-and-platform
 personas:
   - developer
@@ -33,6 +33,7 @@ figure:
     - Sum the bit values to get 0 to 31
     - Map the value onto A-Z and 0-5
 image: https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fepq5e18ihe5sjv50zclj.png
+held_from: 2026-11-29
 ---
 
 Salesforce record IDs come in a 15-character case-sensitive form and an 18-character form. The 15-character ID causes problems in Excel and most SQL databases, which are not case-sensitive, so VLOOKUP can silently merge records whose IDs differ only in letter case. The 18-character form appends three check characters derived from the case pattern, which makes the ID safe in case-insensitive systems.

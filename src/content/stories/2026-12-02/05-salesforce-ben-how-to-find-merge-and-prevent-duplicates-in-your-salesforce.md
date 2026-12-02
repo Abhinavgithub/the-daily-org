@@ -4,7 +4,7 @@ original_title: How to Find, Merge, and Prevent Duplicates in Your Salesforce Or
 url: https://www.salesforceben.com/how-to-find-merge-and-prevent-duplicates-in-your-salesforce-org/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-01
+date: 2026-12-02
 section: flow-and-admin
 personas:
   - admin
@@ -39,6 +39,7 @@ figure:
     - people
     - shield
 image: https://www.salesforceben.com/wp-content/uploads/2026/11/plautinov26_1.webp
+held_from: 2026-12-01
 ---
 
 Salesforce's built-in Duplicate Rules cover only part of what organizations need for duplicate management. Plauti's managed package aims to fill the gaps by handling deduplication, merging and restoring records, with AI assistance layered on top. The article presents it as one of the phases of a wider data quality lifecycle covering monitoring, cleaning, prevention and action.
