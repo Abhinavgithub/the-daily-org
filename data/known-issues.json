@@ -16813,7 +16813,8 @@
   },
   "affected": {
    "2026-11-16": 0,
-   "2026-11-17": 1
+   "2026-11-17": 1,
+   "2026-12-02": 2
   }
  },
  "KI-77844": {
@@ -21187,9 +21188,10 @@
   "cloud": "Tableau",
   "created": "2026-05-06",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-11-20",
+  "lastSeen": "2026-12-02",
   "status": {
-   "2026-11-20": "Solution in Progress"
+   "2026-11-20": "Solution in Progress",
+   "2026-12-02": "Solution Scheduled"
   },
   "affected": {
    "2026-11-20": 0
@@ -26450,9 +26452,10 @@
   "cloud": "Tableau",
   "created": "2026-10-14",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-26",
+  "lastSeen": "2026-12-02",
   "status": {
-   "2026-11-26": "Solution in Progress"
+   "2026-11-26": "Solution in Progress",
+   "2026-12-02": "Working as Expected"
   },
   "affected": {
    "2026-11-26": 1
@@ -28233,7 +28236,8 @@
   "firstSeen": "2026-12-01",
   "lastSeen": "2026-12-02",
   "status": {
-   "2026-12-01": "Solution in Progress"
+   "2026-12-01": "Solution in Progress",
+   "2026-12-02": "Solution Scheduled"
   },
   "affected": {
    "2026-12-01": 0
@@ -28353,7 +28357,8 @@
   "firstSeen": "2026-12-01",
   "lastSeen": "2026-12-02",
   "status": {
-   "2026-12-01": "Solution in Progress"
+   "2026-12-01": "Solution in Progress",
+   "2026-12-02": "Solution Scheduled"
   },
   "affected": {
    "2026-12-01": 1
@@ -29244,7 +29249,7 @@
   "firstSeen": "2026-12-02",
   "lastSeen": "2026-12-02",
   "status": {
-   "2026-12-02": "Solution in Progress"
+   "2026-12-02": "Solution Scheduled"
   },
   "affected": {
    "2026-12-02": 0
@@ -30073,6 +30078,36 @@
   },
   "affected": {
    "2026-12-02": 2
+  }
+ },
+ "KI-75290": {
+  "key": "a02g7000009LkM1AAK",
+  "subject": "GovCloud in Exchange metrics are unavailable in Exchange UI due to TLS handshake failure (EMS not enabled)",
+  "product": "Exchange",
+  "cloud": "MuleSoft",
+  "created": "2026-09-11",
+  "firstSeen": "2026-12-02",
+  "lastSeen": "2026-12-02",
+  "status": {
+   "2026-12-02": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-02": 0
+  }
+ },
+ "KI-67923": {
+  "key": "a02Ka00000mQc9fIAC",
+  "subject": "Incorrect XML root element generated when multiple data types are defined for application/xml in RAML",
+  "product": "API Designer",
+  "cloud": "MuleSoft",
+  "created": "2026-01-28",
+  "firstSeen": "2026-12-02",
+  "lastSeen": "2026-12-02",
+  "status": {
+   "2026-12-02": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-02": 1
   }
  }
 }
