@@ -1,0 +1,444 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-03T06:31:29.577Z",
+  "day": "2026-12-03",
+  "seconds": 155,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 2
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 2
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 1
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 2
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 9
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 9
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 5
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+      "url": "https://www.salesforce.com/blog/agents-work-with-sf-cost/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Contentful from Salesforce is Recognized as a Leader: 2026 Gartner Magic Quadrant for Digital Experience Platforms",
+      "url": "https://www.salesforce.com/blog/contentful-from-salesforce-is-recognized-as-a-leader-2026-gartner-magic-quadrant-for-digital-experience-platforms/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "10 Ecommerce Holiday Shopping Strategies For Mom and Pop Shops",
+      "url": "https://www.salesforce.com/blog/small-business/ecommerce-holiday-shopping-strategies/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Choosing a Salesforce Suite for a Small Team: Free, Starter, or Pro",
+      "url": "https://dev.to/ashapurasoftechinc/choosing-a-salesforce-suite-for-a-small-team-free-starter-or-pro-2ob",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce plugin for ChatGPT brings CRM records into chat in beta",
+      "url": "https://dev.to/rohan_techofficial_81a0f/salesforce-and-openai-launch-chatgptforce-inside-chatgpt-54k",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Salesforce and OpenAI Launch ChatGPTforce Inside ChatGPT"
+    },
+    {
+      "title": "Reviewing a MeshMesh Maestro design shows where architects still add value",
+      "url": "https://salesforcedevops.net/index.php/2026/12/02/salesforce-meshmesh-maestro/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Just Moved Your CRM Into ChatGPT — Meet ChatGPTforce",
+      "url": "https://dev.to/paullovelace/salesforce-just-moved-your-crm-into-chatgpt-meet-chatgptforce-1n85",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "the same story as \"Salesforce plugin for ChatGPT brings CRM records into chat in beta\", found by its headline; printed as a line under it"
+    },
+    {
+      "title": "Partners bring Salesforce context and governed actions into AI tools through MCP",
+      "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 6,
+      "reason": "the same story as \"Salesforce sets out how agents connect, identify themselves and are priced\", which scored higher; printed as a line under it"
+    },
+    {
+      "title": "Code Is Cheap. Context Is Priceless.",
+      "url": "https://www.salesforce.com/blog/code-is-cheap-context-is-priceless/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "ChatGPTforce: The AI you love. The CRM you trust.",
+      "url": "https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/",
+      "source": "Salesforce News",
+      "outcome": "published",
+      "score": 7,
+      "reason": "the same story as \"Salesforce plugin for ChatGPT brings CRM records into chat in beta\"; printed as a line under it"
+    },
+    {
+      "title": "Salesforce sets out how agents connect, identify themselves and are priced",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "source": "Salesforce News",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: How Agents Will Work with Salesforce, and What It Will Cost"
+    },
+    {
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Quarterly Highlights: FY27 Q3 Product Releases and Corporate Announcements",
+      "url": "https://www.salesforce.com/news/stories/fy27-q3-highlights/",
+      "source": "Salesforce News",
+      "outcome": "published",
+      "score": 6,
+      "reason": "the same story as \"Salesforce sets out how agents connect, identify themselves and are priced\"; printed as a line under it"
+    },
+    {
+      "title": "Data 360 masks sensitive values in free text at query time",
+      "url": "https://www.salesforce.com/blog/unstructured-data-masking/",
+      "source": "Salesforce Architects",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Hiding in Plain Text: How Data 360 Protects Sensitive Information"
+    },
+    {
+      "title": "Before exposing Salesforce through MCP, review the REST API beneath it",
+      "url": "https://dev.to/juanma_garrido_1974/before-you-put-an-mcp-server-in-front-of-salesforce-check-the-api-underneath-5ehh",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Connecting Claude or ChatGPT to Salesforce while keeping control of data",
+      "url": "https://www.salesforceben.com/how-to-connect-claude-or-chatgpt-to-salesforce-without-losing-control-of-your-data/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Eighteen practical habits for Salesforce admins that outlast any release",
+      "url": "https://www.salesforceben.com/18-salesforce-admin-best-practices-that-never-go-out-of-style/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Launches AIforce Cert Two Months After SIforce Rename",
+      "url": "https://www.salesforceben.com/salesforce-launches-aiforce-cert-two-months-after-siforce-rename/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "the same story as \"Eighteen practical habits for Salesforce admins that outlast any release\"; printed as a line under it"
+    },
+    {
+      "title": "Salesforce expires idle OAuth refresh tokens after 30 days",
+      "url": "https://www.salesforceben.com/salesforces-30-day-token-limit-are-your-integrations-at-risk/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Salesforce’s 30-Day Token Limit: Are Your Integrations at Risk?"
+    },
+    {
+      "title": "Why AI Agent Bans Should Worry Salesforce",
+      "url": "https://www.salesforceben.com/why-ai-agent-bans-should-worry-salesforce/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce CLI 2.161.15: REST body handling fix and new metadata types",
+      "url": "https://github.com/forcedotcom/cli/blob/main/releasenotes/README.md?v=2.161.15#216115-december-2-2026-stable-rc",
+      "source": "Salesforce CLI",
+      "outcome": "published",
+      "score": 4,
+      "reason": "printed in the Bulletin; every release of a tool is"
+    },
+    {
+      "title": "Salesforce CLI 2.160.6 release notes",
+      "url": "https://github.com/forcedotcom/cli/blob/main/releasenotes/README.md?v=2.160.6#21606-december-2-2026-stable",
+      "source": "Salesforce CLI",
+      "outcome": "published",
+      "score": 4,
+      "reason": "printed in the Bulletin; every release of a tool is"
+    },
+    {
+      "title": "Salesforce Change Sets: Moving Metadata Between Orgs Without Breaking Production",
+      "url": "https://dev.to/rohanmehta/salesforce-change-sets-moving-metadata-between-orgs-without-breaking-production-51ib",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "A Developer's Checklist for Evaluating B2B Email Marketing Software published: false",
+      "url": "https://dev.to/sivadevaki121212/a-developers-checklist-for-evaluating-b2b-email-marketing-softwarepublished-false-4mae",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Making Salesforce upserts idempotent from a Node.js worker",
+      "url": "https://dev.to/sanya_mittal_a509a2c50a2d/how-to-build-idempotent-salesforce-upserts-in-nodejs-3kn1",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Operationalizing SLOs with AI: Service Degradation Detection in Under 5 Minutes",
+      "url": "https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/",
+      "source": "Salesforce Engineering",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Salesforce disables Dock Connected App after OAuth token exposure",
+      "url": "https://status.salesforce.com/generalmessages/20000282",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "Agentforce outage on six instances resolved after routing change",
+      "url": "https://status.salesforce.com/incidents/20004616",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 5,
+      "reason": "printed in the Bulletin as an alert (incident), whatever its score"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce disables Dock Connected App after OAuth token exposure",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Agentforce outage on six instances resolved after routing change",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce plugin for ChatGPT brings CRM records into chat in beta",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Reviewing a MeshMesh maestro design shows where architects still add value",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Salesforce sets out how agents connect, identify themselves and are priced",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Data 360 masks sensitive values in Free Text at query time",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Before exposing Salesforce through MCP, review the REST API beneath it",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Connecting Claude or ChatGPT to Salesforce while keeping control of data",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Eighteen practical habits for Salesforce admins that outlast any release",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce expires idle OAuth refresh tokens after 30 days",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Making Salesforce upserts idempotent from a Node.js worker",
+      "outcome": "kept",
+      "reason": "headline: \"node\" was removed; summary: \"node\" was removed"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Salesforce sets out how agents connect, identify themselves and are priced",
+      "outcome": "drawn",
+      "kind": "timeline"
+    }
+  ],
+  "model": {
+    "calls": 30,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 146957,
+        "output": 27377
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-03T06:34:04.277Z"
+}
