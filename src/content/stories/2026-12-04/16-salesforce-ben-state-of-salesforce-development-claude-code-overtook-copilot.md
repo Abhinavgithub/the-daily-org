@@ -4,7 +4,7 @@ original_title: "State of Salesforce Development: Claude Code Overtook Copilot, 
 url: https://www.salesforceben.com/state-of-salesforce-development-claude-code-overtook-copilot-tech-debt-didnt-budge/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-01
+date: 2026-12-04
 section: career-and-certs
 personas:
   - developer
@@ -40,6 +40,7 @@ figure:
     - code
     - warning
 image: https://www.salesforceben.com/wp-content/uploads/2026/11/AI-in-Role-1.webp
+held_from: 2026-12-01
 ---
 
 The 2026 Salesforce Ben Developer Survey finds that 69% of developers now use AI tools daily or regularly, up from 49% in 2025. Claude is used by 63% of respondents for general work, ahead of ChatGPT at 59%, and Claude Code has risen from 17% to 55% adoption while GitHub Copilot fell from 37% to 26%. Employers fully paying for AI licenses rose to 53%, although only 51% say their employer gives clear guidance on AI use.

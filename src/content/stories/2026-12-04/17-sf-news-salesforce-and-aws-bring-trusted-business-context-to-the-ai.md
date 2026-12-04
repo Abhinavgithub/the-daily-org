@@ -4,7 +4,7 @@ original_title: Salesforce and AWS Bring Trusted Business Context to the AI tool
 url: https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/
 source: Salesforce News
 source_type: official
-date: 2026-12-01
+date: 2026-12-04
 section: integration
 personas:
   - developer
@@ -32,6 +32,7 @@ figure:
     - Kiro writes the code changes in Slack Code
     - Engineering manager approves the release
 image: https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/11/824_1126_T19_Informatica-Expands-Collaboration-with-AWS-to-Accelerate-Enterprise-AI-Workflows_b_v1_111726.jpg?w=1024
+held_from: 2026-12-01
 ---
 
 Salesforce and Amazon Web Services announced at re:Invent that they are connecting Salesforce data and actions to the AI tools teams already use. The aim is to reduce the manual copying of information between systems, which adds cost, delay and risk, and to give AI agents the trusted data and business context they need to act.

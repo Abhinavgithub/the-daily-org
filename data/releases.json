@@ -5,6 +5,11 @@
     "stages": [
       {
         "place": "sandboxes",
+        "from": "2027-01-09",
+        "to": "2027-01-09"
+      },
+      {
+        "place": "production",
         "from": "2027-02-06",
         "to": "2027-02-06"
       },
