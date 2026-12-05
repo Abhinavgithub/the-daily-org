@@ -4,7 +4,7 @@ original_title: How to Connect Claude or ChatGPT to Salesforce Without Losing Co
 url: https://www.salesforceben.com/how-to-connect-claude-or-chatgpt-to-salesforce-without-losing-control-of-your-data/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-03
+date: 2026-12-05
 section: agentforce-and-ai
 personas:
   - admin
@@ -33,6 +33,8 @@ figure:
     - Add Slack, Sheets or calendar the same way
     - Add server URL as connector and approve
     - Test read-only, then write on a sandbox
+held_from: 2026-12-03
+figure_image: /figures/2026-12-05/04-salesforce-ben-how-to-connect-claude-or-chatgpt-to-salesforce-without-losin.png
 ---
 
 Assistants such as Claude and ChatGPT can now read and update Salesforce records directly through the Model Context Protocol (MCP), removing the manual copy-and-paste step. The article argues that the governance questions of how much an assistant may do, as whom, and across which systems matter more than the setup itself. It notes that 58% of admins in SF Ben's Admin Survey 2026 reported serious concerns about AI and security.

@@ -4,7 +4,7 @@ original_title: Before You Put an MCP Server in Front of Salesforce, Check the A
 url: https://dev.to/juanma_garrido_1974/before-you-put-an-mcp-server-in-front-of-salesforce-check-the-api-underneath-5ehh
 source: dev.to
 source_type: community
-date: 2026-12-03
+date: 2026-12-05
 section: architecture
 personas:
   - architect
@@ -25,6 +25,20 @@ depth_score: 7
 novelty_score: 5
 utility_score: 8
 model: anthropic/claude-haiku-5.5
+held_from: 2026-12-03
+figure:
+  kind: steps
+  caption: The three checks to make on the REST API before exposing Salesforce through MCP
+  steps:
+    - Choose the integration user the server runs as
+    - Measure API calls each tool will consume
+    - Narrow each tool to the input it needs
+    - Start with read-only tools, add writes later
+  icons:
+    - person
+    - chart
+    - code
+    - shield
 ---
 
 An MCP server that talks to Salesforce is usually a thin layer over the same REST API that integrations have used for years. The model calls a tool, and the server turns that call into a GET or POST against the services/data path. MCP standardizes how AI applications discover and use external tools, while the APIs remain the interface that does the work, so the decisions that matter most are made at the API layer.
