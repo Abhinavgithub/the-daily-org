@@ -4,7 +4,7 @@ original_title: 18 Salesforce Admin Best Practices That Never Go Out of Style
 url: https://www.salesforceben.com/18-salesforce-admin-best-practices-that-never-go-out-of-style/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-03
+date: 2026-12-06
 section: flow-and-admin
 personas:
   - admin
@@ -30,6 +30,7 @@ also:
   - title: Salesforce Launches AIforce Cert Two Months After SIforce Rename
     url: https://www.salesforceben.com/salesforce-launches-aiforce-cert-two-months-after-siforce-rename/
     source: Salesforce Ben
+held_from: 2026-12-03
 ---
 
 The article gathers eighteen admin practices that go beyond what Trailhead and certification typically cover, drawing on a Salesforce subreddit discussion. Early tips cover including the Record ID in exported reports, with a CASESAFEID Formula Field for objects where reports are re-imported, and giving Flows and every Flow element meaningful descriptions so future admins can follow the logic. It also recommends asking what problem a stakeholder is trying to solve before building their requested fix, and documenting why a configuration exists, not only what it does.

@@ -1,0 +1,268 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-06T06:31:27.332Z",
+  "day": "2026-12-06",
+  "seconds": 70,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 4
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 2
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 4
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 1
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 11
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "HubSpot vs Salesforce: Pricing, Free Plan and CRM Compared",
+      "url": "https://dev.to/billionverify/hubspot-vs-salesforce-pricing-free-plan-and-crm-compared-597m",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Recording a named human reviewer for every AI-drafted Salesforce record",
+      "url": "https://dev.to/juanma_garrido_1974/keep-a-persons-name-on-every-ai-drafted-decision-in-salesforce-4mpa",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Keep a Person's Name on Every AI-Drafted Decision in Salesforce"
+    },
+    {
+      "title": "Choosing between Salesforce Connect, MuleSoft and Zero Copy for external data",
+      "url": "https://dev.to/niranjan_potter/salesforce-connect-odata-graphql-sql-vs-mulesoft-for-external-systems-23b3",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Salesforce Connect (OData, GraphQL, SQL) vs. MuleSoft for External Systems"
+    },
+    {
+      "title": "Launching the native Change Owner panel from an LWC via an Aura host",
+      "url": "https://dev.to/universaldatagrid/opening-salesforces-native-change-owner-panel-from-an-lwc-on-desktop-and-mobile-m3e",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Opening Salesforce's native Change Owner panel from an LWC, on desktop and mobile"
+    },
+    {
+      "title": "Salesforce REST API: Querying and Updating Records From Outside Salesforce",
+      "url": "https://dev.to/rohanmehta/salesforce-rest-api-querying-and-updating-records-from-outside-salesforce-1g05",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 4,
+      "reason": "scored 4, the threshold is 6"
+    },
+    {
+      "title": "CRM & RevOps: One Integration, Nine Playbooks, and a Tagline Problem",
+      "url": "https://dev.to/skill123/crm-revops-one-integration-nine-playbooks-and-a-tagline-problem-4nak",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Making Salesforce upserts idempotent from a Node.js worker",
+      "url": "https://dev.to/sanya_mittal_a509a2c50a2d/how-to-build-idempotent-salesforce-upserts-in-nodejs-3kn1",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-03; printed today, having waited its days for room"
+    },
+    {
+      "title": "Reviewing a MeshMesh maestro design shows where architects still add value",
+      "url": "https://salesforcedevops.net/index.php/2026/12/02/salesforce-meshmesh-maestro/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-03; printed today, having waited its days for room"
+    },
+    {
+      "title": "Eighteen practical habits for Salesforce admins that outlast any release",
+      "url": "https://www.salesforceben.com/18-salesforce-admin-best-practices-that-never-go-out-of-style/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-03; printed today, having waited its days for room"
+    },
+    {
+      "title": "Run Flow callouts and outbound messages on the asynchronous path",
+      "url": "https://salesforcebreak.com/2026/12/03/http-callouts-async-flow/",
+      "source": "Salesforce Break",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-04 for a quieter day, and printed today"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Recording a named human Reviewer for every AI-Drafted Salesforce record",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Choosing between Salesforce Connect, MuleSoft and Zero Copy for External Data",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Launching the Native Change Owner Panel from an LWC via an Aura Host",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Making Salesforce upserts idempotent from a Node.js worker",
+      "outcome": "drawn",
+      "kind": "steps"
+    }
+  ],
+  "model": {
+    "calls": 8,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 45065,
+        "output": 6380
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-06T06:32:36.992Z"
+}

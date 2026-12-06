@@ -4,7 +4,7 @@ original_title: "Building With MeshMesh Maestro: Why Architects Matter More in t
 url: https://salesforcedevops.net/index.php/2026/12/02/salesforce-meshmesh-maestro/
 source: SalesforceDevOps.net
 source_type: community
-date: 2026-12-03
+date: 2026-12-06
 section: agentforce-and-ai
 personas:
   - architect
@@ -44,6 +44,7 @@ figure:
     - doc
     - search
 image: https://salesforcedevops.net/wp-content/uploads/2026/12/image-3-1024x611.png
+held_from: 2026-12-03
 ---
 
 The author attended a Salesforce training session on MeshMesh and Fin, working with three agents on Data 360, Salesforce Knowledge and Fin at once. While one agent configured work, the author reviewed plans, challenged recommendations and tested assumptions. The agent produced three Data 360 batch transforms that unpivot Contact email addresses, phone numbers and physical addresses into contact-point records, along with a reusable Python generator and validation queries. The time savings it estimated are the vendor agent's own figures, and the author notes that most of the saving was implementation effort rather than architecture work.

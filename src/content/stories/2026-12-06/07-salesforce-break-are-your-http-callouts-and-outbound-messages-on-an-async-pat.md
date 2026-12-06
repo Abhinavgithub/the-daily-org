@@ -4,7 +4,7 @@ original_title: Are Your HTTP Callouts and Outbound Messages on an Async Path?
 url: https://salesforcebreak.com/2026/12/03/http-callouts-async-flow/
 source: Salesforce Break
 source_type: community
-date: 2026-12-04
+date: 2026-12-06
 section: flow-and-admin
 personas:
   - admin
@@ -42,6 +42,7 @@ figure:
     - check
     - doc
 image: https://i0.wp.com/salesforcebreak.com/wp-content/uploads/2026/12/Are-Your-HTTP-Callouts-and-Outbound-Messages-on-an-Async-Path_.png?fit=1200%2C627&ssl=1
+held_from: 2026-12-04
 ---
 
 Salesforce requires HTTP callouts in Record-Triggered Flows to run on the Run Asynchronously path, after the triggering record has been committed. Outbound messages belong on the same path, though Salesforce queues and delivers them in the background. Schedule-triggered Flows have no async path, so a Wait element is used to commit the transaction before a callout.

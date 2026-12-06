@@ -4,7 +4,7 @@ original_title: How to Build Idempotent Salesforce Upserts in Node.js
 url: https://dev.to/sanya_mittal_a509a2c50a2d/how-to-build-idempotent-salesforce-upserts-in-nodejs-3kn1
 source: dev.to
 source_type: community
-date: 2026-12-03
+date: 2026-12-06
 section: integration
 personas:
   - developer
@@ -24,6 +24,14 @@ depth_score: 7
 novelty_score: 4
 utility_score: 8
 model: anthropic/claude-haiku-5.5
+held_from: 2026-12-03
+figure:
+  kind: steps
+  caption: The three setup requirements for retry-safe Salesforce writes, in order
+  steps:
+    - Create unique external ID field
+    - Store stable source system key
+    - Retry only safe errors
 ---
 
 Webhook consumers and queue workers that retry on failure can write the same invoice to Salesforce twice, leaving duplicate Opportunities that inflate pipeline and revenue. The article's remedy is to stop inserting and instead upsert against an external ID, so that a repeated write produces the same final state.
