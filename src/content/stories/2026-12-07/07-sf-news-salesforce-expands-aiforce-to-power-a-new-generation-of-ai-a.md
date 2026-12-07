@@ -4,7 +4,7 @@ original_title: Salesforce Expands AIforce to Power a New Generation of AI Appli
 url: https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/
 source: Salesforce News
 source_type: official
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - architect
@@ -37,6 +37,7 @@ figure:
     - when: Feb 2027
       label: Enterprise and partner agents
 image: https://play.vidyard.com/emJiUhQuR6ZeBQd7i3KSvU.jpg
+held_from: 2026-12-04
 ---
 
 Salesforce has announced an expansion of its AIforce Ecosystem, adding partners such as Legora, Lovable, Gamma, Replit and Vercel, who can draw on Salesforce customer data and business processes in their own AI applications. The company says this builds on existing integrations with platforms such as Claude, ChatGPT, Microsoft Copilot and Gemini. The central enabler is the Salesforce Headless Toolkit, whose MCP Server is due for general availability.

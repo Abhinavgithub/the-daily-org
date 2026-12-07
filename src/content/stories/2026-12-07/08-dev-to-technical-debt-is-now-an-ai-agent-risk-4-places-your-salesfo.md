@@ -4,7 +4,7 @@ original_title: "Technical Debt Is Now an AI Agent Risk: 4 Places Your Salesforc
 url: https://dev.to/ashapurasoftechinc/technical-debt-is-now-an-ai-agent-risk-4-places-your-salesforce-org-leaks-it-1nf6
 source: dev.to
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - admin
@@ -45,6 +45,7 @@ figure:
     - people
     - robot
 image: https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7wsr75mdz5vlx49tpp7.png
+held_from: 2026-12-04
 ---
 
 The author argues that Salesforce technical debt matters more now that AI agents read and act on what an org contains. A human might work around a clumsy Flow name or a broad Profile, but an agent takes it at face value. Drawing on Salesforce's list of five pitfalls from more than 80 live Agentforce deployments, the author maps four of them onto older forms of debt. The mapping is the author's own interpretation, not Salesforce's wording.

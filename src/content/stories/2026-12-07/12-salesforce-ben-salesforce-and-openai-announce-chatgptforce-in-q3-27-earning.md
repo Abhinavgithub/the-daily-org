@@ -4,7 +4,7 @@ original_title: Salesforce and OpenAI Announce ‘ChatGPTforce’ in Q3 ’27 Ea
 url: https://www.salesforceben.com/salesforce-and-openai-announce-chatgptforce-in-q3-27-earnings/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - admin
@@ -38,6 +38,7 @@ figure:
     - chart
     - plug
     - mobile
+held_from: 2026-12-04
 ---
 
 Salesforce and OpenAI have announced a partnership tool called ChatGPTforce, which pairs ChatGPT's voice and proactive agents, known as dots, with Salesforce customer context and workflows through a new plugin. The announcement was made alongside Q3 '27 earnings, with OpenAI CEO Sam Altman joining Salesforce CEO Marc Benioff on the call. Salesforce says teams in sales, marketing and revenue operations can update records by voice and delegate work across ChatGPT and Slack, with existing Salesforce permissions and approvals built in.

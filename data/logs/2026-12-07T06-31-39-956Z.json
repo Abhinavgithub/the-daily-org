@@ -1,0 +1,348 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-07T06:31:39.956Z",
+  "day": "2026-12-07",
+  "seconds": 88,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 5
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 2
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 5
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 1
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Which Call Center Software Integrates Best With Salesforce? A 12-Test Scorecard for 2026",
+      "url": "https://dev.to/gokul_krishna_5cb68b2138c/which-call-center-software-integrates-best-with-salesforce-a-12-test-scorecard-for-2026-3398",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce reports 7.2 billion Agentic Work Units. What an AWU counts, and what to measure instead",
+      "url": "https://dev.to/kmantheone/salesforce-reports-72-billion-agentic-work-units-what-an-awu-counts-and-what-to-measure-instead-1i52",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Build It, Watch It, Improve It: How Continuous Process Intelligence Transforms Every Salesforce Cloud",
+      "url": "https://www.salesforce.com/blog/build-it-watch-it-improve-it-how-continuous-process-intelligence-transforms-every-salesforce-cloud/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Custom CRM vs Salesforce for a small business: a decision checklist",
+      "url": "https://dev.to/silentcoresoftware/custom-crm-vs-salesforce-for-a-small-business-a-decision-checklist-4f45",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce SOSL: Searching Across Objects When You Don't Know Where the Record Lives",
+      "url": "https://dev.to/rohanmehta/salesforce-sosl-searching-across-objects-when-you-dont-know-where-the-record-lives-18e4",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "RunRelevantTests in the Salesforce CLI: what the beta test level does and does not promise",
+      "url": "https://dev.to/diffbridge/runrelevanttests-what-the-salesforce-cli-says-about-the-beta-test-level-3ah4",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: RunRelevantTests: what the Salesforce CLI says about the beta test level"
+    },
+    {
+      "title": "Salesforce CLI deploy commands: what each of the six does and how a release uses them",
+      "url": "https://dev.to/diffbridge/salesforce-cli-deploy-commands-cheat-sheet-start-validate-quick-report-cancel-resume-20k6",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Salesforce CLI deploy commands cheat sheet: start, validate, quick, report, cancel, resume"
+    },
+    {
+      "title": "SOAP API login is being retired, and integrations are already breaking",
+      "url": "https://salesforcetime.com/2026/12/06/salesforce-soap-api-login-is-being-retired/",
+      "source": "Salesforce Time",
+      "outcome": "published",
+      "score": 9,
+      "reason": "article title: Salesforce SOAP API Login is Being Retired"
+    },
+    {
+      "title": "Headless 360 exposes Salesforce capabilities to AI agents through MCP and APIs",
+      "url": "https://dev.to/bhavik168/salesforce-headless-360-explained-how-it-fits-agentforce-moh",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Salesforce Headless 360 Explained: How It Fits Agentforce"
+    },
+    {
+      "title": "Service disruption on 26 instances hosted in the IA6 data center is resolved",
+      "url": "https://status.salesforce.com/incidents/20004623",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 4,
+      "reason": "printed in the Bulletin as an alert (incident), whatever its score"
+    },
+    {
+      "title": "Salesforce MCP Server exposes org data and skills to external AI agents",
+      "url": "https://www.salesforce.com/blog/salesforce-mcp/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Salesforce plugin for ChatGPT uses the Headless 360 MCP Server",
+      "url": "https://salesforcetime.com/2026/12/03/salesforce-and-openai-announce-chatgptforce/",
+      "source": "Salesforce Time",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Salesforce opens its Headless Toolkit to AI partners with dated availability",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "source": "Salesforce News",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Four kinds of technical debt that Agentforce agents turn into risk",
+      "url": "https://dev.to/ashapurasoftechinc/technical-debt-is-now-an-ai-agent-risk-4-places-your-salesforce-org-leaks-it-1nf6",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "How Agentforce agents route, reason and bill their work",
+      "url": "https://dev.to/antoine_laurentt/comment-fonctionne-salesforce-agentforce-3hed",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "How Agentforce Voice used AI coding agents to cut deployment and investigation time",
+      "url": "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/",
+      "source": "Salesforce Engineering",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Using the Setup Audit Trail to trace who changed what during an incident",
+      "url": "https://dev.to/juanma_garrido_1974/before-the-post-mortem-meeting-read-the-salesforce-setup-audit-trail-1ek9",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Salesforce adds ChatGPT plugins for Sales, Revenue and Marketing Cloud",
+      "url": "https://www.salesforceben.com/salesforce-and-openai-announce-chatgptforce-in-q3-27-earnings/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Post-quantum cryptography migration: what Salesforce customers should check now",
+      "url": "https://www.salesforceben.com/anthropics-post-quantum-cryptography-salesforce-must-prepare/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    },
+    {
+      "title": "Writing Apex triggers that stay safe when handling 200 records at once",
+      "url": "https://dev.to/rohanmehta/salesforce-apex-triggers-the-patterns-that-keep-your-code-bulk-safe-4eg7",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-04; printed today, having waited its days for room"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Service disruption on 26 instances hosted in the IA6 data center is resolved",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "RunRelevantTests in the Salesforce CLI: What the Beta test level does and does not promise",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Salesforce CLI Deploy commands: What each of the six does and how a release uses them",
+      "outcome": "corrected"
+    },
+    {
+      "title": "SOAP API Login is being retired, and integrations are already breaking",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Headless 360 exposes Salesforce capabilities to AI agents through MCP and APIs",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 12,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 53962,
+        "output": 9824
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-07T06:33:07.725Z"
+}

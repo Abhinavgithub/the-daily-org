@@ -4,7 +4,7 @@ original_title: Why Customers Choose Salesforce MCP
 url: https://www.salesforce.com/blog/salesforce-mcp/
 source: Salesforce Blog
 source_type: official
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - architect
@@ -41,6 +41,7 @@ figure:
     - shield
     - layers
 image: https://www.salesforce.com/blog/wp-content/themes/salesforce-blog/dist/images/offer-block/offer-illustration-layout-one.png
+held_from: 2026-12-04
 ---
 
 Salesforce has made its MCP Server generally available, giving external AI clients a route into the org. The server provides five tools: Discover, which runs semantic search across skills and org metadata; Describe, which returns the full text of a skill; Dispatch, which executes changes; Dispatch Read Only, which executes without writes; and Display, which renders Headless Experience Layer widgets. Through it, agents can reach more than 28,000 Salesforce APIs, and Salesforce has authored nearly 1,700 skills to help them use those APIs.

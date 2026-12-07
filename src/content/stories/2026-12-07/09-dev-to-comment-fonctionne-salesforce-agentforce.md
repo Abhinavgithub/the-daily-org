@@ -4,7 +4,7 @@ original_title: Comment fonctionne Salesforce Agentforce
 url: https://dev.to/antoine_laurentt/comment-fonctionne-salesforce-agentforce-3hed
 source: dev.to
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - admin
@@ -40,6 +40,7 @@ figure:
     - bolt
     - check
 image: https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcift25njsit3j3nz08bs.png
+held_from: 2026-12-04
 ---
 
 Agentforce is Salesforce's platform for AI agents, and each agent is built from sub-agents (called Topics until April 2026), each holding instructions and Actions. The Atlas reasoning engine is graph-based: it routes a message to a sub-agent, resolves the logic you wrote, calls the language model only after that step, and loops through Actions up to seven reasoning passes before replying. Agents run as the logged-in user, as a dedicated agent user, or as a verified site user, depending on their type, and the article warns that unverified web chat customers can reach every record the agent user can see.

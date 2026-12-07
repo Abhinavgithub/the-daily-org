@@ -4,7 +4,7 @@ original_title: "Embracing AI: How Writing Less Code Accelerated Engineering by 
 url: https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/
 source: Salesforce Engineering
 source_type: official
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - developer
@@ -38,6 +38,7 @@ figure:
     - rocket
     - people
 image: https://engineering.salesforce.com/wp-content/uploads/2026/12/Embracing-AI-How-Writing-Less-Code-Accelerated-Engineering-by-10x-1.png?w=1024
+held_from: 2026-12-04
 ---
 
 The Agentforce Voice team struggled to get voice agents into production. Customer configurations grew to tens of thousands of lines with conflicting instructions, and voice-specific problems such as timing, speech quality and interruptions were not caught by transcript-based testing. Deployment cycles ran for five or six months, and by June 2026 fewer than 10 customers were live.

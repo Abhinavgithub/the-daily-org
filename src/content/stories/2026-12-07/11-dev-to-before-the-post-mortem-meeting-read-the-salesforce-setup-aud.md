@@ -4,7 +4,7 @@ original_title: Before the Post-Mortem Meeting, Read the Salesforce Setup Audit 
 url: https://dev.to/juanma_garrido_1974/before-the-post-mortem-meeting-read-the-salesforce-setup-audit-trail-1ek9
 source: dev.to
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: flow-and-admin
 personas:
   - admin
@@ -31,6 +31,7 @@ figure:
     - Check DelegateUser on every row
     - Find who requested each relevant change
     - Discuss individual mistakes in private
+held_from: 2026-12-04
 ---
 
 After a release causes problems, such as a Validation Rule blocking orders or a Profile losing field access, the author argues that the first step before any blame discussion should be reviewing the Setup Audit Trail. The log records configuration changes across Setup, including Profiles, Permission Sets, Validation Rules, Flows, fields and users. It can be viewed in the UI, which shows the last 20 changes, or downloaded as a CSV covering 180 days, and it can also be queried through the SetupAuditTrail object.

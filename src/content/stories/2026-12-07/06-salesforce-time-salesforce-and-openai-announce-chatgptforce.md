@@ -4,7 +4,7 @@ original_title: Salesforce and OpenAI Announce ChatGPTforce
 url: https://salesforcetime.com/2026/12/03/salesforce-and-openai-announce-chatgptforce/
 source: Salesforce Time
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: agentforce-and-ai
 personas:
   - admin
@@ -27,6 +27,7 @@ model: anthropic/claude-haiku-5.5
 figure:
   kind: none
 image: https://salesforcetime.com/wp-content/uploads/2026/12/image-3.png
+held_from: 2026-12-04
 ---
 
 Salesforce and OpenAI have announced an expanded partnership that brings Salesforce directly into ChatGPT, which the author calls ChatGPTforce. The integration is powered by Salesforce's Headless 360 MCP Server, and the Salesforce in ChatGPT plugin lets users work with Salesforce through natural language, including voice commands. The examples given include preparing for customer meetings with live data, analyzing pipelines for at-risk Opportunities, updating records, creating and submitting Quotes, building marketing campaigns and exploring Tableau data. The article says all of this respects existing Salesforce permissions and business rules.

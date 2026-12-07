@@ -4,7 +4,7 @@ original_title: "Anthropic’s Post-Quantum Cryptography: Salesforce Must Prepar
 url: https://www.salesforceben.com/anthropics-post-quantum-cryptography-salesforce-must-prepare/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: architecture
 personas:
   - architect
@@ -39,6 +39,7 @@ figure:
     - search
     - plug
     - people
+held_from: 2026-12-04
 ---
 
 A recent theoretical attack on the lattice mathematics behind NIST's post-quantum cryptography standards has prompted calls for faster migration. Anthropic published four papers in late November showing that some lattice problems could be solved much faster than previously thought, using an internal Claude model. The Cryptography Incident Review Group reviewed the work and concluded that it falls well short of compromising current standards, but that migration should continue and perhaps accelerate.

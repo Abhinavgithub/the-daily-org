@@ -289,7 +289,7 @@
   "cloud": "Service",
   "created": "2026-11-04",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review",
    "2026-11-07": "Solution in Progress"
@@ -1436,7 +1436,7 @@
   "cloud": "Marketing App",
   "created": "2026-11-03",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review",
    "2026-12-05": "Solution in Progress"
@@ -2497,7 +2497,7 @@
   "cloud": "Marketing App",
   "created": "2026-11-02",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution in Progress"
   },
@@ -2538,21 +2538,6 @@
    "2026-11-05": 1
   }
  },
- "KI-77284": {
-  "key": "a02g700000D0dJdAAJ",
-  "subject": "[Accessibility] [Dashboard] [Reflow] Horizontal Scroll bar at 400% obscured by Utility Bar",
-  "product": "Disability and Product Accessibility",
-  "cloud": "Analytics",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
  "KI-77283": {
   "key": "a02g700000D0bL3AAJ",
   "subject": "Data 360: Count discrepancy for The Trade Desk Activations",
@@ -2588,21 +2573,6 @@
    "2026-12-04": 13
   }
  },
- "KI-77281": {
-  "key": "a02g700000D0WGXAA3",
-  "subject": "Batch Document Generation intermittently leaves DOCX files when KeepIntermediate is false",
-  "product": "Known Issues",
-  "cloud": "Your Salesforce Experience",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
  "KI-77280": {
   "key": "a02g700000D0RqLAAV",
   "subject": "Scheduled Reports Occasionally Generates No Report on FTP Server",
@@ -2610,26 +2580,11 @@
   "cloud": "Marketing",
   "created": "2026-10-30",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review",
    "2026-11-24": "Solution in Progress",
    "2026-12-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
- "KI-77279": {
-  "key": "a02g700000D0QELAA3",
-  "subject": "Unable to complete Backup Test connection and run Salesforce Backups",
-  "product": "Salesforce Backup and Recover",
-  "cloud": "Platform",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
   },
   "affected": {
    "2026-11-05": 1
@@ -2703,36 +2658,6 @@
    "2026-11-13": 5
   }
  },
- "KI-77274": {
-  "key": "a02g700000D04nJAAR",
-  "subject": "When trying to update the Measures in the Email Studio Error is thrown",
-  "product": "Email Studio",
-  "cloud": "Marketing",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
- "KI-77273": {
-  "key": "a02g700000CzyA1AAJ",
-  "subject": "[Accessibility] [List View] [Reflow] Horizontal Scroll bar at 400% obscured by Utility Bar",
-  "product": "Disability and Product Accessibility",
-  "cloud": "Platform",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
  "KI-77272": {
   "key": "a02g700000CzlUYAAZ",
   "subject": "Promotions API: updatePromotionDiscountRule returns a 400 \"unknown enum value\" error when promotionClass is included in the request body",
@@ -2749,21 +2674,6 @@
    "2026-11-05": 0
   }
  },
- "KI-77271": {
-  "key": "a02g700000Cz681AAB",
-  "subject": "Inbound DNS Verification Status May Display Incorrectly in the UI",
-  "product": "Content",
-  "cloud": "Marketing App",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 2
-  }
- },
  "KI-77270": {
   "key": "a02g700000Cz19xAAB",
   "subject": "Omnistudio Document Generation | While previewing the document users are getting, Top.Location Error.",
@@ -2778,68 +2688,6 @@
   },
   "affected": {
    "2026-11-05": 3
-  }
- },
- "KI-77267": {
-  "key": "a02g700000Cy6jZAAR",
-  "subject": "Account List Displays No Records When Sorting by a Custom Account Lookup Field on iPad",
-  "product": "Public Sector Health",
-  "cloud": "Healthcare & Life Sciences",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77266": {
-  "key": "a02g700000Cy6hxAAB",
-  "subject": "A NullPointerException occurs in a Commerce Configuration Rule/Constraint Model when deselecting the child product",
-  "product": "B2B Commerce",
-  "cloud": "Commerce",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77265": {
-  "key": "a02g700000Cy4rRAAR",
-  "subject": "Unable to Save Visit When Adhoc Provider Visit Is Enabled",
-  "product": "Public Sector Health",
-  "cloud": "Healthcare & Life Sciences",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Working as Expected"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77264": {
-  "key": "a02g700000Cy1dRAAR",
-  "subject": "Picklist and lookup menus are cut off in a Screen Flow Inline Edit Table",
-  "product": "Nonprofit Cloud: Fundraising",
-  "cloud": "Nonprofit",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution in Progress",
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-05": 0,
-   "2026-11-06": 1
   }
  },
  "KI-77263": {
@@ -2894,36 +2742,6 @@
    "2026-11-05": 0
   }
  },
- "KI-77260": {
-  "key": "a02g700000Cxq6vAAB",
-  "subject": "Deprecated API's v40.0 is called when we click on View All link in the Activity Timeline",
-  "product": "API",
-  "cloud": "Platform",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
- "KI-77259": {
-  "key": "a02g700000CxnQnAAJ",
-  "subject": "Return Inventory Operation - Record Becomes Unresponsive After Validation Error",
-  "product": "Public Sector Health",
-  "cloud": "Healthcare & Life Sciences",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
  "KI-77258": {
   "key": "a02g700000Cxn93AAB",
   "subject": "Winter'27- \"Can't access Object\" error message for the Agent when using Conference Button on Enhanced Messaging.",
@@ -2941,21 +2759,6 @@
    "2026-11-05": 2
   }
  },
- "KI-77257": {
-  "key": "a02g700000CxmbBAAR",
-  "subject": "Flow Decision Error Due to Null Value Handling in Calculated Insight",
-  "product": "Calculated Insights",
-  "cloud": "Data Cloud",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
  "KI-77251": {
   "key": "a02g700000CxlVRAAZ",
   "subject": "Permission Set Metadata API Deployment Resets editable to false for Certain Standard Object Fields, Causing User-Mode Insert Failures",
@@ -2971,36 +2774,6 @@
   "affected": {
    "2026-11-05": 1,
    "2026-11-20": 2
-  }
- },
- "KI-77250": {
-  "key": "a02g700000CxhtFAAR",
-  "subject": "iPad  - Plan filed is not getting populated when creating Plan Objective.",
-  "product": "Public Sector Health",
-  "cloud": "Healthcare & Life Sciences",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77249": {
-  "key": "a02g700000Cxf53AAB",
-  "subject": "Presentation tab is empty for a Managed Event in the Life Sciences Cloud iPad app when the Subject Material Template Type picklist has no value named",
-  "product": "Industry Cloud",
-  "cloud": "MuleSoft",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-05": 0
   }
  },
  "KI-77248": {
@@ -3066,111 +2839,6 @@
   },
   "affected": {
    "2026-11-05": 0
-  }
- },
- "KI-77244": {
-  "key": "a02g700000CxSB3AAN",
-  "subject": "Fractional Quantity Rounding in OrderItemSummary Causing Cancellation Calculation Errors",
-  "product": "Order Management and Omnichannel Inventory",
-  "cloud": "Commerce",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77242": {
-  "key": "a02g700000CxAxKAAV",
-  "subject": "In ESM Group-assigned offer loses its group and reverts to a single location when it is edited after editing a single-location offer.",
-  "product": "Enterprise Sales Management",
-  "cloud": "Communications",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
- "KI-77241": {
-  "key": "a02g700000CxK3pAAF",
-  "subject": "Life Science Email Body Cannot Be Downloaded from the Files Related List on iPad",
-  "product": "Public Sector Health",
-  "cloud": "Healthcare & Life Sciences",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77240": {
-  "key": "a02g700000CwSHxAAN",
-  "subject": "The emoji picker isn't showing up in Content Builder",
-  "product": "Content Builder",
-  "cloud": "Marketing",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 2
-  }
- },
- "KI-77239": {
-  "key": "a02g700000Cw8EcAAJ",
-  "subject": "Paused Case Milestone Displays Incorrect “Completed” Tooltip in Lightning Experience",
-  "product": "Case Management",
-  "cloud": "Service",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "In Review"
-  },
-  "affected": {
-   "2026-11-05": 0
-  }
- },
- "KI-77238": {
-  "key": "a02g700000Cw7JxAAJ",
-  "subject": "Enhanced Chat- When Agent or end user sends a message, auto scroll to latest message is not enabled",
-  "product": "Messaging",
-  "cloud": "Service",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-05": 1
-  }
- },
- "KI-77237": {
-  "key": "a02g700000Cw5ZtAAJ",
-  "subject": "Anypoint Exchange | My Applications Dashboard Returns HTTP 403 Forbidden for Non-Admin Client App Owners When the API Instance Is in a Business Group",
-  "product": "Exchange",
-  "cloud": "MuleSoft",
-  "created": "2026-10-30",
-  "firstSeen": "2026-11-05",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-05": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-05": 1
   }
  },
  "KI-77236": {
@@ -3663,7 +3331,7 @@
   "cloud": "Uncategorized",
   "created": "2017-02-17",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -3678,7 +3346,7 @@
   "cloud": "Uncategorized",
   "created": "2019-05-18",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -3693,7 +3361,7 @@
   "cloud": "Platform",
   "created": "2024-11-22",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3708,7 +3376,7 @@
   "cloud": "Platform",
   "created": "2021-07-23",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3723,7 +3391,7 @@
   "cloud": "Uncategorized",
   "created": "2015-05-28",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3738,7 +3406,7 @@
   "cloud": "Sales",
   "created": "2026-05-15",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3764,7 +3432,7 @@
   "cloud": "Platform",
   "created": "2026-06-18",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deploying"
   },
@@ -3779,7 +3447,7 @@
   "cloud": "Sales",
   "created": "2021-01-05",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3794,7 +3462,7 @@
   "cloud": "Uncategorized",
   "created": "2017-09-13",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3809,7 +3477,7 @@
   "cloud": "Platform",
   "created": "2021-02-13",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3824,7 +3492,7 @@
   "cloud": "Platform",
   "created": "2024-06-21",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3839,7 +3507,7 @@
   "cloud": "Platform",
   "created": "2022-04-07",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -3856,7 +3524,7 @@
   "cloud": "Uncategorized",
   "created": "2013-03-04",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -3871,7 +3539,7 @@
   "cloud": "Platform",
   "created": "2020-07-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3886,7 +3554,7 @@
   "cloud": "Analytics",
   "created": "2022-11-11",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3901,7 +3569,7 @@
   "cloud": "Cross-Platform Features",
   "created": "2023-02-17",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3916,7 +3584,7 @@
   "cloud": "Platform",
   "created": "2026-07-17",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deploying"
   },
@@ -3934,7 +3602,7 @@
   "cloud": "Uncategorized",
   "created": "2016-05-11",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -3952,7 +3620,7 @@
   "cloud": "Mobile",
   "created": "2019-06-20",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3967,7 +3635,7 @@
   "cloud": "Platform",
   "created": "2022-05-19",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -3982,7 +3650,7 @@
   "cloud": "Service",
   "created": "2023-03-02",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -3997,7 +3665,7 @@
   "cloud": "Uncategorized",
   "created": "2017-06-14",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4012,7 +3680,7 @@
   "cloud": "Uncategorized",
   "created": "2015-10-29",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4027,7 +3695,7 @@
   "cloud": "Uncategorized",
   "created": "2019-03-16",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4042,7 +3710,7 @@
   "cloud": "Uncategorized",
   "created": "2016-05-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4057,7 +3725,7 @@
   "cloud": "Uncategorized",
   "created": "2013-01-17",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4072,7 +3740,7 @@
   "cloud": "Uncategorized",
   "created": "2017-03-14",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4087,7 +3755,7 @@
   "cloud": "Uncategorized",
   "created": "2015-06-16",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4102,7 +3770,7 @@
   "cloud": "Uncategorized",
   "created": "2017-10-24",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4117,7 +3785,7 @@
   "cloud": "Uncategorized",
   "created": "2016-11-22",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4132,7 +3800,7 @@
   "cloud": "Platform",
   "created": "2024-02-12",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4147,7 +3815,7 @@
   "cloud": "Platform",
   "created": "2025-09-15",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4162,7 +3830,7 @@
   "cloud": "Platform",
   "created": "2021-08-31",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4177,7 +3845,7 @@
   "cloud": "Analytics",
   "created": "2019-10-21",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4192,7 +3860,7 @@
   "cloud": "Uncategorized",
   "created": "2016-09-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Working as Expected"
   },
@@ -4207,7 +3875,7 @@
   "cloud": "Uncategorized",
   "created": "2018-01-18",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4222,7 +3890,7 @@
   "cloud": "Uncategorized",
   "created": "2017-01-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4237,7 +3905,7 @@
   "cloud": "Uncategorized",
   "created": "2014-09-25",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4252,7 +3920,7 @@
   "cloud": "Platform",
   "created": "2023-02-08",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4267,7 +3935,7 @@
   "cloud": "Uncategorized",
   "created": "2016-06-29",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4282,7 +3950,7 @@
   "cloud": "Platform",
   "created": "2024-11-15",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4297,7 +3965,7 @@
   "cloud": "Uncategorized",
   "created": "2014-03-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4312,7 +3980,7 @@
   "cloud": "Search",
   "created": "2022-06-16",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4327,7 +3995,7 @@
   "cloud": "Uncategorized",
   "created": "2016-12-21",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4342,7 +4010,7 @@
   "cloud": "Service",
   "created": "2026-07-07",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4357,7 +4025,7 @@
   "cloud": "Platform",
   "created": "2025-03-03",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4372,7 +4040,7 @@
   "cloud": "Service",
   "created": "2019-08-05",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4387,7 +4055,7 @@
   "cloud": "Uncategorized",
   "created": "2013-10-22",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4402,7 +4070,7 @@
   "cloud": "Platform",
   "created": "2020-07-31",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4417,7 +4085,7 @@
   "cloud": "Platform",
   "created": "2025-04-03",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4432,7 +4100,7 @@
   "cloud": "Uncategorized",
   "created": "2018-06-26",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4447,7 +4115,7 @@
   "cloud": "Uncategorized",
   "created": "2015-12-18",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4462,7 +4130,7 @@
   "cloud": "Marketing",
   "created": "2020-01-12",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4477,7 +4145,7 @@
   "cloud": "Uncategorized",
   "created": "2019-02-11",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4492,7 +4160,7 @@
   "cloud": "Analytics",
   "created": "2026-07-24",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4510,7 +4178,7 @@
   "cloud": "Analytics",
   "created": "2026-06-12",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deploying"
   },
@@ -4526,7 +4194,7 @@
   "cloud": "Uncategorized",
   "created": "2015-08-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4541,7 +4209,7 @@
   "cloud": "Platform",
   "created": "2019-10-21",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4557,7 +4225,7 @@
   "cloud": "Platform",
   "created": "2023-10-03",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Working as Expected"
   },
@@ -4574,7 +4242,7 @@
   "cloud": "Uncategorized",
   "created": "2020-04-07",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4589,7 +4257,7 @@
   "cloud": "Uncategorized",
   "created": "2015-12-15",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4604,7 +4272,7 @@
   "cloud": "Platform",
   "created": "2026-07-16",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review",
    "2026-12-01": "Solution in Progress"
@@ -4637,7 +4305,7 @@
   "cloud": "Your Salesforce Experience",
   "created": "2025-08-01",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4652,7 +4320,7 @@
   "cloud": "Sales",
   "created": "2021-10-01",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4667,7 +4335,7 @@
   "cloud": "Uncategorized",
   "created": "2016-05-27",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4682,7 +4350,7 @@
   "cloud": "Sales",
   "created": "2021-02-09",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Working as Expected"
   },
@@ -4697,7 +4365,7 @@
   "cloud": "Uncategorized",
   "created": "2013-01-24",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4712,7 +4380,7 @@
   "cloud": "Uncategorized",
   "created": "2017-03-07",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4727,7 +4395,7 @@
   "cloud": "Platform",
   "created": "2022-10-11",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4742,7 +4410,7 @@
   "cloud": "Platform",
   "created": "2022-05-11",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4757,7 +4425,7 @@
   "cloud": "Service",
   "created": "2026-01-12",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4772,7 +4440,7 @@
   "cloud": "Uncategorized",
   "created": "2015-06-26",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4787,7 +4455,7 @@
   "cloud": "Uncategorized",
   "created": "2017-09-07",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4802,7 +4470,7 @@
   "cloud": "Uncategorized",
   "created": "2018-08-31",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "In Review"
   },
@@ -4817,7 +4485,7 @@
   "cloud": "Uncategorized",
   "created": "2017-03-16",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4832,7 +4500,7 @@
   "cloud": "Analytics",
   "created": "2022-07-12",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4847,7 +4515,7 @@
   "cloud": "Service",
   "created": "2020-07-24",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution in Progress"
   },
@@ -4862,7 +4530,7 @@
   "cloud": "Platform",
   "created": "2020-01-06",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4877,7 +4545,7 @@
   "cloud": "Platform",
   "created": "2019-07-23",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -4892,7 +4560,7 @@
   "cloud": "Platform",
   "created": "2024-09-06",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4907,7 +4575,7 @@
   "cloud": "Your Salesforce Experience",
   "created": "2021-11-20",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4922,7 +4590,7 @@
   "cloud": "Service",
   "created": "2024-10-10",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4937,7 +4605,7 @@
   "cloud": "Search",
   "created": "2020-02-10",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution in Progress"
   },
@@ -4952,7 +4620,7 @@
   "cloud": "Sales",
   "created": "2019-08-09",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4967,7 +4635,7 @@
   "cloud": "Sales",
   "created": "2024-10-14",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -4982,7 +4650,7 @@
   "cloud": "Uncategorized",
   "created": "2019-01-17",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -4997,7 +4665,7 @@
   "cloud": "Uncategorized",
   "created": "2017-01-23",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution in Progress"
   },
@@ -5012,7 +4680,7 @@
   "cloud": "Platform",
   "created": "2020-07-17",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5027,7 +4695,7 @@
   "cloud": "Uncategorized",
   "created": "2015-03-19",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5042,7 +4710,7 @@
   "cloud": "Uncategorized",
   "created": "2019-01-25",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5057,7 +4725,7 @@
   "cloud": "Sales",
   "created": "2022-03-09",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5072,7 +4740,7 @@
   "cloud": "Platform",
   "created": "2021-08-26",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5087,7 +4755,7 @@
   "cloud": "Analytics",
   "created": "2024-07-12",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5102,7 +4770,7 @@
   "cloud": "Platform",
   "created": "2026-08-05",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deploying"
   },
@@ -5118,7 +4786,7 @@
   "cloud": "Commerce",
   "created": "2022-01-04",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -5133,7 +4801,7 @@
   "cloud": "Uncategorized",
   "created": "2022-03-16",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Closed"
   },
@@ -5148,7 +4816,7 @@
   "cloud": "Sales",
   "created": "2021-01-22",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5163,7 +4831,7 @@
   "cloud": "Uncategorized",
   "created": "2019-05-05",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5178,7 +4846,7 @@
   "cloud": "Uncategorized",
   "created": "2017-01-23",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Scheduled"
   },
@@ -5193,7 +4861,7 @@
   "cloud": "Uncategorized",
   "created": "2017-03-01",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-05": "Solution Deployed"
   },
@@ -5835,21 +5503,6 @@
    "2026-11-06": 0
   }
  },
- "KI-76963": {
-  "key": "a02g700000CMHnaAAH",
-  "subject": "IndividualApplication standard object cannot be added to the Account page layout related list section in Energy & Utilities Cloud",
-  "product": "Energy & Utilities",
-  "cloud": "Energy & Utilities",
-  "created": "2026-10-23",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
  "KI-75501": {
   "key": "a02g7000009l9fNAAQ",
   "subject": "Admin Insights Site Content data source does not display all certified data sources",
@@ -5861,21 +5514,6 @@
   "status": {
    "2026-11-06": "Solution in Progress",
    "2026-11-18": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-76489": {
-  "key": "a02g700000BZimDAAT",
-  "subject": "\"LogicAssert error 0x9821F0F0\" when opening a view in Tableau Server 2025.1.8",
-  "product": "Tableau Server",
-  "cloud": "Tableau",
-  "created": "2026-10-13",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
   },
   "affected": {
    "2026-11-06": 0
@@ -5947,21 +5585,6 @@
    "2026-11-06": 3
   }
  },
- "KI-76472": {
-  "key": "a02g700000BY3mkAAD",
-  "subject": "Setup with Agentforce replies are inconsistent",
-  "product": "Agentforce",
-  "cloud": "Sales",
-  "created": "2026-10-13",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
  "KI-77005": {
   "key": "a02g700000CV9EbAAL",
   "subject": "Data Capture Flows in the Field Service Mobile App do not support translations via the Translation Workbench.",
@@ -5978,51 +5601,6 @@
    "2026-11-06": 2
   }
  },
- "KI-76975": {
-  "key": "a02g700000CP9lxAAD",
-  "subject": "Data Agentforce Analytics Data streams is not accessible in the sandbox",
-  "product": "AgentForce",
-  "cloud": "Service",
-  "created": "2026-10-24",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-77186": {
-  "key": "a02g700000Cq0WTAAZ",
-  "subject": "Enabling Talent Recruitment Management fails when Communication Subscription is unavailable",
-  "product": "Public Sector Solutions",
-  "cloud": "Public Sector",
-  "created": "2026-10-28",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-76949": {
-  "key": "a02g700000CJgELAA1",
-  "subject": "When new shipping calculations are performed, the previously selected delivery method may become invalid.",
-  "product": "B2B Commerce",
-  "cloud": "Commerce",
-  "created": "2026-10-23",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
  "KI-76860": {
   "key": "a02g700000CCNRlAAP",
   "subject": "Multi-byte characters in report names are stripped from exported file names",
@@ -6037,21 +5615,6 @@
   },
   "affected": {
    "2026-11-06": 4
-  }
- },
- "KI-65245": {
-  "key": "a02Ka00000kTh5bIAC",
-  "subject": "[Accessibility][Reports] Grouped Row Header Checkboxes Lack Accessible Role in Action Mode",
-  "product": "Disability and Product Accessibility",
-  "cloud": "Platform",
-  "created": "2025-10-17",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-06": 0
   }
  },
  "KI-57434": {
@@ -6086,21 +5649,6 @@
    "2026-11-06": 0
   }
  },
- "KI-76603": {
-  "key": "a02g700000BpjPlAAJ",
-  "subject": "Flow Execution Fails with Published Data Sources Using OAuth or Snowflake Key-Pair Authentication in Tableau Cloud",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2026-10-15",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
  "KI-74159": {
   "key": "a02g7000006uvg5AAA",
   "subject": "[Accessibility] Experience Site login page meta viewport tag limits maximum zoom level to 200% on mobile devices",
@@ -6117,141 +5665,6 @@
    "2026-11-06": 2
   }
  },
- "KI-74229": {
-  "key": "a02g7000006wezJAAQ",
-  "subject": "Search Index build job fails when large files are included",
-  "product": "Search Index",
-  "cloud": "Data Cloud",
-  "created": "2026-08-12",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-71695": {
-  "key": "a02Ka00000mGqVzIAK",
-  "subject": "Invalid_csrf Error During CDP OAuth Flow Prevents Activation Target Setup",
-  "product": "Activation & Activation Targets",
-  "cloud": "Data Cloud",
-  "created": "2026-06-01",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "In Review"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-73821": {
-  "key": "a02g7000006ipOLAAY",
-  "subject": "[BOX] - filter zero-length files in extract phase.",
-  "product": "Data Streams",
-  "cloud": "Data Cloud",
-  "created": "2026-07-30",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-67917": {
-  "key": "a02Ka00000mQbi0IAC",
-  "subject": "Hybrid Search Index fails when processing large data volumes (approximately 35 million records).",
-  "product": "Search Index",
-  "cloud": "Data Cloud",
-  "created": "2026-01-28",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Working as Expected"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-74401": {
-  "key": "a02g7000007DBRRAA4",
-  "subject": "Datakit Deploy Connector dropdown for IngestionAPI Streams not displayed in Japanese UI",
-  "product": "Data Kits",
-  "cloud": "Data Cloud",
-  "created": "2026-08-19",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 2
-  }
- },
- "KI-02269": {
-  "key": "a028c00000gAwXwAAK",
-  "subject": "Flows with output variables on custom object give activation warning in organizations with namespace",
-  "product": "Lightning Flow",
-  "cloud": "Platform",
-  "created": "2019-10-22",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 13
-  }
- },
- "KI-75577": {
-  "key": "a02g7000009xMtlAAE",
-  "subject": "Creating a Search Index on .aspx file types is not supported",
-  "product": "Search Index",
-  "cloud": "Data Cloud",
-  "created": "2026-09-18",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "In Review"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-75103": {
-  "key": "a02g7000008xuzFAAQ",
-  "subject": "Data 360: Search Index with Attachments fails in a Data Space after deploying a Content Bundle to both default and custom Data Spaces",
-  "product": "Search Index",
-  "cloud": "Data Cloud",
-  "created": "2026-09-07",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "In Review"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-73038": {
-  "key": "a02g7000005rlabAAA",
-  "subject": "\"The flow run failed because it exceeded the processing time limit\" Error Appears On Tableau Cloud For A Flow Running Longer Than 6 Hours",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2026-07-08",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Working as Expected"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
  "KI-76102": {
   "key": "a02g700000B4vMLAAZ",
   "subject": "Data Cloud SFTP data stream remains in Error status and does not recover after a connection timeout",
@@ -6263,141 +5676,6 @@
   "status": {
    "2026-11-06": "Solution in Progress",
    "2026-11-20": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-74553": {
-  "key": "a02g7000007c6gHAAQ",
-  "subject": "When adding more then one file from sharepoint to the Document AI it only processes the 1st file and adds it to the output for it.",
-  "product": "Document AI",
-  "cloud": "Data Cloud",
-  "created": "2026-08-24",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-69055": {
-  "key": "a02Ka00000mlvPjIAI",
-  "subject": "DataBricks to Data Cloud connection via Data Share results in BAD_REQUEST error",
-  "product": "Data Lake Objects",
-  "cloud": "Data Cloud",
-  "created": "2026-03-06",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-76985": {
-  "key": "a02g700000CUP25AAH",
-  "subject": "Agentforce (ASA) per-turn language auto-detection overrides $Context.EndUserLanguage and responds in the wrong locale (e.g., English detected → en_AU)",
-  "product": "AgentForce",
-  "cloud": "Service",
-  "created": "2026-10-26",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 13
-  }
- },
- "KI-53848": {
-  "key": "a028c00000ziSBqAAM",
-  "subject": "Marketing Cloud email sends can fail for \"Violation of PRIMARY KEY\" when InsertDE AMPscript is present",
-  "product": "Marketing Cloud Platform",
-  "cloud": "Marketing",
-  "created": "2024-10-28",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 3
-  }
- },
- "KI-48441": {
-  "key": "a028c00000zIFjGAAW",
-  "subject": "Scheduling multiple push messages with same send date and audiences can result in zero/partial sends.",
-  "product": "Mobile Studio",
-  "cloud": "Marketing",
-  "created": "2024-05-17",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-17067": {
-  "key": "a028c00000mNTzKAAW",
-  "subject": "A partially sent batch can be marked as fully sent in _Sent data view",
-  "product": "Messaging Platform",
-  "cloud": "Marketing",
-  "created": "2023-01-05",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 4
-  }
- },
- "KI-70100": {
-  "key": "a02Ka00000mnAP7IAM",
-  "subject": "Data 360: Source DMO Fields Not Available in Retriever Configuration When Self-Relationship Exists",
-  "product": "AI Models (Retrievers)",
-  "cloud": "Data Cloud",
-  "created": "2026-04-09",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deploying"
-  },
-  "affected": {
-   "2026-11-06": 5
-  }
- },
- "KI-74434": {
-  "key": "a02g7000007GMgTAAW",
-  "subject": "Document AI output DLO returns zero records.",
-  "product": "Document AI",
-  "cloud": "Data Cloud",
-  "created": "2026-08-19",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 2
-  }
- },
- "KI-68240": {
-  "key": "a02Ka00000mQsTgIAK",
-  "subject": "Household IDR Discrepancy – Expected Merge Did Not Occur when using 'Exact Normalized' with Address Line 1",
-  "product": "Identity Resolution",
-  "cloud": "Data Cloud",
-  "created": "2026-02-09",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
   },
   "affected": {
    "2026-11-06": 1
@@ -6420,306 +5698,6 @@
    "2026-11-13": 8
   }
  },
- "KI-71921": {
-  "key": "a02Ka00000mGy9qIAC",
-  "subject": "Intermittently console tab displays blank screen with no data after voice call arrival or rapid tab switching",
-  "product": "Lightning Experience",
-  "cloud": "Platform",
-  "created": "2026-06-05",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Working as Expected"
-  },
-  "affected": {
-   "2026-11-06": 10
-  }
- },
- "KI-51343": {
-  "key": "a028c00000zKz9zAAC",
-  "subject": "Sent counts are incorrect with sends with a large amount of RaiseErrors",
-  "product": "Email Studio",
-  "cloud": "Marketing",
-  "created": "2024-08-12",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 2
-  }
- },
- "KI-40080": {
-  "key": "a028c00000uVgHnAAK",
-  "subject": "Send Logging - Database issues lead to duplicate send log entries",
-  "product": "Email Studio",
-  "cloud": "Marketing",
-  "created": "2023-07-28",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 11
-  }
- },
- "KI-02583": {
-  "key": "a028c00000gAwd0AAC",
-  "subject": "View As WebPage Link Breaks from Data Retention",
-  "product": "Email Studio",
-  "cloud": "Marketing",
-  "created": "2022-06-29",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 3
-  }
- },
- "KI-14461": {
-  "key": "a028c00000j5kCrAAI",
-  "subject": "RedirectTo() with an anchor tag with Web Analytics Connector enabled does not move the anchor tag to the end",
-  "product": "Messaging Platform",
-  "cloud": "Marketing",
-  "created": "2022-11-11",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 21
-  }
- },
- "KI-72113": {
-  "key": "a02Ka00000mH5b3IAC",
-  "subject": "Error when attempting to publish a workbook downloaded from a custom domain using Tableau Desktop.",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2026-06-11",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-70936": {
-  "key": "a02Ka00000mFRVEIA4",
-  "subject": "Tableau Prep: Language Change Not Fully Translating Calculation Reference Options",
-  "product": "Tableau Prep Builder",
-  "cloud": "Tableau",
-  "created": "2026-05-05",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-74517": {
-  "key": "a02g7000007TMFdAAO",
-  "subject": "NPC Fundraising: Gift Soft Credit Amount and Percentage Values are Unexpectedly Recalculated During Gift Processing",
-  "product": "Nonprofit Cloud: Fundraising",
-  "cloud": "Nonprofit",
-  "created": "2026-08-21",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-06": 13
-  }
- },
- "KI-55750": {
-  "key": "a028c00000zkVcOAAU",
-  "subject": "Voicemail Recordings Become Inaccessible After Some Time When Automated Interaction Logs Are Enabled",
-  "product": "Service Cloud Voice",
-  "cloud": "Service",
-  "created": "2025-01-03",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 10
-  }
- },
- "KI-66163": {
-  "key": "a02Ka00000lHrBAIA0",
-  "subject": "WebpageUrl Field is Intermittently Not Returned When Querying Data Sources on Site on UE1 Pod",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-11-17",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-65063": {
-  "key": "a02Ka00000ji9neIAA",
-  "subject": "\"Data Update Time\" Dashboard Parameter Shows Incorrect Time when Extract is Published by a Flow Output",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-10-13",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-67296": {
-  "key": "a02Ka00000llWYHIA2",
-  "subject": "Inherited Descriptions Dialog Displays Field Name (Copy) Rather Than Actual Field Name.",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2026-01-05",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-67556": {
-  "key": "a02Ka00000lmOz4IAE",
-  "subject": "Webhooks DatasourceCreated event fires twice when an existing datasource is modified.",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2026-01-15",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-70949": {
-  "key": "a02Ka00000mFSF0IAO",
-  "subject": "In Tableau Pulse On Tableau Cloud A Bad Request Error Appears When Searching If There Are A Large Number Of Data Sources",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2026-05-05",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-70990": {
-  "key": "a02Ka00000mFTQbIAO",
-  "subject": "\"No entity found for query\" when loading or refreshing a Virtual Connection on Tableau Server or Tableau Cloud",
-  "product": "Tableau Server",
-  "cloud": "Tableau",
-  "created": "2026-05-07",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-65373": {
-  "key": "a02Ka00000kTsU7IAK",
-  "subject": "When selecting the 'Test Connection' button, an error occurs for Snowflake Key Pair authentication via Tableau Cloud with embedded credentials: [1.1 ]",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-10-22",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 3
-  }
- },
- "KI-63267": {
-  "key": "a02Ka00000iINJGIA4",
-  "subject": "Error \"Unable to load metadata for the column\" Occurs When Using a Parameter to Switch Excel Files in Tableau Prep Builder",
-  "product": "Tableau Prep Builder",
-  "cloud": "Tableau",
-  "created": "2025-08-20",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-76899": {
-  "key": "a02g700000CDwP3AAL",
-  "subject": "Mule event-id (Correlation ID) omits from application logs during reconnection and request retry",
-  "product": "MuleSoft Runtime 4",
-  "cloud": "MuleSoft",
-  "created": "2026-10-22",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution in Progress"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-76496": {
-  "key": "a02g700000Ba9mPAAR",
-  "subject": "Survey Invitations and Responses related list on iPad shows different column labels than web",
-  "product": "Public Sector Health",
-  "cloud": "Healthcare & Life Sciences",
-  "created": "2026-10-13",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-76176": {
-  "key": "a02g700000B9fFJAAZ",
-  "subject": "Industries CME - Account Hierarchy Maintenance job leaves All Triggers custom setting turned off if the batch job is aborted or fails",
-  "product": "Industries CPQ",
-  "cloud": "Communications",
-  "created": "2026-10-06",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
  "KI-71686": {
   "key": "a02Ka00000mGqQVIA0",
   "subject": "An Error Referencing Undefined Field When Using Localized Parameter Captions in New Content Web Authoring",
@@ -6731,171 +5709,6 @@
   "status": {
    "2026-11-06": "Solution in Progress",
    "2026-11-14": "Solution Scheduled"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-27575": {
-  "key": "a028c00000qQ2UyAAK",
-  "subject": "Query string parameters used to apply filters that use same field name generate incorrect SOQL query",
-  "product": "Uncategorized",
-  "cloud": "Uncategorized",
-  "created": "2013-08-09",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-19257": {
-  "key": "a028c00000qPwt9AAC",
-  "subject": "Force.com site daily limits are defined as Integer in the Enterprise WSDL, but API returns Double.",
-  "product": "Uncategorized",
-  "cloud": "Uncategorized",
-  "created": "2013-04-15",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Closed"
-  },
-  "affected": {
-   "2026-11-06": 4
-  }
- },
- "KI-63141": {
-  "key": "a02Ka00000iH7srIAC",
-  "subject": "Graphiql queries for folder names for fields are being returned as NULL",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-08-14",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 2
-  }
- },
- "KI-71241": {
-  "key": "a02Ka00000mGGGZIA4",
-  "subject": "The Marketing Cloud Next Web Connector is encountering a `DUPLICATE_ROW` error in the corresponding Website Engagement PR (Problem Records) DLO.",
-  "product": "Data Streams",
-  "cloud": "Data Cloud",
-  "created": "2026-05-15",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 7
-  }
- },
- "KI-62464": {
-  "key": "a02Ka00000hH3HrIAK",
-  "subject": "Tableau Cloud: Activity Logs, project name is NULL",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-07-23",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 2
-  }
- },
- "KI-62262": {
-  "key": "a02Ka00000hDUKAIA4",
-  "subject": "Missing Dashboard IDs in GraphQL Responses on Tableau Cloud",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-07-16",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 4
-  }
- },
- "KI-61191": {
-  "key": "a02Ka00000ftdUhIAI",
-  "subject": "Fields used in calculated fields are not clickable when viewing field details in Lineage, if the calculated field contains multi-line comments",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-06-17",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 0
-  }
- },
- "KI-61005": {
-  "key": "a02Ka00000fs6DYIAY",
-  "subject": "When querying metadata via GraphQL, some content items return null values on Tableau Cloud",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-06-11",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 10
-  }
- },
- "KI-60638": {
-  "key": "a02Ka00000fBHHwIAO",
-  "subject": "Unexpected Error When Accessing External Assets on Tableau Cloud",
-  "product": "Tableau Cloud",
-  "cloud": "Tableau",
-  "created": "2025-05-30",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "Solution Deployed"
-  },
-  "affected": {
-   "2026-11-06": 2
-  }
- },
- "KI-74116": {
-  "key": "a02g7000006tuMHAAY",
-  "subject": "Data360 - Feedback and Agentforce Analytics Foundations Semantic Data Model Report Subscription Issue",
-  "product": "Reports",
-  "cloud": "Data Cloud",
-  "created": "2026-08-10",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "In Review"
-  },
-  "affected": {
-   "2026-11-06": 1
-  }
- },
- "KI-75107": {
-  "key": "a02g7000008yPmvAAE",
-  "subject": "Data360 - CustomEntity$null Issue when editing reports for SDM",
-  "product": "Reports",
-  "cloud": "Data Cloud",
-  "created": "2026-09-07",
-  "firstSeen": "2026-11-06",
-  "lastSeen": "2026-11-06",
-  "status": {
-   "2026-11-06": "In Review"
   },
   "affected": {
    "2026-11-06": 0
@@ -8336,7 +7149,7 @@
   "cloud": "Data Cloud",
   "created": "2026-09-30",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-07": "In Review",
    "2026-11-19": "Solution in Progress",
@@ -11135,10 +9948,11 @@
   "cloud": "Revenue",
   "created": "2026-11-10",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-11-25",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-11": "In Review",
-   "2026-11-25": "Solution in Progress"
+   "2026-11-25": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-11": 1
@@ -11804,7 +10618,7 @@
   "cloud": "Commerce",
   "created": "2026-10-22",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-11": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -12122,7 +10936,7 @@
   "cloud": "MuleSoft",
   "created": "2026-11-11",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-12": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -12266,10 +11080,11 @@
   "cloud": "Analytics",
   "created": "2026-11-11",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-12": "In Review",
-   "2026-12-02": "Solution in Progress"
+   "2026-12-02": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-12": 0,
@@ -13390,7 +12205,7 @@
   "cloud": "Data Cloud",
   "created": "2026-10-28",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-12": "In Review",
    "2026-12-05": "Solution Scheduled"
@@ -14221,7 +13036,7 @@
   "cloud": "Data Cloud",
   "created": "2026-11-12",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-13": "In Review",
    "2026-11-21": "Solution in Progress",
@@ -15324,10 +14139,11 @@
   "cloud": "Analytics",
   "created": "2026-11-12",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-14": "In Review",
-   "2026-11-23": "Solution in Progress"
+   "2026-11-23": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-14": 1
@@ -15559,7 +14375,7 @@
   "cloud": "Your Salesforce Experience",
   "created": "2026-10-09",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-14": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -16940,7 +15756,7 @@
   "cloud": "Tableau",
   "created": "2026-11-16",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-17": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -19010,7 +17826,7 @@
   "cloud": "Media",
   "created": "2026-11-18",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-19": "In Review",
    "2026-11-27": "Solution in Progress"
@@ -19799,10 +18615,11 @@
   "cloud": "Service",
   "created": "2026-11-19",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-20": "In Review",
-   "2026-11-30": "Solution in Progress"
+   "2026-11-30": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-20": 0
@@ -20182,7 +18999,7 @@
   "cloud": "Platform",
   "created": "2026-11-19",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-20": "In Review",
    "2026-12-02": "Solution in Progress"
@@ -22911,9 +21728,10 @@
   "cloud": "Media",
   "created": "2026-10-07",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-11-24",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-11-24": "In Review"
+   "2026-11-24": "In Review",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-24": 0
@@ -23166,9 +21984,10 @@
   "cloud": "MuleSoft",
   "created": "2026-08-05",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-11-24",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-11-24": "Solution in Progress"
+   "2026-11-24": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-24": 2
@@ -23775,7 +22594,7 @@
   "cloud": "Sales",
   "created": "2026-11-23",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-25": "Solution in Progress",
    "2026-12-03": "In Review",
@@ -23979,9 +22798,10 @@
   "cloud": "Commerce",
   "created": "2026-01-23",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-11-25",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-11-25": "Solution in Progress"
+   "2026-11-25": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-25": 2
@@ -25098,9 +23918,10 @@
   "cloud": "Tableau",
   "created": "2025-03-17",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-11-27",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-11-26": "Solution in Progress"
+   "2026-11-26": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-26": 1
@@ -25190,7 +24011,7 @@
   "cloud": "Lightning Platform",
   "created": "2026-10-23",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-26": "Solution in Progress",
    "2026-12-02": "Solution Scheduled"
@@ -25462,7 +24283,7 @@
   "cloud": "Experience",
   "created": "2023-10-13",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-26": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -25479,7 +24300,7 @@
   "cloud": "Platform",
   "created": "2026-09-17",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-26": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -25662,13 +24483,14 @@
   "cloud": "Field Service",
   "created": "2026-11-27",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-27": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
   },
   "affected": {
-   "2026-11-27": 1
+   "2026-11-27": 1,
+   "2026-12-07": 2
   }
  },
  "KI-78317": {
@@ -25693,7 +24515,7 @@
   "cloud": "Einstein",
   "created": "2026-11-26",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-27": "Solution in Progress",
    "2026-12-05": "In Review"
@@ -25868,9 +24690,10 @@
   "cloud": "Commerce",
   "created": "2026-11-26",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-11-27": "Solution in Progress"
+   "2026-11-27": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-11-27": 0,
@@ -26055,7 +24878,7 @@
   "cloud": "Tableau",
   "created": "2026-11-26",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-27": "In Review",
    "2026-12-05": "Solution Scheduled"
@@ -26863,7 +25686,7 @@
   "cloud": "Tableau",
   "created": "2026-11-30",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-30": "In Review"
   },
@@ -26879,7 +25702,7 @@
   "cloud": "Revenue",
   "created": "2026-11-30",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-30": "Solution in Progress"
   },
@@ -26895,7 +25718,7 @@
   "cloud": "Platform",
   "created": "2026-11-30",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-11-30": "In Review"
   },
@@ -27127,7 +25950,7 @@
   "cloud": "Communications",
   "created": "2026-12-01",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-02": "Solution in Progress",
@@ -27144,7 +25967,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-01",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-02": "Solution Scheduled"
@@ -27160,7 +25983,7 @@
   "cloud": "Commerce",
   "created": "2026-12-01",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27175,7 +25998,7 @@
   "cloud": "Search",
   "created": "2026-12-01",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27190,7 +26013,7 @@
   "cloud": "Sales",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-02": "Solution in Progress",
@@ -27207,7 +26030,7 @@
   "cloud": "Tableau",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27222,7 +26045,7 @@
   "cloud": "Revenue",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27237,7 +26060,7 @@
   "cloud": "Marketing",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress"
   },
@@ -27253,7 +26076,7 @@
   "cloud": "Revenue",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27269,7 +26092,7 @@
   "cloud": "Tableau",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-05": "Solution Deployed"
@@ -27285,7 +26108,7 @@
   "cloud": "Marketing",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27301,7 +26124,7 @@
   "cloud": "MuleSoft",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress"
   },
@@ -27317,7 +26140,7 @@
   "cloud": "Commerce",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress"
   },
@@ -27332,7 +26155,7 @@
   "cloud": "Marketing",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27347,7 +26170,7 @@
   "cloud": "Tableau",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-03": "Solution Scheduled"
@@ -27363,7 +26186,7 @@
   "cloud": "Tableau",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-04": "Solution in Progress"
@@ -27379,7 +26202,7 @@
   "cloud": "Data Cloud",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-03": "Solution Scheduled"
@@ -27395,7 +26218,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-03": "Solution Scheduled"
@@ -27411,7 +26234,7 @@
   "cloud": "Data Cloud",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution Deploying"
   },
@@ -27426,7 +26249,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-02": "Solution Scheduled"
@@ -27442,7 +26265,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress"
   },
@@ -27457,7 +26280,7 @@
   "cloud": "MuleSoft",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27472,7 +26295,7 @@
   "cloud": "Platform",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution Scheduled"
   },
@@ -27487,7 +26310,7 @@
   "cloud": "Platform",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27502,7 +26325,7 @@
   "cloud": "Industries",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-03": "Solution in Progress"
@@ -27518,7 +26341,7 @@
   "cloud": "Service",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27533,7 +26356,7 @@
   "cloud": "Field Service",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27548,7 +26371,7 @@
   "cloud": "MuleSoft",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-02": "Solution Scheduled"
@@ -27565,7 +26388,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution Scheduled"
   },
@@ -27580,7 +26403,7 @@
   "cloud": "Consumer Goods",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27597,7 +26420,7 @@
   "cloud": "Service",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27612,7 +26435,7 @@
   "cloud": "Marketing App",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution Deploying"
   },
@@ -27627,7 +26450,7 @@
   "cloud": "Marketing",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27644,7 +26467,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -27660,7 +26483,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Closed"
   },
@@ -27675,7 +26498,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-03": "Solution Scheduled"
@@ -27693,7 +26516,7 @@
   "cloud": "Field Service",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27708,7 +26531,7 @@
   "cloud": "Communications",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27723,7 +26546,7 @@
   "cloud": "Marketing App",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27739,7 +26562,7 @@
   "cloud": "Education",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -27755,7 +26578,7 @@
   "cloud": "Financial Services",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review",
    "2026-12-04": "Solution in Progress"
@@ -27771,7 +26594,7 @@
   "cloud": "Analytics",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "In Review"
   },
@@ -27786,7 +26609,7 @@
   "cloud": "Sales",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress"
   },
@@ -27795,7 +26618,8 @@
    "2026-12-02": 13,
    "2026-12-03": 14,
    "2026-12-04": 16,
-   "2026-12-05": 17
+   "2026-12-05": 17,
+   "2026-12-07": 18
   }
  },
  "KI-78349": {
@@ -27805,7 +26629,7 @@
   "cloud": "Einstein",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution Scheduled"
   },
@@ -27820,7 +26644,7 @@
   "cloud": "Loyalty Management",
   "created": "2026-11-30",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution Scheduled"
   },
@@ -28080,7 +26904,7 @@
   "cloud": "Platform",
   "created": "2026-09-16",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-01": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -28291,7 +27115,7 @@
   "cloud": "Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28306,7 +27130,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-02",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-03": "Solution in Progress",
@@ -28323,7 +27147,7 @@
   "cloud": "Sales",
   "created": "2026-12-02",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28338,7 +27162,7 @@
   "cloud": "Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution in Progress"
   },
@@ -28353,7 +27177,7 @@
   "cloud": "Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28369,7 +27193,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-03": "Solution in Progress"
@@ -28385,7 +27209,7 @@
   "cloud": "Sales",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28400,7 +27224,7 @@
   "cloud": "Platform",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28415,7 +27239,7 @@
   "cloud": "Sales",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28430,7 +27254,7 @@
   "cloud": "Sales",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28446,7 +27270,7 @@
   "cloud": "Platform",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28461,7 +27285,7 @@
   "cloud": "Tableau",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution Scheduled"
   },
@@ -28476,7 +27300,7 @@
   "cloud": "Experience",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28491,9 +27315,10 @@
   "cloud": "Field Service",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-12-02": "In Review"
+   "2026-12-02": "In Review",
+   "2026-12-07": "Solution in Progress"
   },
   "affected": {
    "2026-12-02": 0
@@ -28506,7 +27331,7 @@
   "cloud": "Sales",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28521,7 +27346,7 @@
   "cloud": "Platform",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28536,7 +27361,7 @@
   "cloud": "Revenue",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution in Progress"
   },
@@ -28553,7 +27378,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-03": "Solution in Progress"
@@ -28569,7 +27394,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28587,7 +27412,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution Scheduled"
   },
@@ -28602,7 +27427,7 @@
   "cloud": "Analytics",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution in Progress"
   },
@@ -28617,7 +27442,7 @@
   "cloud": "Marketing",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28632,7 +27457,7 @@
   "cloud": "Cross-Platform Features",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28647,7 +27472,7 @@
   "cloud": "Field Service",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution in Progress",
    "2026-12-03": "Solution Scheduled"
@@ -28663,7 +27488,7 @@
   "cloud": "Analytics",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28678,7 +27503,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution in Progress",
    "2026-12-04": "Solution Scheduled"
@@ -28709,7 +27534,7 @@
   "cloud": "Field Service",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-03": "Solution in Progress"
@@ -28725,7 +27550,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-05": "Solution in Progress"
@@ -28741,7 +27566,7 @@
   "cloud": "Revenue",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28756,7 +27581,7 @@
   "cloud": "Experience",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28771,7 +27596,7 @@
   "cloud": "Employee Experience",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-05": "Solution in Progress"
@@ -28787,7 +27612,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28802,7 +27627,7 @@
   "cloud": "Platform",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28817,7 +27642,7 @@
   "cloud": "Consumer Goods",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution in Progress"
   },
@@ -28832,7 +27657,7 @@
   "cloud": "Education",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution Scheduled"
   },
@@ -28847,7 +27672,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-03": "Solution in Progress"
@@ -28878,7 +27703,7 @@
   "cloud": "Mobile",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28893,7 +27718,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution Scheduled"
   },
@@ -28908,7 +27733,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-01",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "Solution Scheduled"
   },
@@ -28939,7 +27764,7 @@
   "cloud": "Tableau",
   "created": "2026-11-30",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-04": "Solution in Progress"
@@ -28955,7 +27780,7 @@
   "cloud": "Commerce",
   "created": "2026-11-30",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review"
   },
@@ -28970,7 +27795,7 @@
   "cloud": "Communications",
   "created": "2026-10-27",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-02": "In Review",
    "2026-12-05": "Solution in Progress"
@@ -29347,7 +28172,7 @@
   "cloud": "Education",
   "created": "2026-12-03",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29362,7 +28187,7 @@
   "cloud": "Platform",
   "created": "2026-12-03",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29377,7 +28202,7 @@
   "cloud": "Experience",
   "created": "2026-12-03",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29392,7 +28217,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-03",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29407,7 +28232,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29422,7 +28247,7 @@
   "cloud": "Sales",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29438,7 +28263,7 @@
   "cloud": "Marketing Intelligence App (on Data Cloud)",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29453,7 +28278,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution in Progress"
   },
@@ -29468,7 +28293,7 @@
   "cloud": "Marketing",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29483,7 +28308,7 @@
   "cloud": "Marketing",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29498,7 +28323,7 @@
   "cloud": "Sales",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29513,7 +28338,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29528,13 +28353,14 @@
   "cloud": "Platform",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
   "affected": {
    "2026-12-03": 0,
-   "2026-12-04": 1
+   "2026-12-04": 1,
+   "2026-12-07": 2
   }
  },
  "KI-78470": {
@@ -29544,7 +28370,7 @@
   "cloud": "Salesforce Payments",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution in Progress"
   },
@@ -29559,7 +28385,7 @@
   "cloud": "Marketing",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution Deploying"
   },
@@ -29574,7 +28400,7 @@
   "cloud": "Tableau",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29590,7 +28416,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29605,7 +28431,7 @@
   "cloud": "Field Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution Scheduled"
   },
@@ -29622,7 +28448,7 @@
   "cloud": "Platform",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29637,7 +28463,7 @@
   "cloud": "Commerce",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29652,7 +28478,7 @@
   "cloud": "Sales",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29668,7 +28494,7 @@
   "cloud": "Employee Experience",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29683,7 +28509,7 @@
   "cloud": "Revenue",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution Scheduled"
   },
@@ -29698,7 +28524,7 @@
   "cloud": "Marketing App",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29713,7 +28539,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution in Progress"
   },
@@ -29728,7 +28554,7 @@
   "cloud": "Your Salesforce Experience",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29744,7 +28570,7 @@
   "cloud": "Field Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution in Progress"
   },
@@ -29759,7 +28585,7 @@
   "cloud": "Consumer Goods",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29774,7 +28600,7 @@
   "cloud": "Sales",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29789,7 +28615,7 @@
   "cloud": "Platform",
   "created": "2026-12-02",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29804,7 +28630,7 @@
   "cloud": "Analytics",
   "created": "2026-12-01",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "In Review"
   },
@@ -29819,7 +28645,7 @@
   "cloud": "Cross-Platform Features",
   "created": "2026-12-01",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution in Progress"
   },
@@ -29834,9 +28660,10 @@
   "cloud": "Platform",
   "created": "2026-09-14",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-12-03": "Solution in Progress"
+   "2026-12-03": "Solution in Progress",
+   "2026-12-07": "Solution Scheduled"
   },
   "affected": {
    "2026-12-03": 1
@@ -30270,7 +29097,7 @@
   "cloud": "Platform",
   "created": "2026-10-05",
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-03": "Solution in Progress"
   },
@@ -30285,7 +29112,7 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -30302,7 +29129,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30317,7 +29144,7 @@
   "cloud": "Field Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30333,7 +29160,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-04",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution Deploying"
   },
@@ -30348,7 +29175,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-04",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -30364,7 +29191,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress",
    "2026-12-06": "Solution Scheduled"
@@ -30380,7 +29207,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30395,7 +29222,7 @@
   "cloud": "Sales",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30411,7 +29238,7 @@
   "cloud": "Platform",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30426,7 +29253,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30442,7 +29269,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30457,7 +29284,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30473,7 +29300,7 @@
   "cloud": "Platform",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30488,7 +29315,7 @@
   "cloud": "Analytics",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30504,7 +29331,7 @@
   "cloud": "Commerce",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30519,7 +29346,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30534,7 +29361,7 @@
   "cloud": "Nonprofit",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30550,7 +29377,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30565,7 +29392,7 @@
   "cloud": "Sales",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30580,7 +29407,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30595,7 +29422,7 @@
   "cloud": "Marketing App",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution Scheduled"
   },
@@ -30611,7 +29438,7 @@
   "cloud": "Commerce",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30627,7 +29454,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30643,7 +29470,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30659,7 +29486,7 @@
   "cloud": "Sales",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30674,7 +29501,7 @@
   "cloud": "Financial Services",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
@@ -30689,7 +29516,7 @@
   "cloud": "Marketing",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30704,7 +29531,7 @@
   "cloud": "Cross-Platform Features",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -30721,7 +29548,7 @@
   "cloud": "Commerce",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution Scheduled"
   },
@@ -30737,7 +29564,7 @@
   "cloud": "Communications",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress",
    "2026-12-06": "Solution Scheduled"
@@ -30753,7 +29580,7 @@
   "cloud": "Tableau",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30768,7 +29595,7 @@
   "cloud": "Platform",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30783,7 +29610,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30798,7 +29625,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution Scheduled"
   },
@@ -30813,7 +29640,7 @@
   "cloud": "Revenue",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30828,7 +29655,7 @@
   "cloud": "Marketing Intelligence App (on Data Cloud)",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30843,7 +29670,7 @@
   "cloud": "Commerce",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution Scheduled"
   },
@@ -30858,7 +29685,7 @@
   "cloud": "Service",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30873,7 +29700,7 @@
   "cloud": "Revenue",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30888,7 +29715,7 @@
   "cloud": "Marketing App",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30904,12 +29731,13 @@
   "cloud": "Platform",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress"
   },
   "affected": {
-   "2026-12-04": 1
+   "2026-12-04": 1,
+   "2026-12-07": 3
   }
  },
  "KI-78486": {
@@ -30919,7 +29747,7 @@
   "cloud": "Sales",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30935,7 +29763,7 @@
   "cloud": "Marketing",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30950,7 +29778,7 @@
   "cloud": "Field Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution Scheduled"
   },
@@ -30965,7 +29793,7 @@
   "cloud": "Field Service",
   "created": "2026-12-02",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30980,7 +29808,7 @@
   "cloud": "Platform",
   "created": "2026-12-02",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -30995,7 +29823,7 @@
   "cloud": "Field Service",
   "created": "2026-11-30",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "In Review"
   },
@@ -31430,7 +30258,7 @@
   "cloud": "Sales",
   "created": "2026-10-22",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-04": "Solution in Progress",
    "2026-12-05": "Solution Scheduled"
@@ -31566,7 +30394,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-05",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31581,7 +30409,7 @@
   "cloud": "Sales",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31596,7 +30424,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31611,7 +30439,7 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31626,7 +30454,7 @@
   "cloud": "Marketing",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Scheduled"
   },
@@ -31641,9 +30469,10 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-12-05": "In Review"
+   "2026-12-05": "In Review",
+   "2026-12-07": "Solution in Progress"
   },
   "affected": {
    "2026-12-05": 0
@@ -31656,7 +30485,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31671,12 +30500,13 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
   "affected": {
-   "2026-12-05": 0
+   "2026-12-05": 0,
+   "2026-12-07": 2
   }
  },
  "KI-78577": {
@@ -31686,7 +30516,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -31701,7 +30531,7 @@
   "cloud": "Sales",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31716,7 +30546,7 @@
   "cloud": "Education",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -31731,7 +30561,7 @@
   "cloud": "Sales",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31746,7 +30576,7 @@
   "cloud": "Marketing",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31761,7 +30591,7 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31776,7 +30606,7 @@
   "cloud": "Platform",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31791,7 +30621,7 @@
   "cloud": "MuleSoft",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31806,7 +30636,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31822,7 +30652,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31837,7 +30667,7 @@
   "cloud": "Data Cloud",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31852,7 +30682,7 @@
   "cloud": "Analytics",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31867,7 +30697,7 @@
   "cloud": "Platform",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31882,7 +30712,7 @@
   "cloud": "Communications",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress",
    "2026-12-06": "Solution Scheduled"
@@ -31898,7 +30728,7 @@
   "cloud": "Employee Experience",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31913,7 +30743,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -31928,7 +30758,7 @@
   "cloud": "Platform",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31943,7 +30773,7 @@
   "cloud": "Essentials",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31958,7 +30788,7 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31973,7 +30803,7 @@
   "cloud": "Commerce",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -31988,7 +30818,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32003,7 +30833,7 @@
   "cloud": "Healthcare & Life Sciences",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Scheduled"
   },
@@ -32018,7 +30848,7 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32033,7 +30863,7 @@
   "cloud": "Platform",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32048,7 +30878,7 @@
   "cloud": "Service",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32063,7 +30893,7 @@
   "cloud": "Sales",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32078,7 +30908,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32093,7 +30923,7 @@
   "cloud": "Tableau",
   "created": "2026-12-04",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32108,7 +30938,7 @@
   "cloud": "Platform",
   "created": "2026-12-03",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32123,7 +30953,7 @@
   "cloud": "Commerce",
   "created": "2026-12-03",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "In Review"
   },
@@ -32138,7 +30968,7 @@
   "cloud": "Experience",
   "created": "2026-12-01",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32153,7 +30983,7 @@
   "cloud": "Platform",
   "created": "2025-02-17",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Closed"
   },
@@ -32168,7 +30998,7 @@
   "cloud": "Service",
   "created": "2026-05-26",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32183,7 +31013,7 @@
   "cloud": "Tableau",
   "created": "2026-07-27",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Deployed"
   },
@@ -32198,7 +31028,7 @@
   "cloud": "Tableau",
   "created": "2026-03-03",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Deployed"
   },
@@ -32213,7 +31043,7 @@
   "cloud": "Tableau",
   "created": "2026-07-30",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Deployed"
   },
@@ -32228,7 +31058,7 @@
   "cloud": "Tableau",
   "created": "2026-10-28",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Deployed"
   },
@@ -32243,7 +31073,7 @@
   "cloud": "Tableau",
   "created": "2026-07-27",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Deployed"
   },
@@ -32258,7 +31088,7 @@
   "cloud": "Sales",
   "created": "2026-06-26",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Closed"
   },
@@ -32273,7 +31103,7 @@
   "cloud": "Platform",
   "created": "2026-10-14",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Deploying"
   },
@@ -32288,7 +31118,7 @@
   "cloud": "Field Service",
   "created": "2026-08-21",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Closed"
   },
@@ -32303,7 +31133,7 @@
   "cloud": "Commerce",
   "created": "2026-10-08",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32318,7 +31148,7 @@
   "cloud": "Platform",
   "created": "2026-09-28",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32333,7 +31163,7 @@
   "cloud": "Service",
   "created": "2026-09-15",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32348,7 +31178,7 @@
   "cloud": "Platform",
   "created": "2025-10-08",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Scheduled"
   },
@@ -32363,7 +31193,7 @@
   "cloud": "AppExchange",
   "created": "2026-06-11",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32378,7 +31208,7 @@
   "cloud": "Platform",
   "created": "2022-06-28",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32393,7 +31223,7 @@
   "cloud": "Commerce",
   "created": "2026-01-07",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32408,7 +31238,7 @@
   "cloud": "Tableau",
   "created": "2026-09-03",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution Scheduled"
   },
@@ -32423,7 +31253,7 @@
   "cloud": "Analytics",
   "created": "2022-06-22",
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-05": "Solution in Progress"
   },
@@ -32438,7 +31268,7 @@
   "cloud": "Commerce",
   "created": "2026-10-23",
   "firstSeen": "2026-12-06",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
    "2026-12-06": "Solution in Progress"
   },
@@ -32453,12 +31283,208 @@
   "cloud": "MuleSoft",
   "created": "2025-12-04",
   "firstSeen": "2026-12-06",
-  "lastSeen": "2026-12-06",
+  "lastSeen": "2026-12-07",
   "status": {
-   "2026-12-06": "In Review"
+   "2026-12-06": "In Review",
+   "2026-12-07": "Solution in Progress"
   },
   "affected": {
    "2026-12-06": 0
+  }
+ },
+ "KI-78593": {
+  "key": "a02g700000G4jVBAAZ",
+  "subject": "Non-Admin Users Unable to Create or Edit Flows Created from Templates.",
+  "product": "Content",
+  "cloud": "Marketing App",
+  "created": "2026-12-07",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Solution Deploying"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-78592": {
+  "key": "a02g700000G4U9ZAAV",
+  "subject": "Integration Procedure Gives Incorrect Response After Enabling Clean Metadata.",
+  "product": "OmniStudio",
+  "cloud": "Platform",
+  "created": "2026-12-07",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-78591": {
+  "key": "a02g700000G4KOjAAN",
+  "subject": "DIS returns HTTP 200 with a blank or corrupted (~201-byte) AVIF when transforming a 10-bit AVIF source to AVIF output",
+  "product": "B2C Commerce",
+  "cloud": "Commerce",
+  "created": "2026-12-07",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "In Review"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-78590": {
+  "key": "a02g700000G4DLdAAN",
+  "subject": "Transcripts are not generated for video calls with longer duration.",
+  "product": "Einstein",
+  "cloud": "Sales",
+  "created": "2026-12-07",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "In Review"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-78589": {
+  "key": "a02g700000G4Au1AAF",
+  "subject": "MFA registration falls back to Built-In Authenticator / TOTP when SMS-only registration link can't be generated for external users",
+  "product": "Identity & Authentication",
+  "cloud": "Platform",
+  "created": "2026-12-06",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "In Review"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-78588": {
+  "key": "a02g700000G43kTAAR",
+  "subject": "2GP patch build fails on unchanged GenAiPlugins",
+  "product": "Agentforce",
+  "cloud": "Sales",
+  "created": "2026-12-06",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "In Review"
+  },
+  "affected": {
+   "2026-12-07": 1
+  }
+ },
+ "KI-78587": {
+  "key": "a02g700000G2qHRAAZ",
+  "subject": "Journey Builder: Late Sales Cloud Activity Result Releases Contact from Subsequent Wait Activity Prematurely",
+  "product": "Journey Builder",
+  "cloud": "Marketing",
+  "created": "2026-12-06",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "In Review"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-72699": {
+  "key": "a02g7000005gJ8DAAU",
+  "subject": "AppLocker Preventing Tableau Bridge From Launching",
+  "product": "Tableau Cloud",
+  "cloud": "Tableau",
+  "created": "2026-06-30",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Working as Expected"
+  },
+  "affected": {
+   "2026-12-07": 0
+  }
+ },
+ "KI-64404": {
+  "key": "a02Ka00000jgskDIAQ",
+  "subject": "[Accessibility] [Records] [Windows High Contrast Mode] Hover and Focus Indicator is not visible when selecting an option in a combobox",
+  "product": "Disability and Product Accessibility",
+  "cloud": "Platform",
+  "created": "2025-09-22",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "In Review"
+  },
+  "affected": {
+   "2026-12-07": 1
+  }
+ },
+ "KI-72689": {
+  "key": "a02g7000005g2c1AAA",
+  "subject": "Some User Management Activities Are Not Recorded in Activity Log",
+  "product": "Tableau Cloud",
+  "cloud": "Tableau",
+  "created": "2026-06-30",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Solution Scheduled"
+  },
+  "affected": {
+   "2026-12-07": 5
+  }
+ },
+ "KI-77203": {
+  "key": "a02g700000CtWMvAAN",
+  "subject": "Tsm Pending-changes Apply Fails With WaitForConfigure Timeout After ZooKeeper Session loss",
+  "product": "Tableau Server",
+  "cloud": "Tableau",
+  "created": "2026-10-29",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-07": 2
+  }
+ },
+ "KI-38090": {
+  "key": "a028c00000ix3zSAAQ",
+  "subject": "Product Search is not working as expected in CPQ LWC cart",
+  "product": "Industries CPQ",
+  "cloud": "Communications",
+  "created": "2023-05-03",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Closed"
+  },
+  "affected": {
+   "2026-12-07": 10
+  }
+ },
+ "KI-76070": {
+  "key": "a02g700000Ay1BZAAZ",
+  "subject": "[SFS] Field Service Scheduling actions return generic errors (\"\"SPURIOUS\" or \"FAILED TO SCHEDULE TASK\")instead of specific rule violations/constraint.",
+  "product": "Scheduling & Optimization",
+  "cloud": "Field Service",
+  "created": "2026-10-02",
+  "firstSeen": "2026-12-07",
+  "lastSeen": "2026-12-07",
+  "status": {
+   "2026-12-07": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-07": 1
   }
  }
 }

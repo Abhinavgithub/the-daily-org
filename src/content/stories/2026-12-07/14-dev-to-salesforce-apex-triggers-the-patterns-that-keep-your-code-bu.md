@@ -4,7 +4,7 @@ original_title: "Salesforce Apex Triggers: The Patterns That Keep Your Code Bulk
 url: https://dev.to/rohanmehta/salesforce-apex-triggers-the-patterns-that-keep-your-code-bulk-safe-4eg7
 source: dev.to
 source_type: community
-date: 2026-12-04
+date: 2026-12-07
 section: apex-and-platform
 personas:
   - developer
@@ -33,6 +33,7 @@ figure:
     - Query once and store in a map
     - Run one DML after the loop
     - Test with 200 records
+held_from: 2026-12-04
 ---
 
 Triggers often work with one test record and then fail in production because Salesforce runs them against batches of records. The article treats bulkification as the basic requirement for any trigger rather than an advanced topic. It recommends one trigger per object, which hands the logic to a handler class so the execution order is predictable and the code can be tested and reused.
