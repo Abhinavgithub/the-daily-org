@@ -1,0 +1,277 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-08T06:31:23.208Z",
+  "day": "2026-12-08",
+  "seconds": 83,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 6
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 1
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 9
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 0,
+      "error": "HTTP 403 (5 attempts: HTTP 403, HTTP 403, HTTP 403, HTTP 403, HTTP 403)"
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 8
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Why 65% of the Trust Work Behind One AI Agent Can Be Reused for the Next",
+      "url": "https://www.salesforce.com/blog/agentic-ai-trust-reuse/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Meet Hunter, the AI Sales Agent that Every Seller Wants in Their Corner",
+      "url": "https://www.salesforce.com/blog/hunter-sales-agent/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Reading Microsoft Fabric OneLake tables in Data 360 without copying the data",
+      "url": "https://www.salesforce.com/blog/activate-microsoft-fabric-onelake-data-salesforce-data-360-zero-copy/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Activate Microsoft Fabric OneLake Data in Salesforce Data 360 with Zero Copy File Federation"
+    },
+    {
+      "title": "How Salesforce Is Building an AI-First Back Office: Start Small, Measure, Scale",
+      "url": "https://www.salesforce.com/blog/ai-first-back-office/",
+      "source": "Salesforce Blog",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Your Workflows Are Live. Now Prove They’re Working.",
+      "url": "https://www.salesforce.com/blog/your-workflows-are-live-now-prove-theyre-working/",
+      "source": "Salesforce Blog",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Accelerate Your Life Sciences Cloud Journey: Three Signals for Choosing the Right Partner.",
+      "url": "https://www.salesforce.com/blog/life-sciences-cloud-partner-selection/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Ask (a Trailblazer’s) Slackbot",
+      "url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "5 Tips on Building Slackbot Skills for SMBs",
+      "url": "https://www.salesforce.com/blog/small-business/slackbot-skills-for-smbs/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Permission Set Groups: Managing Access at Scale",
+      "url": "https://dev.to/rohanmehta/salesforce-permission-set-groups-managing-access-at-scale-25jb",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Email Deliverability Across Salesforce: Marketing Cloud, Account Engagement & Sales Cloud Compared",
+      "url": "https://www.salesforce.com/blog/email-deliverability-across-salesforce-marketing-cloud-account-engagement-sales-cloud-compared/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 8,
+      "reason": "the same story as \"Reading Microsoft Fabric OneLake tables in Data 360 without copying the data\"; printed as a line under it"
+    },
+    {
+      "title": "Single-token decision models cut Agentforce topic-routing latency by over 30x",
+      "url": "https://engineering.salesforce.com/engineering-ai-decision-models-how-salesforce-slashed-agentforce-routing-latency-by-more-than-30x/",
+      "source": "Salesforce Engineering",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Engineering AI Decision Models: How Salesforce Slashed Agentforce Routing Latency by Over 30x"
+    },
+    {
+      "title": "Salesforce disables Motion Agents Connected App after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000284",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce disables Motion Agents Connected App after suspicious activity",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Reading Microsoft Fabric OneLake tables in Data 360 without copying the data",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Single-token decision models cut Agentforce topic-routing latency by over 30x",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 12,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 56071,
+        "output": 9763
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-08T06:32:46.400Z"
+}
