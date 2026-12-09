@@ -1,0 +1,385 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-09T06:31:15.179Z",
+  "day": "2026-12-09",
+  "seconds": 144,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 8
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 1
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 1
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 3
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 10
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 6
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 8
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+      "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+      "source": "Salesforce News",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Top Benefits of Salesforce Consulting Services for Enterprises Across the USA",
+      "url": "https://dev.to/ashapurasoftechinc/top-benefits-of-salesforce-consulting-services-for-enterprises-across-the-usa-3m1j",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Enriching Salesforce leads from Apify Server Actors without starting a run",
+      "url": "https://dev.to/kevinhall/new-apify-server-actors-in-salesforce-enrich-a-lead-without-a-run-54b2",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: New Apify Server Actors in Salesforce: enrich a lead without a run"
+    },
+    {
+      "title": "Lightning Web Components 9.7.0: fix for @api props on mixin classes",
+      "url": "https://github.com/salesforce/lwc/releases/tag/v9.7.0",
+      "source": "Lightning Web Components",
+      "outcome": "published",
+      "score": 3,
+      "reason": "printed in the Bulletin; every release of a tool is"
+    },
+    {
+      "title": "How architect review turned an AI-generated Data 360 design into a better one",
+      "url": "https://salesforcedevops.net/index.php/2026/12/08/meshmesh-maestro-architects-ai-implementation-agents-part-2/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Syngenta cut build time from 30 days to 3. Here’s how the team did it.",
+      "url": "https://www.salesforce.com/blog/syngenta-cut-build-time-from-30-days-to-3-heres-how-the-team-did-it/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+      "url": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Designing Agentforce agents that AI Skills in Coworker can call",
+      "url": "https://developer.salesforce.com/blogs/2026/12/design-agents-for-ai-skills-in-coworker",
+      "source": "Salesforce Developers Blog",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Design Agents for AI Skills in Coworker"
+    },
+    {
+      "title": "AI ROI: What You Pay For, What You Cap, and What You Get Back",
+      "url": "https://www.salesforce.com/blog/ai-roi/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Client-Level Data Models for Human Services: 6 Design Rules",
+      "url": "https://dev.to/quokkalabs/salesforce-client-level-data-models-for-human-services-6-design-rules-2oin",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Using Big Objects to archive billions of records without slowing the org",
+      "url": "https://dev.to/rohanmehta/salesforce-big-objects-storing-billions-of-records-without-slowing-your-org-dmj",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Grant Payments - How to Catch Duplicate Provider Invoices",
+      "url": "https://dev.to/quokkalabs/salesforce-grant-payments-how-to-catch-duplicate-provider-invoices-10li",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Sales Force Automation in Nepal: A Smarter Way to Manage Field Sales Teams",
+      "url": "https://dev.to/alinebms_info_/sales-force-automation-in-nepal-a-smarter-way-to-manage-field-sales-teams-9n0",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Enriching Salesforce leads with pay-per-record Apify Actors in five ways",
+      "url": "https://dev.to/kevinhall/salesforce-data-enrichment-the-usual-tools-vs-apify-actors-e52",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Salesforce data enrichment: the usual tools vs Apify Actors"
+    },
+    {
+      "title": "How Salesforce’s Help Agent Frees Up Admin Time",
+      "url": "https://www.salesforceben.com/how-salesforces-help-agent-frees-up-admin-time/",
+      "source": "Salesforce Ben",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Anthropic and OpenAI report AI-found cryptography weaknesses and accelerate PQC",
+      "url": "https://www.salesforceben.com/anthropic-and-openai-confirm-ai-found-weaknesses-in-modern-cryptography/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce re-enables Conga Connected Apps after a week-long security shutdown",
+      "url": "https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Document Generation at Enterprise Scale Without the Admin Bottleneck",
+      "url": "https://www.salesforceben.com/salesforce-document-generation-at-enterprise-scale-without-the-admin-bottleneck/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Deciding whether to renovate, rebuild or re-platform a Salesforce org",
+      "url": "https://www.salesforceben.com/salesforce-technical-debt-renovate-rebuild-or-re-platform-a-decision-guide/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Connected Apps reach end of support in Summer '27 and need migrating to External Client Apps",
+      "url": "https://www.salesforceben.com/salesforce-connected-apps-are-being-replaced-what-you-need-to-do-now/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Salesforce Connected Apps Are Being Replaced: What You Need to Do Now"
+    },
+    {
+      "title": "Salesforce suspends all Intellistack Connected Apps after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000285",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "Agentforce sessions failed to start on five instances after a routing change",
+      "url": "https://status.salesforce.com/incidents/20004634",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 6,
+      "reason": "printed in the Bulletin as an alert (incident), whatever its score"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce suspends all Intellistack Connected Apps after suspicious activity",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Agentforce sessions failed to start on five instances after a routing change",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Enriching Salesforce leads from Apify Server Actors without starting a run",
+      "outcome": "corrected"
+    },
+    {
+      "title": "How architect review turned an AI-Generated Data 360 design into a better one",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Designing Agentforce agents that AI Skills in Coworker can call",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Using Big Objects to archive billions of records without slowing the org",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Enriching Salesforce Leads with pay-per-record Apify Actors in five ways",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Anthropic and OpenAI report AI-Found cryptography weaknesses and accelerate PQC",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Salesforce re-enables Conga Connected Apps after a week-long security shutdown",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Deciding whether to renovate, rebuild or re-platform a Salesforce org",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Connected Apps reach end of Support in Summer '27 and need migrating to External Client Apps",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 24,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 119641,
+        "output": 21066
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-09T06:33:39.404Z"
+}
