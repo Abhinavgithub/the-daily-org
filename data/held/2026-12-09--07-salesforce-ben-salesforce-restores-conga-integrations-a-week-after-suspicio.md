@@ -32,6 +32,10 @@ figure:
       label: Salesforce disables Conga connections
     - when: 3 Dec
       label: Conga Connected Apps re-enabled
+also:
+  - title: Salesforce Suspends Intellistack’s Connected Apps After New Security Incident
+    url: https://www.salesforceben.com/salesforce-suspends-intellistacks-connected-apps-after-new-security-incident/
+    source: Salesforce Ben
 ---
 
 Salesforce has re-enabled connections to Conga apps a week after turning them off over suspected suspicious activity. The Conga Connected App and its associated managed packages had been cut off from customer instances, and the shutdown was reported in late November.
