@@ -8551,9 +8551,10 @@
   "cloud": "Communications",
   "created": "2026-11-11",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-11-18",
+  "lastSeen": "2026-12-11",
   "status": {
-   "2026-11-12": "In Review"
+   "2026-11-12": "In Review",
+   "2026-12-11": "Solution Scheduled"
   },
   "affected": {
    "2026-11-12": 1,
@@ -25850,7 +25851,8 @@
   "firstSeen": "2026-12-03",
   "lastSeen": "2026-12-11",
   "status": {
-   "2026-12-03": "In Review"
+   "2026-12-03": "In Review",
+   "2026-12-11": "Solution in Progress"
   },
   "affected": {
    "2026-12-03": 0
@@ -26727,9 +26729,10 @@
   "cloud": "MuleSoft",
   "created": "2026-12-03",
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-11",
   "status": {
-   "2026-12-04": "Solution in Progress"
+   "2026-12-04": "Solution in Progress",
+   "2026-12-11": "Solution Scheduled"
   },
   "affected": {
    "2026-12-04": 0
@@ -28260,7 +28263,8 @@
   "firstSeen": "2026-12-05",
   "lastSeen": "2026-12-11",
   "status": {
-   "2026-12-05": "In Review"
+   "2026-12-05": "In Review",
+   "2026-12-11": "Solution in Progress"
   },
   "affected": {
    "2026-12-05": 0
@@ -28500,7 +28504,8 @@
   },
   "affected": {
    "2026-12-05": 0,
-   "2026-12-09": 1
+   "2026-12-09": 1,
+   "2026-12-11": 2
   }
  },
  "KI-78530": {
@@ -30552,7 +30557,8 @@
   "firstSeen": "2026-12-09",
   "lastSeen": "2026-12-11",
   "status": {
-   "2026-12-09": "In Review"
+   "2026-12-09": "In Review",
+   "2026-12-11": "Solution in Progress"
   },
   "affected": {
    "2026-12-09": 0
@@ -31953,7 +31959,7 @@
   "lastSeen": "2026-12-11",
   "status": {
    "2026-12-10": "In Review",
-   "2026-12-11": "Solution in Progress"
+   "2026-12-11": "Solution Scheduled"
   },
   "affected": {
    "2026-12-10": 0
@@ -32757,7 +32763,7 @@
    "2026-12-11": "Solution in Progress"
   },
   "affected": {
-   "2026-12-11": 8
+   "2026-12-11": 10
   }
  },
  "KI-78781": {
@@ -33444,7 +33450,7 @@
   "firstSeen": "2026-12-11",
   "lastSeen": "2026-12-11",
   "status": {
-   "2026-12-11": "Solution in Progress"
+   "2026-12-11": "In Review"
   },
   "affected": {
    "2026-12-11": 0
@@ -33565,6 +33571,126 @@
   "lastSeen": "2026-12-11",
   "status": {
    "2026-12-11": "Solution Scheduled"
+  },
+  "affected": {
+   "2026-12-11": 2
+  }
+ },
+ "KI-78801": {
+  "key": "a02g700000GXTrdAAH",
+  "subject": "\"Edit in Tableau Desktop\" feature in Tableau Server 2025.x & 2026.x fails to launch Tableau Desktop for Non Default sites.",
+  "product": "Tableau Desktop",
+  "cloud": "Tableau",
+  "created": "2026-12-11",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "In Review"
+  },
+  "affected": {
+   "2026-12-11": 0
+  }
+ },
+ "KI-78799": {
+  "key": "a02g700000GX8gjAAD",
+  "subject": "Flow Builder: Copying and pasting a screen containing multiple sections returns an error (Error ID: 117479184)",
+  "product": "Lightning Flow",
+  "cloud": "Platform",
+  "created": "2026-12-11",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "In Review"
+  },
+  "affected": {
+   "2026-12-11": 0
+  }
+ },
+ "KI-78798": {
+  "key": "a02g700000GX5vlAAD",
+  "subject": "PDF presentations ignore sendByEmail; HTML sendByEmail=true without PDF fails unless Send as Links resolves for running user",
+  "product": "Life Sciences Cloud",
+  "cloud": "Healthcare & Life Sciences",
+  "created": "2026-12-11",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "In Review"
+  },
+  "affected": {
+   "2026-12-11": 0
+  }
+ },
+ "KI-78797": {
+  "key": "a02g700000GWNrVAAX",
+  "subject": "Lightning dashboard PNG download intermittently fails with \"Received NOT_FOUND error from Pupparazzi\".",
+  "product": "Analytics & Reporting",
+  "cloud": "Salesforce Personalization",
+  "created": "2026-12-11",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "In Review"
+  },
+  "affected": {
+   "2026-12-11": 0
+  }
+ },
+ "KI-78796": {
+  "key": "a02g700000GWL58AAH",
+  "subject": "User entered text is getting truncated in Approval comments field if it contains < character",
+  "product": "Lightning Flow",
+  "cloud": "Platform",
+  "created": "2026-12-11",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "In Review"
+  },
+  "affected": {
+   "2026-12-11": 0
+  }
+ },
+ "KI-78701": {
+  "key": "a02g700000GGUTxAAP",
+  "subject": "[Pipeline Inspection] Opportunity Score popovers stack; previous popover stays open when hovering another score badge",
+  "product": "Accounts & Contacts",
+  "cloud": "Sales",
+  "created": "2026-12-09",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "In Review"
+  },
+  "affected": {
+   "2026-12-11": 0
+  }
+ },
+ "KI-76074": {
+  "key": "a02g700000AxyX4AAJ",
+  "subject": "Duplicate Accept/Reject Panels for Voice Calls with Status Based Capacity Model",
+  "product": "Service Cloud Voice",
+  "cloud": "Service",
+  "created": "2026-10-02",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-11": 1
+  }
+ },
+ "KI-75034": {
+  "key": "a02g7000008l1x8AAA",
+  "subject": "Spiff Export History: \"Download\" button is greyed out for specific completed data filter exports",
+  "product": "Spiff",
+  "cloud": "Sales",
+  "created": "2026-09-04",
+  "firstSeen": "2026-12-11",
+  "lastSeen": "2026-12-11",
+  "status": {
+   "2026-12-11": "Solution in Progress"
   },
   "affected": {
    "2026-12-11": 2

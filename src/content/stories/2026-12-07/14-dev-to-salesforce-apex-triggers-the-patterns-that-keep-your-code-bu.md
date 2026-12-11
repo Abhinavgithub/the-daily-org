@@ -34,6 +34,10 @@ figure:
     - Run one DML after the loop
     - Test with 200 records
 held_from: 2026-12-04
+also:
+  - title: "One Trigger Per Object: A Bulk-Safe Apex Handler Pattern"
+    url: https://dev.to/prince_6a5fbc059971cef8c8/one-trigger-per-object-a-bulk-safe-apex-handler-pattern-2bi5
+    source: dev.to
 ---
 
 Triggers often work with one test record and then fail in production because Salesforce runs them against batches of records. The article treats bulkification as the basic requirement for any trigger rather than an advanced topic. It recommends one trigger per object, which hands the logic to a handler class so the execution order is predictable and the code can be tested and reused.
