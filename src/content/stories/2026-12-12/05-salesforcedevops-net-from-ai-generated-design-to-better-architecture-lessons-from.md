@@ -4,7 +4,7 @@ original_title: "From AI-Generated Design to Better Architecture: Lessons From M
 url: https://salesforcedevops.net/index.php/2026/12/08/meshmesh-maestro-architects-ai-implementation-agents-part-2/
 source: SalesforceDevOps.net
 source_type: community
-date: 2026-12-09
+date: 2026-12-12
 section: agentforce-and-ai
 personas:
   - architect
@@ -42,6 +42,7 @@ figure:
     - code
     - check
 image: https://salesforcedevops.net/wp-content/uploads/2026/12/image-4.png
+held_from: 2026-12-09
 ---
 
 The author continues a three-part series on using AI implementation agents, here MeshMesh Maestro, to build Data 360 batch transforms. After an initial plan, he moved to iterative development: he fixed a load issue in the editor, then reviewed the transforms and found repeated filters, generic names and extra maintenance complexity.

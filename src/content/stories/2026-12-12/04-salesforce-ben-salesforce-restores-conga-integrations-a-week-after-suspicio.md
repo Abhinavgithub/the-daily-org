@@ -4,7 +4,7 @@ original_title: Salesforce Restores Conga Integrations a Week After ‘Suspiciou
 url: https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-09
+date: 2026-12-12
 section: integration
 personas:
   - admin
@@ -36,6 +36,7 @@ also:
   - title: Salesforce Suspends Intellistack’s Connected Apps After New Security Incident
     url: https://www.salesforceben.com/salesforce-suspends-intellistacks-connected-apps-after-new-security-incident/
     source: Salesforce Ben
+held_from: 2026-12-09
 ---
 
 Salesforce has re-enabled connections to Conga apps a week after turning them off over suspected suspicious activity. The Conga Connected App and its associated managed packages had been cut off from customer instances, and the shutdown was reported in late November.

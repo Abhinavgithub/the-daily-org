@@ -1,0 +1,314 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-12T01:48:47.435Z",
+  "day": "2026-12-12",
+  "seconds": 76,
+  "finished": true,
+  "trigger": "schedule",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 8
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 1
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 3
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 10
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 0,
+      "error": "HTTP 403 (5 attempts: HTTP 403, HTTP 403, HTTP 403, HTTP 403, HTTP 403)"
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 1
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 1
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 9
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "With Campaign Agent, it’s not too late to reach holiday shoppers",
+      "url": "https://www.salesforce.com/blog/with-campaign-agent-its-not-too-late-to-reach-holiday-shoppers/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Reimagining Workforce Forecasting and Planning with Moirai Time-Series Model",
+      "url": "https://www.salesforce.com/news/linked-content/reimagining-workforce-forecasting-and-planning-with-moirai-time-series-model/",
+      "source": "Salesforce News",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "212 Squads. Five Days. Here’s What We Learned.",
+      "url": "https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
+      "url": "https://www.salesforce.com/blog/missionforce-foundry/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Detecting data theft through an agent's approved SaaS connector",
+      "url": "https://dev.to/ai-agent-security/detecting-data-theft-through-an-agents-trusted-saas-connector-3122",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Detecting Data Theft Through an Agent’s Trusted SaaS Connector"
+    },
+    {
+      "title": "How Tableau Agent investigates a change and what to verify before acting",
+      "url": "https://www.salesforce.com/blog/proactive-intelligence-under-the-hood-autonomous-insights/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Proactive Intelligence Under the Hood: What the Agent Does, What Guides Your Action"
+    },
+    {
+      "title": "How to Start an Agency",
+      "url": "https://www.salesforce.com/blog/small-business/how-to-start-an-agency/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Setting up Field History Tracking to answer who changed what, and when",
+      "url": "https://dev.to/rohanmehta/salesforce-field-history-tracking-auditing-who-changed-what-and-when-58bj",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Salesforce Field History Tracking: Auditing Who Changed What, and When"
+    },
+    {
+      "title": "Salesforce Customization vs Configuration: How to Avoid Costly CRM Decisions",
+      "url": "https://dev.to/ashapurasoftechinc/salesforce-customization-vs-configuration-how-to-avoid-costly-crm-decisions-5f77",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 4,
+      "reason": "scored 4, the threshold is 6"
+    },
+    {
+      "title": "CRM Integration: What It Is, How It Works, and How to Get It Right",
+      "url": "https://dev.to/rajeev_gupta_388f9db57d79/crm-integration-what-it-is-how-it-works-and-how-to-get-it-right-3691",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce re-enables Conga Connected Apps after a week-long security shutdown",
+      "url": "https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-09; printed today, having waited its days for room"
+    },
+    {
+      "title": "How architect review turned an AI-Generated Data 360 design into a better one",
+      "url": "https://salesforcedevops.net/index.php/2026/12/08/meshmesh-maestro-architects-ai-implementation-agents-part-2/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-09; printed today, having waited its days for room"
+    },
+    {
+      "title": "Using Big Objects to archive billions of records without slowing the org",
+      "url": "https://dev.to/rohanmehta/salesforce-big-objects-storing-billions-of-records-without-slowing-your-org-dmj",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-09; printed today, having waited its days for room"
+    },
+    {
+      "title": "Anthropic and OpenAI report AI-Found cryptography weaknesses and accelerate PQC",
+      "url": "https://www.salesforceben.com/anthropic-and-openai-confirm-ai-found-weaknesses-in-modern-cryptography/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-09; printed today, having waited its days for room"
+    },
+    {
+      "title": "Deciding whether to renovate, rebuild or re-platform a Salesforce org",
+      "url": "https://www.salesforceben.com/salesforce-technical-debt-renovate-rebuild-or-re-platform-a-decision-guide/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-09; printed today, having waited its days for room"
+    },
+    {
+      "title": "Building Case intake in Flow with fault paths and tests",
+      "url": "https://dev.to/ethan_mercer_eb399fbdfba9/salesforce-flow-for-service-operations-139e",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-10 for a quieter day, and printed today"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Detecting data theft through an agent's approved SaaS connector",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "How Tableau Agent investigates a change and what to verify before acting",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Setting up Field History Tracking to answer who changed what, and when",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Anthropic and OpenAI report AI-Found cryptography weaknesses and accelerate PQC",
+      "outcome": "drawn",
+      "kind": "timeline"
+    }
+  ],
+  "model": {
+    "calls": 10,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 57974,
+        "output": 7925
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-12T01:50:03.499Z"
+}

@@ -4,7 +4,7 @@ original_title: Salesforce Flow for Service Operations
 url: https://dev.to/ethan_mercer_eb399fbdfba9/salesforce-flow-for-service-operations-139e
 source: dev.to
 source_type: community
-date: 2026-12-10
+date: 2026-12-12
 section: flow-and-admin
 personas:
   - admin
@@ -44,6 +44,7 @@ figure:
     - rocket
     - clock
     - check
+held_from: 2026-12-10
 ---
 
 The article argues that new service automation should be built in Flow, since Workflow Rules and Process Builder no longer receive support after December 31, 2025, although active rules keep running. It maps common service events to flow types, from Record-Triggered Flows on Case to schedule-triggered, Platform Event, screen, autolaunched and Omni-Channel flows, and explains that Omni-Channel routing is a separate mechanism.

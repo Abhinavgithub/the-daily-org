@@ -4,7 +4,7 @@ original_title: "Salesforce Technical Debt: Renovate, Rebuild, or Re-Platform? A
 url: https://www.salesforceben.com/salesforce-technical-debt-renovate-rebuild-or-re-platform-a-decision-guide/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-09
+date: 2026-12-12
 section: architecture
 personas:
   - architect
@@ -32,6 +32,7 @@ figure:
     - Renovate the areas that block business value
     - Re-platform only when debt is extreme
 image: https://www.salesforceben.com/wp-content/uploads/2026/12/Decision-tree-blog-graphic.webp
+held_from: 2026-12-09
 ---
 
 The article argues that technical debt in a Salesforce org is not always a failure. Some of it is taken on deliberately as a trade-off for faster delivery, and the real problem is long-term debt that builds up unnoticed until changes take days instead of hours. It frames debt as a symptom of drift between business priorities and the technical solutions meant to support them, and offers a set of questions to audit an org: which features are used, which automations overlap, which integrations depend on legacy components, and which behaviours are undocumented.

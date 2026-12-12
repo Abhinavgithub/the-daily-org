@@ -4,7 +4,7 @@ original_title: "Salesforce Big Objects: Storing Billions of Records Without Slo
 url: https://dev.to/rohanmehta/salesforce-big-objects-storing-billions-of-records-without-slowing-your-org-dmj
 source: dev.to
 source_type: community
-date: 2026-12-09
+date: 2026-12-12
 section: architecture
 personas:
   - architect
@@ -44,6 +44,7 @@ figure:
   icons:
     - layers
     - database
+held_from: 2026-12-09
 ---
 
 Orgs that accumulate years of history eventually suffer slow reports, and deleting old data is often not an option because of compliance and audit needs. Big Objects are Salesforce's answer: a Custom Object built for scale that can hold billions of records. They are optimized for storage and retrieval by a defined index rather than the full CRM feature set, so Triggers, Workflow Rules and Formula Fields are not available on them.

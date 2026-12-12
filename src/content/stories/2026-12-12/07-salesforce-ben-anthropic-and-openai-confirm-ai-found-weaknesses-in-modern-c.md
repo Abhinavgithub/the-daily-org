@@ -4,7 +4,7 @@ original_title: Anthropic and OpenAI Confirm AI Found Weaknesses in Modern Crypt
 url: https://www.salesforceben.com/anthropic-and-openai-confirm-ai-found-weaknesses-in-modern-cryptography/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-09
+date: 2026-12-12
 section: architecture
 personas:
   - architect
@@ -23,6 +23,27 @@ depth_score: 4
 novelty_score: 6
 utility_score: 5
 model: anthropic/claude-haiku-5.5
+held_from: 2026-12-09
+figure:
+  kind: timeline
+  caption: Key dates in the PQC migration push, from the warning to the earlier target
+  events:
+    - when: 2 December
+      label: CISA and US agencies warn about AI and crypto
+    - when: 5 December
+      label: Anthropic and OpenAI confirm AI-found weaknesses
+    - when: "2027"
+      label: Both labs move their PQC migration forward
+    - when: "2030"
+      label: NIST recommends post-quantum cryptography
+    - when: "2035"
+      label: NIST deadline for post-quantum cryptography
+  icons:
+    - warning
+    - shield
+    - rocket
+    - clock
+    - check
 ---
 
 Anthropic and OpenAI have jointly confirmed, in identical statements posted on December 5th, that their unreleased models each found long-standing weaknesses in the mathematics underpinning commonly used cryptography. Both labs reported the findings to the US government. The companies say there is no immediate public threat and that NIST's post-quantum standards are not affected. The findings are separate from Anthropic's lattice cryptography papers released the previous week.
