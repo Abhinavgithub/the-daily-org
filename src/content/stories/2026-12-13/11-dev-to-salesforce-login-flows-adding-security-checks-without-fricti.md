@@ -4,7 +4,7 @@ original_title: "Salesforce Login Flows: Adding Security Checks Without Friction
 url: https://dev.to/rohanmehta/salesforce-login-flows-adding-security-checks-without-friction-afp
 source: dev.to
 source_type: community
-date: 2026-12-10
+date: 2026-12-13
 section: flow-and-admin
 personas:
   - admin
@@ -32,6 +32,7 @@ figure:
     - Login Flow runs its checks
     - Admit, challenge with MFA, or block
     - Session starts
+held_from: 2026-12-10
 ---
 
 Login Flows let admins run logic after authentication succeeds but before a session starts. Assigned to profiles under Setup, a Login Flow, which can be a Screen Flow or an autolaunched Flow, fires on each matching sign-in and can inspect IP address, device, location or time of day before deciding whether to admit, challenge or block the user.

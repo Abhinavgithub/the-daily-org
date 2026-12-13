@@ -4,7 +4,7 @@ original_title: How to Make Agentforce Coworker Work for Your Users
 url: https://admin.salesforce.com/blog/2026/how-to-make-agentforce-coworker-work-for-your-users
 source: Salesforce Admins Blog
 source_type: official
-date: 2026-12-10
+date: 2026-12-13
 section: agentforce-and-ai
 personas:
   - admin
@@ -30,6 +30,7 @@ figure:
     - Check records, currency and source links
     - Share the tested questions with users
     - Ask users to try their own questions
+held_from: 2026-12-10
 ---
 
 The author argues that the best way to introduce Agentforce Coworker to existing Salesforce users is to start with familiar work rather than a broad AI presentation. Coworker is an AI teammate available from Global Search that answers natural-language questions about data already in Salesforce and supports follow-up questions. The suggested approach is to collect five questions one department already asks, such as account ownership, open opportunities, case status, recent account activity and new leads in a region.

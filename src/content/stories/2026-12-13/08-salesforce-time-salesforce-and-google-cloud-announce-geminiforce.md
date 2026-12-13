@@ -4,7 +4,7 @@ original_title: Salesforce and Google Cloud Announce Geminiforce
 url: https://salesforcetime.com/2026/12/09/salesforce-and-google-cloud-announce-geminiforce/
 source: Salesforce Time
 source_type: community
-date: 2026-12-10
+date: 2026-12-13
 section: agentforce-and-ai
 personas:
   - admin
@@ -47,6 +47,7 @@ also:
   - title: "Google and Salesforce Just Launched Geminiforce: Gemini Now Works Inside Salesforce, Slack and Tableau"
     url: https://dev.to/paullovelace/google-and-salesforce-just-launched-geminiforce-gemini-now-works-inside-salesforce-slack-and-43om
     source: dev.to
+held_from: 2026-12-10
 ---
 
 Salesforce and Google Cloud have announced Geminiforce, an expanded partnership that brings Salesforce, Slack and Tableau into Google's Gemini agent. The article presents it as a further step in Salesforce's Headless 360 vision, letting employees reach business data and run operations from within Gemini without migrating that data.

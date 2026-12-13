@@ -4,7 +4,7 @@ original_title: What Happens When a Customer Emails a Closed Salesforce Case? A 
 url: https://www.salesforceben.com/what-happens-when-a-customer-emails-a-closed-salesforce-case-a-decision-guide-for-admins/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-10
+date: 2026-12-13
 section: flow-and-admin
 personas:
   - admin
@@ -24,6 +24,21 @@ novelty_score: 5
 utility_score: 8
 model: anthropic/claude-haiku-5.5
 image: https://www.salesforceben.com/wp-content/uploads/2026/12/case_1.webp
+held_from: 2026-12-10
+figure:
+  kind: timeline
+  caption: A customer reply on a closed Case reopens it or opens a new one, depending on how long after closure it arrives
+  events:
+    - when: Closure
+      label: Support rep closes the Case
+    - when: Within 7 days
+      label: Customer reply reopens the closed Case
+    - when: After 7 days
+      label: Customer reply opens a new Case linked to parent
+  icons:
+    - check
+    - flow
+    - layers
 ---
 
 By default, a customer reply attached to a closed Case does not change the Case status, so the Case stays out of the queues and views support agents work from. The author recalls cases where the context for a new problem was sitting in an earlier closed Case that nobody had seen, which is why admins often build automation for this.

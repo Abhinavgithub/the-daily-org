@@ -4,7 +4,7 @@ original_title: New Flow Features of Spring '27 Release
 url: https://salesforcetime.com/2026/12/10/new-flow-features-of-spring-27-release/
 source: Salesforce Time
 source_type: community
-date: 2026-12-10
+date: 2026-12-13
 section: flow-and-admin
 personas:
   - admin
@@ -24,6 +24,22 @@ novelty_score: 6
 utility_score: 7
 model: anthropic/claude-haiku-5.5
 image: https://salesforcetime.com/wp-content/uploads/2026/12/New-Flow-Features-of-Spring-27-Release.png
+held_from: 2026-12-10
+figure:
+  kind: compare
+  caption: Schedule-Triggered Flows gained Monthly and Yearly options, replacing the workarounds needed before
+  left:
+    heading: Before Spring '27
+    points:
+      - Once, Daily and Weekly only
+      - Workarounds needed for monthly runs
+      - Workarounds needed for yearly runs
+  right:
+    heading: Spring '27
+    points:
+      - Monthly and Yearly frequencies added
+      - Set interval, e.g. every 2 or 3 months
+      - Run on a day or the last day of month
 ---
 
 This article gives a brief overview of two Flow enhancements in the Salesforce Spring '27 release. The first is a new user interface for configuring Screen elements. Instead of opening in a pop-up window, the configuration now opens on the right side of the screen, so existing elements on the canvas stay visible while you work. The components and fields panel and the component configuration panel can also be shown or hidden.

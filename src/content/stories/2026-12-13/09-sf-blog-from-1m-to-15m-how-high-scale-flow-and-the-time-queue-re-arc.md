@@ -4,7 +4,7 @@ original_title: "From 1M to 15M: How High Scale Flow and the Time Queue Re-Archi
 url: https://www.salesforce.com/blog/from-1m-to-15m-how-high-scale-flow-and-the-time-queue-re-architected-enterprise-queuing/
 source: Salesforce Blog
 source_type: official
-date: 2026-12-10
+date: 2026-12-13
 section: architecture
 personas:
   - architect
@@ -39,6 +39,7 @@ figure:
       - Push-based, calls consumers
       - Future-dated scheduling, such as a week out
       - Moves work into the future under back-pressure
+held_from: 2026-12-10
 ---
 
 Salesforce engineers describe how High Scale Flow and the E360 Time Queue became the single engine for enterprise message rendering. The redesign removed intermediate API inbound services, standalone SQS queues and dispatcher services, so message ordering is handled in one place. High Scale Flow runs off-core as a Java application on a Kubernetes cluster and is the orchestration engine for Marketing Cloud Next.

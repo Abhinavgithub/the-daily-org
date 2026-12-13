@@ -4,7 +4,7 @@ original_title: Should a Salesforce Integration Partner Move Your Data at All?
 url: https://dev.to/rio_albert/should-a-salesforce-integration-partner-move-your-data-at-all-4c7e
 source: dev.to
 source_type: community
-date: 2026-12-10
+date: 2026-12-13
 section: integration
 personas:
   - architect
@@ -43,6 +43,7 @@ figure:
   icons:
     - layers
     - check
+held_from: 2026-12-10
 ---
 
 The article argues that Salesforce integration work should start by asking whether data needs to be copied into the org at all. Historically, orgs became partial copies of other systems held together by scheduled pipelines, each adding storage cost, monitoring effort, API consumption and points where data can go stale or governance can break down.
