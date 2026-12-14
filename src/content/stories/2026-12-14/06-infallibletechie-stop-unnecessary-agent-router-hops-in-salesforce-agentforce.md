@@ -4,7 +4,7 @@ original_title: Stop Unnecessary Agent Router Hops in Salesforce Agentforce with
 url: https://www.infallibletechie.com/2026/12/stop-unnecessary-agent-router-hops-in-salesforce-agentforce-with-reset_to_initial_node.html
 source: InfallibleTechie
 source_type: community
-date: 2026-12-11
+date: 2026-12-14
 section: agentforce-and-ai
 personas:
   - developer
@@ -39,6 +39,7 @@ figure:
       - Turn resumes in the active subagent
       - No extra routing hop
       - Subagents return to router on topic shift
+held_from: 2026-12-11
 ---
 
 By default, every user message in an Agentforce conversation restarts at the start_agent block, the Agent Router. That re-evaluates intent on each turn, which suits unrelated requests but adds routing hops, latency and context-switching during multi-turn work within one domain. Setting reset_to_initial_node to False in the Agent Script runtime configuration lets each new turn resume inside the subagent where the previous turn ended, skipping the router entirely.

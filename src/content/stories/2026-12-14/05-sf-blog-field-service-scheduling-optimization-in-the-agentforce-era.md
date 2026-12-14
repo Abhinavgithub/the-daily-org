@@ -4,7 +4,7 @@ original_title: Field Service Scheduling & Optimization in the Agentforce Era
 url: https://www.salesforce.com/blog/architecting-for-agentic-scheduling/
 source: Salesforce Blog
 source_type: official
-date: 2026-12-11
+date: 2026-12-14
 section: agentforce-and-ai
 personas:
   - architect
@@ -35,6 +35,7 @@ figure:
     - Validate iteratively
     - Baseline and measure KPIs
 image: https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/11/image_a2049d.png?strip=all&#038;quality=95
+held_from: 2026-12-11
 ---
 
 The article argues that agentic scheduling in Field Service only executes the business logic already present in the org, so the core architecture must be right first. Poor territory boundaries, missing skills, or weak scheduling policies will simply produce bad schedules at scale. It cites early adopters such as Lennar and The Grout Guy as evidence of impact.
