@@ -1,0 +1,378 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-15T05:32:23.166Z",
+  "day": "2026-12-15",
+  "seconds": 138,
+  "finished": true,
+  "trigger": "schedule",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 9
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 1
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 2
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 3
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 4
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 1
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 1
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 10
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "What Do You Need in a Mobile CRM For Your Small Business? We’ve Got the List",
+      "url": "https://www.salesforce.com/blog/small-business/mobile-crm-for-small-business/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Creating an External Client App for the Account Engagement API",
+      "url": "https://www.simplysfdc.com/2026/12/generate-consumer-key-and-consumer.html",
+      "source": "SimplySfdc",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Generating PDFs from Apex with Blob.toPdf() in Spring '26",
+      "url": "https://dev.to/juanma_garrido_1974/generate-pdfs-from-apex-with-blobtopdf-in-spring-26-1jbb",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "From Hours to 15 Seconds: GlobalGiving’s Agent Puts 1-1-1 to Work",
+      "url": "https://salesforcedevops.net/index.php/2026/12/14/nonprofit-ai-agents-globalgiving-salesforce/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "How Salesforce unified three Agentforce reasoning engines without breaking agents",
+      "url": "https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/",
+      "source": "Salesforce Engineering",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Rebuilding the Brain of Agentforce: Inside Its Next-Generation AI Reasoning Engine"
+    },
+    {
+      "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+      "url": "https://www.salesforce.com/news/linked-content/darl-training-forecasting-models-to-cut-operational-costs-not-just-error/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Connecting an AI agent to hosted MCP servers through the Headless Toolkit App",
+      "url": "https://salesforcetime.com/2026/12/14/how-to-connect-an-ai-agent-to-salesforce-hosted-mcp-servers-using-the-headless-toolkit-app/",
+      "source": "Salesforce Time",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: How to Connect an AI Agent to Salesforce Hosted MCP Servers Using the Headless Toolkit App"
+    },
+    {
+      "title": "Testing Record-Triggered Flows with Winter '27 Flow Test Mode",
+      "url": "https://salesforcebreak.com/2026/12/14/flow-test-mode/",
+      "source": "Salesforce Break",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: How to Test Salesforce Flows with the New Test Mode"
+    },
+    {
+      "title": "Spring '27 release dates and the steps admins should take before them",
+      "url": "https://admin.salesforce.com/blog/2026/admin-release-countdown-get-ready-for-spring-27",
+      "source": "Salesforce Admins Blog",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Admin Release Countdown: Get Ready for Spring ’27"
+    },
+    {
+      "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
+      "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Builder Central, Quick Pages and Agentforce Vibes form the Agentic Builder Tools suite",
+      "url": "https://www.salesforce.com/blog/ai-building-tools-salesforce-admins-developers/",
+      "source": "Salesforce Blog",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "5 Signs Your Salesforce Telephony Is Creating Technical Debt",
+      "url": "https://www.salesforceben.com/5-signs-your-salesforce-telephony-is-creating-technical-debt/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Syncing WooCommerce Orders, Line Items, and Products to Salesforce for Free",
+      "url": "https://dev.to/nikhil_sharma_webkul/syncing-woocommerce-orders-line-items-and-products-to-salesforce-for-free-5cmh",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Meet Paige, the Employee Service Agent Built to Resolve, Not Deflect",
+      "url": "https://www.salesforce.com/blog/paige-employee-service-agent/",
+      "source": "Salesforce Blog",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Ten Flow features from Spring '26 to Winter '27 worth adopting",
+      "url": "https://www.salesforceben.com/the-most-impactful-salesforce-flow-features-of-the-past-12-months/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Building Buyer Personas From School Job Categories",
+      "url": "https://dev.to/tomredol/building-buyer-personas-from-school-job-categories-2bb5",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Before a Salesforce Bulk Update, Think About Data Recovery",
+      "url": "https://dev.to/manya_goswami_e4ffce330ba/before-a-salesforce-bulk-update-think-about-data-recovery-bld",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Using Security Health Check to find risky org settings before an audit",
+      "url": "https://dev.to/rohanmehta/salesforce-security-health-check-finding-risky-settings-before-an-auditor-does-4al3",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Tooling and context matter more than the model for AI-assisted Salesforce work",
+      "url": "https://www.salesforceben.com/stop-chasing-the-best-ai-model-for-salesforce/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Developer Career Satisfaction Is Growing: Why?",
+      "url": "https://www.salesforceben.com/salesforce-developer-career-satisfaction-is-growing-why/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 4
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Creating an External Client App for the Account Engagement API",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Generating PDFs from Apex with Blob.toPdf() in Spring '26",
+      "outcome": "kept",
+      "reason": "headline: \"blob\" was removed; reason to read: \"blob\" was removed; summary: \"blob\" was removed"
+    },
+    {
+      "title": "How Salesforce unified three Agentforce reasoning engines without breaking agents",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Connecting an AI agent to hosted MCP servers through the Headless Toolkit App",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Testing Record-Triggered Flows with winter '27 Flow Test Mode",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Spring '27 release dates and the steps admins should take before them",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Builder Central, Quick Pages and Agentforce Vibes form the Agentic Builder Tools suite",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Ten Flow features from Spring '26 to Winter '27 worth adopting",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Using Security Health Check to find risky org settings before an audit",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Tooling and context matter more than the model for AI-assisted Salesforce work",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Testing Record-Triggered Flows with winter '27 Flow Test Mode",
+      "outcome": "drawn",
+      "kind": "steps"
+    },
+    {
+      "title": "How Salesforce unified three Agentforce reasoning engines without breaking agents",
+      "outcome": "drawn",
+      "kind": "compare"
+    }
+  ],
+  "model": {
+    "calls": 23,
+    "retries": {
+      "invalid diagram": 1
+    },
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 121672,
+        "output": 21620
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-15T05:34:41.414Z"
+}

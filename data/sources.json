@@ -1,38 +1,37 @@
 {
   "sf-developers": {
     "failures": 0,
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
     "lastPostAt": "2026-12-08T16:00:12.000Z"
   },
   "sf-admins": {
     "failures": 0,
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z",
-    "lastPostAt": "2026-12-10T16:30:38.000Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
+    "lastPostAt": "2026-12-14T16:30:49.000Z"
   },
   "sf-engineering": {
     "failures": 0,
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z",
-    "lastPostAt": "2026-12-10T21:53:39.000Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
+    "lastPostAt": "2026-12-14T19:47:38.000Z"
   },
   "sf-architects": {
     "failures": 0,
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
     "lastPostAt": "2026-12-10T21:13:39.000Z"
   },
   "salesforce-ben": {
-    "failures": 1,
-    "lastSuccessAt": "2026-12-13T06:31:35.657Z",
-    "lastPostAt": "2026-12-11T15:38:57.000Z",
-    "lastError": "HTTP 403 (5 attempts: HTTP 403, HTTP 403, HTTP 403, HTTP 403, HTTP 403)"
+    "failures": 0,
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
+    "lastPostAt": "2026-12-14T15:28:13.000Z"
   },
   "andy-in-the-cloud": {
     "failures": 0,
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
     "lastPostAt": "2026-09-30T23:18:42.000Z"
   },
   "bob-buzzard": {
     "failures": 0,
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
     "lastPostAt": "2026-10-27T14:48:44.403Z"
   },
   "joys-of-apex": {
@@ -41,10 +40,9 @@
     "lastPostAt": "2026-02-27T00:00:00.000Z"
   },
   "salesforce-time": {
-    "failures": 1,
-    "lastSuccessAt": "2026-12-13T06:31:35.657Z",
-    "lastPostAt": "2026-12-09T21:30:23.000Z",
-    "lastError": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    "failures": 0,
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z",
+    "lastPostAt": "2026-12-14T18:47:48.000Z"
   },
   "unofficialsf": {
     "failures": 0,
@@ -68,13 +66,13 @@
   },
   "sf-news": {
     "failures": 0,
-    "lastPostAt": "2026-12-11T22:42:19.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastPostAt": "2026-12-14T19:29:04.000Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "beyond-the-cloud": {
     "failures": 0,
     "lastPostAt": "2026-10-26T22:11:57.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "yt-salesforce-admins": {
     "failures": 0,
@@ -109,26 +107,26 @@
   "sf-cli": {
     "failures": 0,
     "lastPostAt": "2026-12-09T12:00:00.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "sf-code-analyzer": {
     "failures": 0,
     "lastPostAt": "2026-12-01T06:52:47.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "lwc": {
     "failures": 0,
     "lastPostAt": "2026-12-09T16:49:49.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "reddit-salesforce": {
-    "failures": 30,
+    "failures": 31,
     "lastPostAt": "2026-11-17T02:28:21.000Z",
     "lastSuccessAt": "2026-11-17T06:31:24.396Z",
     "lastError": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
   },
   "cloud-odyssey": {
-    "failures": 12,
+    "failures": 13,
     "lastPostAt": "2026-11-20T06:35:59.000Z",
     "lastSuccessAt": "2026-12-04T06:31:34.186Z",
     "lastError": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
@@ -136,52 +134,51 @@
   "infallibletechie": {
     "failures": 0,
     "lastPostAt": "2026-12-11T03:05:29.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "salesforcecodex": {
     "failures": 0,
     "lastPostAt": "2026-11-28T15:34:22.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "salesforce-break": {
     "failures": 0,
-    "lastPostAt": "2026-12-10T17:11:19.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastPostAt": "2026-12-14T17:33:38.000Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "nebula-consulting": {
     "failures": 0,
     "lastPostAt": "2026-10-08T12:16:16.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "dev-to": {
     "failures": 0,
-    "lastPostAt": "2026-12-14T04:28:15.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastPostAt": "2026-12-14T21:12:33.000Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "sf-blog": {
     "failures": 0,
-    "lastPostAt": "2026-12-11T20:17:11.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastPostAt": "2026-12-14T15:59:00.000Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "jitendra-zaa": {
-    "failures": 1,
+    "failures": 0,
     "lastPostAt": "2026-10-12T22:18:00.000Z",
-    "lastSuccessAt": "2026-12-13T06:31:35.657Z",
-    "lastError": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "simplysfdc": {
     "failures": 0,
-    "lastPostAt": "2026-11-05T09:58:03.079Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastPostAt": "2026-12-14T23:40:52.761Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "salesforcedevops-net": {
     "failures": 0,
-    "lastPostAt": "2026-12-08T20:26:45.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastPostAt": "2026-12-14T20:20:09.000Z",
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   },
   "dev-to-agentforce": {
     "failures": 0,
     "lastPostAt": "2026-12-06T08:06:06.000Z",
-    "lastSuccessAt": "2026-12-14T06:31:31.112Z"
+    "lastSuccessAt": "2026-12-15T05:32:23.166Z"
   }
 }
