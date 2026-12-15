@@ -2931,10 +2931,11 @@
   "cloud": "Commerce",
   "created": "2026-11-05",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-15",
   "status": {
    "2026-11-06": "In Review",
-   "2026-12-01": "Solution in Progress"
+   "2026-12-01": "Solution in Progress",
+   "2026-12-15": "Solution Scheduled"
   },
   "affected": {
    "2026-11-06": 0
@@ -3915,12 +3916,14 @@
   "cloud": "Service",
   "created": "2026-11-09",
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-11-16",
+  "lastSeen": "2026-12-15",
   "status": {
-   "2026-11-10": "In Review"
+   "2026-11-10": "In Review",
+   "2026-12-15": "Solution Scheduled"
   },
   "affected": {
-   "2026-11-10": 1
+   "2026-11-10": 1,
+   "2026-12-15": 2
   }
  },
  "KI-77608": {
@@ -13400,10 +13403,11 @@
   "cloud": "Sales",
   "created": "2026-11-20",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-08",
+  "lastSeen": "2026-12-15",
   "status": {
    "2026-11-21": "In Review",
-   "2026-12-08": "Solution in Progress"
+   "2026-12-08": "Solution in Progress",
+   "2026-12-15": "Solution Scheduled"
   },
   "affected": {
    "2026-11-21": 0
@@ -29965,9 +29969,10 @@
   "cloud": "Data Cloud",
   "created": "2026-10-12",
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-15",
   "status": {
-   "2026-12-11": "In Review"
+   "2026-12-11": "In Review",
+   "2026-12-15": "Solution in Progress"
   },
   "affected": {
    "2026-12-11": 0
@@ -30678,7 +30683,8 @@
   },
   "affected": {
    "2026-12-12": 0,
-   "2026-12-14": 1
+   "2026-12-14": 1,
+   "2026-12-15": 2
   }
  },
  "KI-78793": {
@@ -31793,7 +31799,7 @@
   "firstSeen": "2026-12-15",
   "lastSeen": "2026-12-15",
   "status": {
-   "2026-12-15": "In Review"
+   "2026-12-15": "Solution in Progress"
   },
   "affected": {
    "2026-12-15": 0
@@ -32412,6 +32418,96 @@
   },
   "affected": {
    "2026-12-15": 0
+  }
+ },
+ "KI-78914": {
+  "key": "a02g700000GwPUfAAN",
+  "subject": "Provider Search returns an \"The input data is invalid\" error when a filter value contains an apostrophe.",
+  "product": "Public Sector Health",
+  "cloud": "Healthcare & Life Sciences",
+  "created": "2026-12-15",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": {
+   "2026-12-15": "In Review"
+  },
+  "affected": {
+   "2026-12-15": 0
+  }
+ },
+ "KI-78911": {
+  "key": "a02g700000GvMIrAAN",
+  "subject": "Life Sciences Cloud for Customer Engagement – iPad app prevents Interaction creation on holidays associated with other Business Hours",
+  "product": "Public Sector Health",
+  "cloud": "Healthcare & Life Sciences",
+  "created": "2026-12-15",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": {
+   "2026-12-15": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-15": 0
+  }
+ },
+ "KI-78908": {
+  "key": "a02g700000Gue9dAAB",
+  "subject": "Automatic Contact Creation creates Contacts from outbound emails synced by Einstein Activity Capture",
+  "product": "Einstein Activity Capture",
+  "cloud": "Field Service",
+  "created": "2026-12-15",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": {
+   "2026-12-15": "In Review"
+  },
+  "affected": {
+   "2026-12-15": 0
+  }
+ },
+ "KI-78858": {
+  "key": "a02g700000GnOUbAAN",
+  "subject": "[Localization] Agentforce agent displays English in confirmation message when using the standard Update action",
+  "product": "Agentforce",
+  "cloud": "Sales",
+  "created": "2026-12-14",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": {
+   "2026-12-15": "In Review"
+  },
+  "affected": {
+   "2026-12-15": 0
+  }
+ },
+ "KI-77112": {
+  "key": "a02g700000CfsDdAAJ",
+  "subject": "Lobby Management: Two agents can accept the same waitlist participant at nearly the same time",
+  "product": "Lightning Scheduler",
+  "cloud": "Cross-Platform Features",
+  "created": "2026-10-27",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": {
+   "2026-12-15": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-15": 0
+  }
+ },
+ "KI-75158": {
+  "key": "a02g70000096894AAA",
+  "subject": "Intermittent 503 errors occur when Salesforce Edge Network is enabled",
+  "product": "API",
+  "cloud": "Platform",
+  "created": "2026-09-09",
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15",
+  "status": {
+   "2026-12-15": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-15": 1
   }
  }
 }
