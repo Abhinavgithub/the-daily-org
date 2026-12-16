@@ -1,0 +1,320 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-16T03:53:15.286Z",
+  "day": "2026-12-16",
+  "seconds": 102,
+  "finished": true,
+  "trigger": "schedule",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 8
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 1
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 1
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 4
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 8
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 0,
+      "error": "HTTP 403 (5 attempts: HTTP 403, HTTP 403, HTTP 403, HTTP 403, HTTP 403)"
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0,
+      "error": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 1
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0,
+      "error": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 1
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 11
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Does AI recommend your brand? Here’s how to show up and convert",
+      "url": "https://www.salesforce.com/blog/commerce-ai-discovery-to-purchase/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "source": "Salesforce News",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "What if the Agents You Need Were Already Built?",
+      "url": "https://www.salesforce.com/news/stories/video/prebuilt-ai-agents/",
+      "source": "Salesforce News",
+      "outcome": "dropped",
+      "reason": "too short"
+    },
+    {
+      "title": "Designing Salesforce solutions for accessibility under the WCAG principles",
+      "url": "https://www.salesforce.com/blog/accessibility-by-design-curb-cut-effect/",
+      "source": "Salesforce Architects",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Accessible by Design: Capitalizing on the Curb-Cut Effect"
+    },
+    {
+      "title": "1.83 Trillion Tokens Later: 5 Lessons from Scaling Enterprise AI at Salesforce",
+      "url": "https://www.salesforce.com/blog/enterprise-ai-inference/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Refactoring legacy Apex and Flows so Agentforce can call them reliably",
+      "url": "https://dev.to/aninag/preparing-legacy-apex-flows-for-agentic-workflows-5ed8",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Preparing Legacy Apex & Flows for Agentic Workflows"
+    },
+    {
+      "title": "Top 7 for 2027: Your Admin Checklist to Start the Year Strong",
+      "url": "https://admin.salesforce.com/blog/2026/top-7-for-2027-your-admin-checklist-to-start-the-year-strong",
+      "source": "Salesforce Admins Blog",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Winter '27 Agent Script adds safety tuning, retriever actions and model control",
+      "url": "https://developer.salesforce.com/blogs/2026/12/whats-new-in-agent-script-for-winter-27",
+      "source": "Salesforce Developers Blog",
+      "outcome": "published",
+      "score": 9,
+      "reason": "article title: What’s New in Agent Script for Winter ’27"
+    },
+    {
+      "title": "How Direct Sends bring transactional messaging to five channels in Marketing Cloud",
+      "url": "https://www.salesforce.com/blog/building-direct-sends-from-email-to-multichannel-messaging/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Building Direct Sends from Email to Multichannel Messaging"
+    },
+    {
+      "title": "Design Inspo: 7 Small Business Websites to Boost Your Site Aesthetic",
+      "url": "https://www.salesforce.com/blog/small-business/small-business-website-design/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Scaling WooCommerce-to-Salesforce Integration: Subscriptions, Two-Way Inventory, Bulk API 2.0, and Inbound Sync",
+      "url": "https://dev.to/nikhil_sharma_webkul/scaling-woocommerce-to-salesforce-integration-subscriptions-two-way-inventory-bulk-api-20-and-5406",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Custom CRM Software Development: Building a CRM Around Your Business Needs",
+      "url": "https://dev.to/felix-parker/custom-crm-software-development-building-a-crm-around-your-business-needs-eoh",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "How Salesforce Agentforce Consulting Helps Enterprises Scale AI Automation",
+      "url": "https://dev.to/ashapurasoftechinc/how-salesforce-agentforce-consulting-helps-enterprises-scale-ai-automation-ho8",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Governing which external tools can access your Salesforce org through Connected Apps",
+      "url": "https://dev.to/rohanmehta/salesforce-connected-apps-governing-which-tools-can-touch-your-org-5a9i",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce accelerates its move to post-quantum cryptography",
+      "url": "https://status.salesforce.com/generalmessages/20000292",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 6,
+      "reason": "printed in the Bulletin as an alert (service notice), whatever its score"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce accelerates its move to post-quantum cryptography",
+      "outcome": "kept",
+      "reason": "summary: \"u\" was removed"
+    },
+    {
+      "title": "Designing Salesforce solutions for accessibility under the WCAG principles",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Refactoring legacy Apex and Flows so Agentforce can call them reliably",
+      "outcome": "kept",
+      "reason": "summary: \"system\" was removed"
+    },
+    {
+      "title": "Winter '27 Agent Script adds safety tuning, retriever actions and model control",
+      "outcome": "kept",
+      "reason": "reason to read: \"gpt-5\" was removed"
+    },
+    {
+      "title": "How Direct Sends bring transactional messaging to five channels in Marketing Cloud",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Governing which external tools can access your Salesforce org through Connected Apps",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [
+    {
+      "title": "How Direct Sends bring transactional messaging to five channels in Marketing Cloud",
+      "outcome": "drawn",
+      "kind": "timeline"
+    }
+  ],
+  "model": {
+    "calls": 15,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 76507,
+        "output": 12357
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-16T03:54:56.949Z"
+}
