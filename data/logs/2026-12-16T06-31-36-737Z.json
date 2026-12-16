@@ -1,0 +1,202 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-16T06:31:36.737Z",
+  "day": "2026-12-16",
+  "seconds": 49,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 8
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 1
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 4
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 8
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 0,
+      "error": "HTTP 403 (5 attempts: HTTP 403, HTTP 403, HTTP 403, HTTP 403, HTTP 403)"
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0,
+      "error": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 1
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0,
+      "error": "HTTP 415 (5 attempts: HTTP 415, HTTP 415, HTTP 415, HTTP 415, HTTP 415)"
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 1
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "外部の AI エージェントを Salesforce につなぐ新しい手順：Headless Toolkit App でエージェントを登録する",
+      "url": "https://developer.salesforce.com/blogs/2026/12/headless-toolkit-app-agent-identity-jp",
+      "source": "Salesforce Developers Blog",
+      "outcome": "dropped",
+      "reason": "not in English"
+    },
+    {
+      "title": "Six checks before connecting ChatGPT to Salesforce through the new plugin",
+      "url": "https://dev.to/geekmidst/chatgptforce-is-here-six-checks-before-you-connect-chatgpt-to-salesforce-3p0g",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: ChatGPTforce is here: six checks before you connect ChatGPT to Salesforce"
+    },
+    {
+      "title": "SOV-Omni-1-Mini open-weight voice agent vs Whisper cascade",
+      "url": "https://dev.to/shamuddin/sov-omni-1-mini-open-weight-voice-agent-vs-whisper-cascade-391j",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 4
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Six checks before connecting ChatGPT to Salesforce through the new plugin",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 3,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 11416,
+        "output": 2470
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-16T06:32:25.434Z"
+}

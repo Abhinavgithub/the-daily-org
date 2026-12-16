@@ -11742,9 +11742,10 @@
   "cloud": "Tableau",
   "created": "2026-04-28",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-11-19",
+  "lastSeen": "2026-12-16",
   "status": {
-   "2026-11-19": "Solution in Progress"
+   "2026-11-19": "Solution in Progress",
+   "2026-12-16": "Solution Scheduled"
   },
   "affected": {
    "2026-11-19": 4
@@ -26909,7 +26910,7 @@
   "cloud": "Field Service",
   "created": "2026-12-08",
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-15",
+  "lastSeen": "2026-12-16",
   "status": {
    "2026-12-09": "In Review",
    "2026-12-15": "Solution in Progress"
@@ -28489,7 +28490,8 @@
   "firstSeen": "2026-12-10",
   "lastSeen": "2026-12-16",
   "status": {
-   "2026-12-10": "Solution in Progress"
+   "2026-12-10": "Solution in Progress",
+   "2026-12-16": "Solution Scheduled"
   },
   "affected": {
    "2026-12-10": 0
@@ -31226,7 +31228,8 @@
    "2026-12-15": "In Review"
   },
   "affected": {
-   "2026-12-15": 0
+   "2026-12-15": 0,
+   "2026-12-16": 1
   }
  },
  "KI-78909": {
@@ -31681,7 +31684,8 @@
    "2026-12-15": "In Review"
   },
   "affected": {
-   "2026-12-15": 0
+   "2026-12-15": 0,
+   "2026-12-16": 1
   }
  },
  "KI-78868": {
@@ -31696,7 +31700,8 @@
    "2026-12-15": "In Review"
   },
   "affected": {
-   "2026-12-15": 0
+   "2026-12-15": 0,
+   "2026-12-16": 1
   }
  },
  "KI-78866": {
@@ -32467,7 +32472,7 @@
    "2026-12-16": "In Review"
   },
   "affected": {
-   "2026-12-16": 0
+   "2026-12-16": 4
   }
  },
  "KI-78951": {
@@ -32722,7 +32727,7 @@
    "2026-12-16": "Solution in Progress"
   },
   "affected": {
-   "2026-12-16": 0
+   "2026-12-16": 1
   }
  },
  "KI-78931": {
@@ -32734,7 +32739,7 @@
   "firstSeen": "2026-12-16",
   "lastSeen": "2026-12-16",
   "status": {
-   "2026-12-16": "In Review"
+   "2026-12-16": "Solution in Progress"
   },
   "affected": {
    "2026-12-16": 0
@@ -32857,7 +32862,7 @@
    "2026-12-16": "In Review"
   },
   "affected": {
-   "2026-12-16": 0
+   "2026-12-16": 1
   }
  },
  "KI-78919": {
@@ -33410,6 +33415,111 @@
   "lastSeen": "2026-12-16",
   "status": {
    "2026-12-16": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-16": 2
+  }
+ },
+ "KI-78963": {
+  "key": "a02g700000H9E8PAAV",
+  "subject": "Unable to edit existing components in Page Designer pages on 27.1 sandbox preview",
+  "product": "B2C Commerce",
+  "cloud": "Commerce",
+  "created": "2026-12-16",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-16": 0
+  }
+ },
+ "KI-78957": {
+  "key": "a02g700000H8kDZAAZ",
+  "subject": "Automatic renewal creates a quote or order with an end date a few days short when Advanced Detail Line Pricing（ADLP） is enabled in a GMT+ time zone",
+  "product": "Revenue Lifecycle Management",
+  "cloud": "Revenue",
+  "created": "2026-12-16",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "In Review"
+  },
+  "affected": {
+   "2026-12-16": 0
+  }
+ },
+ "KI-78905": {
+  "key": "a02g700000GuI5tAAF",
+  "subject": "Help Text value does not render on Radio Button Group component at runtime.",
+  "product": "Development (Apex, LWC & VF)",
+  "cloud": "Platform",
+  "created": "2026-12-15",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "In Review"
+  },
+  "affected": {
+   "2026-12-16": 0
+  }
+ },
+ "KI-65935": {
+  "key": "a02Ka00000kWKaFIAW",
+  "subject": "Error in logging to omni channel through Okta",
+  "product": "Omni-Channel",
+  "cloud": "Service",
+  "created": "2025-11-10",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "Solution in Progress"
+  },
+  "affected": {
+   "2026-12-16": 0
+  }
+ },
+ "KI-55546": {
+  "key": "a028c00000zkC38AAE",
+  "subject": "Unable to retreive 'CustomIndex' Metadata for indexed fields on Activity object",
+  "product": "Develop & Deploy",
+  "cloud": "Experience",
+  "created": "2024-12-23",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "Closed"
+  },
+  "affected": {
+   "2026-12-16": 0
+  }
+ },
+ "KI-57323": {
+  "key": "a028c000010FIirAAG",
+  "subject": "System.security.NoAccessException is thrown when field properties are modified for a custom field with (auto created) custom index",
+  "product": "Custom Schema",
+  "cloud": "Platform",
+  "created": "2025-02-18",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "Closed"
+  },
+  "affected": {
+   "2026-12-16": 1
+  }
+ },
+ "KI-54428": {
+  "key": "a028c00000ziyPlAAI",
+  "subject": "Background jobs are remaining indefinitely in the \"Processing\" or \"Abort Pending\" status",
+  "product": "Data Services",
+  "cloud": "Platform",
+  "created": "2024-11-13",
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16",
+  "status": {
+   "2026-12-16": "Closed"
   },
   "affected": {
    "2026-12-16": 2
