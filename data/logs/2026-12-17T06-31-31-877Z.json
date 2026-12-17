@@ -1,0 +1,442 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-17T06:31:31.877Z",
+  "day": "2026-12-17",
+  "seconds": 164,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 7
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 4
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 4
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 10
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 9
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 2
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 1
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "10 AI Trends for 2027: The Year AI Finishes What It Starts",
+      "url": "https://www.salesforce.com/blog/10-ai-trends-2027/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "How Customer-Controlled AI Will Reshape Service",
+      "url": "https://www.salesforce.com/blog/how-customer-controlled-ai-will-reshape-service/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
+      "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "source": "Salesforce News",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Checking a HubSpot-Salesforce sync for data ownership, duplicates and API usage",
+      "url": "https://dev.to/anuragsfdc/your-hubspot-salesforce-sync-is-running-but-is-your-crm-data-actually-right-6p1",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Inside the Interview: Top 5 Tips for Navigating the Software Engineering Hiring Process at Salesforce",
+      "url": "https://www.salesforce.com/blog/salesforce-software-engineering-interview-tips/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Splitting monolithic agents into a three-tier hierarchy to control context bloat",
+      "url": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/",
+      "source": "Salesforce Architects",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Letting customers' personal agents reach Salesforce through a gateway",
+      "url": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
+      "source": "Salesforce Architects",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Fix Your Broken Workflows Before You Put AI Agents to Work",
+      "url": "https://www.salesforce.com/blog/fix-your-broken-workflows-before-you-put-ai-agents-to-work/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Digital Armageddon is already here. It’s just moving in slow motion.",
+      "url": "https://salesforcedevops.net/index.php/2026/12/16/digital-armageddon-y2k-that-never-ends/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Apex triggers at API 67.0 run in user mode and fail or silently change results",
+      "url": "https://dev.to/samarth_ahuja_e461f83d0db/apex-triggers-at-api-670-user-mode-by-default-tested-as-a-standard-user-4hl7",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 9,
+      "reason": "article title: Apex triggers at API 67.0: user mode by default, tested as a standard user"
+    },
+    {
+      "title": "Don’t DIY Build Your Comp Management Tool with AI. There’s a Better Way.",
+      "url": "https://www.salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce's 2026 platform year: headless access, MCP and agent identity",
+      "url": "https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations"
+    },
+    {
+      "title": "Messaging Queues Explained: 4 Ways to Stop Noisy-Neighbor Delays",
+      "url": "https://www.salesforce.com/blog/messaging-queues/",
+      "source": "Salesforce Architects",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Securing Salesforce data before rolling out AIforce agents",
+      "url": "https://admin.salesforce.com/blog/2026/prep-your-data-for-aiforce-admin-security-audit-checklist",
+      "source": "Salesforce Admins Blog",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Agents at Work, at Home, and the Human Premium: Salesforce Leaders’ 2027 Predictions",
+      "url": "https://www.salesforce.com/news/stories/future-of-salesforce/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Named a Leader in the 2026 Gartner® Magic Quadrant™ for AI-Augmented Low-Code Application Platforms",
+      "url": "https://www.salesforce.com/blog/leader-2026-gartner-magic-quadrant-ai-augmented-low-code-application-platforms/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Using Flow Tags to organize and govern Salesforce flows",
+      "url": "https://salesforcebreak.com/2026/12/16/flow-tags/",
+      "source": "Salesforce Break",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Consulting Services: Aligning CRM Strategy with Business Growth",
+      "url": "https://dev.to/felix-parker/salesforce-consulting-services-aligning-crm-strategy-with-business-growth-5bb",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Spring '27 preview orgs open, with early Flow changes and Salesforce to Salesforce retirement",
+      "url": "https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!"
+    },
+    {
+      "title": "Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions",
+      "url": "https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/",
+      "source": "Salesforce Ben",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Curative’s $24M AI Bill Raises Questions Over the Cost of Ditching Salesforce",
+      "url": "https://www.salesforceben.com/curatives-24m-ai-bill-raises-questions-over-the-cost-of-ditching-salesforce/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Is Your Salesforce CRM Holding Your Business Back? 7 Warning Signs to Watch",
+      "url": "https://dev.to/ashapurasoftechinc/is-your-salesforce-crm-holding-your-business-back-7-warning-signs-to-watch-3ea0",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Keeping Salesforce storage under limits through retention, not deletion",
+      "url": "https://dev.to/rohanmehta/salesforce-data-storage-staying-under-your-limits-without-deleting-history-3bkl",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Using the Test Discovery and Test Runner APIs to run Apex and Flow tests together",
+      "url": "https://www.salesforceben.com/how-do-salesforces-unified-testing-apis-work-use-cases-and-best-practices/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Consultancy Developers Face Nearly 2x the Rework of In-House Teams",
+      "url": "https://www.salesforceben.com/salesforce-consultancy-developers-face-nearly-2x-the-rework-of-in-house-teams/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Preparing for the Salesforce Authenticator retirement before October 2027",
+      "url": "https://salesforcetime.com/2026/12/15/how-to-prepare-for-the-salesforce-authenticator-retirement/",
+      "source": "Salesforce Time",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: How to Prepare for the Salesforce Authenticator Retirement"
+    },
+    {
+      "title": "Salesforce suspends QuestionPro connected applications after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000293",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "Salesforce disables Treble.ai Connected App after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000294",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce suspends QuestionPro Connected Applications after suspicious activity",
+      "outcome": "corrected",
+      "reason": "summary: the paragraphs were re-divided"
+    },
+    {
+      "title": "Salesforce disables Treble.ai Connected App after suspicious activity",
+      "outcome": "kept",
+      "reason": "headline: \"treble\" was removed; reason to read: \"treble\" was removed; summary: \"treble\" was removed"
+    },
+    {
+      "title": "Checking a HubSpot-Salesforce Sync for data ownership, duplicates and API usage",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Splitting monolithic agents into a three-tier hierarchy to control context bloat",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Letting customers' Personal agents reach Salesforce through a gateway",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Apex triggers at API 67.0 run in User mode and fail or silently change results",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Salesforce's 2026 Platform year: Headless access, MCP and Agent Identity",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Securing Salesforce Data before rolling out AIforce agents",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Using Flow Tags to organize and govern Salesforce Flows",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Spring '27 preview orgs open, with early Flow changes and Salesforce to Salesforce retirement",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Keeping Salesforce Storage under limits through retention, not deletion",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Using the Test Discovery and Test Runner APIs to run Apex and Flow tests together",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Preparing for the Salesforce Authenticator retirement before October 2027",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Salesforce's 2026 Platform year: Headless access, MCP and Agent Identity",
+      "outcome": "drawn",
+      "kind": "compare"
+    }
+  ],
+  "model": {
+    "calls": 29,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 161502,
+        "output": 26395
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-17T06:34:15.841Z"
+}
