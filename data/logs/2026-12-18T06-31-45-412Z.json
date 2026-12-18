@@ -1,0 +1,445 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-18T06:31:45.412Z",
+  "day": "2026-12-18",
+  "seconds": 152,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 6
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 2
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 3
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 4
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 5
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 5
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 10
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 7
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 2
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 2
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "The Magic Middle: Why Salesforce Supports Public Middle Schools",
+      "url": "https://www.salesforce.com/blog/employee-volunteer-programs-education-grants/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "The Three Shifts That Will Define Enterprise AI Next Year",
+      "url": "https://www.salesforce.com/blog/three-shifts-enterprise-ai-2027/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Rapid Iteration Is the New Agile. Here’s How We Know.",
+      "url": "https://www.salesforce.com/blog/rapid-iteration-squads/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "How to investigate activity after a Connected App or External Client App is suspended",
+      "url": "https://www.salesforce.com/blog/investigating-after-a-salesforce-connected-app-or-external-client-app-suspension/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Investigating After a Salesforce Connected App or External Client App Suspension"
+    },
+    {
+      "title": "Pairing deterministic data assessment with AI agents for Data 360 design",
+      "url": "https://salesforcedevops.net/index.php/2026/12/17/making-ai-agents-more-impactful-deterministic-insights/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Designing Agentforce multi-agent systems around latency, trust and context",
+      "url": "https://engineering.salesforce.com/multi-agent-ai-architecture-how-agentforce-balances-intelligence-latency-and-security/",
+      "source": "Salesforce Engineering",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Multi-Agent AI Architecture: How Agentforce Balances Intelligence, Latency, and Security"
+    },
+    {
+      "title": "What an AppExchange listing does not show before you install",
+      "url": "https://salesforcebreak.com/2026/12/17/choose-appexchange-app/",
+      "source": "Salesforce Break",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: How to Choose an AppExchange App: What the Listing Doesn’t Tell You"
+    },
+    {
+      "title": "2026 in Review: What Salesforce Architects Need to Know",
+      "url": "https://www.salesforce.com/blog/salesforce-architects-2026-year-in-review/",
+      "source": "Salesforce Architects",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce urges customers to harden orgs as AI-driven attacks rise",
+      "url": "https://www.salesforce.com/blog/ai-driven-attacks-salesforce-security-response/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Attacks Are Accelerating. Here’s How We Hold the Line Together."
+    },
+    {
+      "title": "Measure Salesforce adoption by where users work, not by logins",
+      "url": "https://admin.salesforce.com/blog/2026/salesforce-adoption-beyond-logins-go-where-users-work",
+      "source": "Salesforce Admins Blog",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Orchestrate in Agentforce Vibes plans and builds multistep Salesforce apps in parallel",
+      "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",
+      "source": "Salesforce Developers Blog",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "What the Agentforce Specialist exam covers and how to prepare for it",
+      "url": "https://www.salesforceben.com/salesforce-agentforce-specialist-certification-guide-tips/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Vs HubSpot for Small Business",
+      "url": "https://www.salesforce.com/blog/small-business/salesforce-vs-hubspot-crm-for-smb/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce in Claude reaches general availability with 76 skills and agent identity",
+      "url": "https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "One Little Note: A Salesforce Admin Holiday Story",
+      "url": "https://admin.salesforce.com/blog/2026/one-little-note-a-salesforce-admin-holiday-story",
+      "source": "Salesforce Admins Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Lightning Web Components 9.6.3 restricts content allowed in fragments",
+      "url": "https://github.com/salesforce/lwc/releases/tag/v9.6.3",
+      "source": "Lightning Web Components",
+      "outcome": "published",
+      "score": 3,
+      "reason": "printed in the Bulletin; every release of a tool is"
+    },
+    {
+      "title": "Lightning Web Components 9.7.2 fixes fragment content validation and test runs",
+      "url": "https://github.com/salesforce/lwc/releases/tag/v9.7.2",
+      "source": "Lightning Web Components",
+      "outcome": "published",
+      "score": 3,
+      "reason": "printed in the Bulletin; every release of a tool is"
+    },
+    {
+      "title": "Salesforce Quick Text: Standard Replies That Still Sound Human",
+      "url": "https://dev.to/rohanmehta/salesforce-quick-text-standard-replies-that-still-sound-human-2oio",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 4,
+      "reason": "scored 4, the threshold is 6"
+    },
+    {
+      "title": "Connecting a Node.js service to Salesforce with the OAuth JWT bearer flow",
+      "url": "https://dev.to/procyon-vignesh/how-to-connect-a-nodejs-service-to-salesforce-with-the-oauth-jwt-bearer-flow-3lgm",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Bulkifying an Apex trigger to avoid SOQL and DML governor limits",
+      "url": "https://dev.to/procyon-vignesh/how-to-bulkify-a-salesforce-apex-trigger-and-stop-hitting-governor-limits-4faa",
+      "source": "dev.to",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce disables Ferret One Connected App after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000295",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "Builder Central, Quick Pages and Agentforce Vibes form the Agentic Builder Tools suite",
+      "url": "https://www.salesforce.com/blog/ai-building-tools-salesforce-admins-developers/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-15; printed today, having waited its days for room"
+    },
+    {
+      "title": "Creating an External Client App for the Account Engagement API",
+      "url": "https://www.simplysfdc.com/2026/12/generate-consumer-key-and-consumer.html",
+      "source": "SimplySfdc",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-15; printed today, having waited its days for room"
+    },
+    {
+      "title": "Generating PDFs from Apex with Blob.toPdf() in Spring '26",
+      "url": "https://dev.to/juanma_garrido_1974/generate-pdfs-from-apex-with-blobtopdf-in-spring-26-1jbb",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-15; printed today, having waited its days for room"
+    },
+    {
+      "title": "Ten Flow features from Spring '26 to Winter '27 worth adopting",
+      "url": "https://www.salesforceben.com/the-most-impactful-salesforce-flow-features-of-the-past-12-months/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-15; printed today, having waited its days for room"
+    },
+    {
+      "title": "Using Security Health Check to find risky org settings before an audit",
+      "url": "https://dev.to/rohanmehta/salesforce-security-health-check-finding-risky-settings-before-an-auditor-does-4al3",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-15; printed today, having waited its days for room"
+    },
+    {
+      "title": "Tooling and context matter more than the model for AI-assisted Salesforce work",
+      "url": "https://www.salesforceben.com/stop-chasing-the-best-ai-model-for-salesforce/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-15; printed today, having waited its days for room"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce disables Ferret One Connected App after suspicious activity",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "How to investigate activity after a Connected App or External Client App is suspended",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Pairing deterministic Data assessment with AI agents for Data 360 design",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Designing Agentforce multi-agent systems around latency, trust and Context",
+      "outcome": "corrected"
+    },
+    {
+      "title": "What an AppExchange listing does not show before you install",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce urges customers to harden orgs as AI-Driven attacks rise",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Measure Salesforce adoption by where users work, not by logins",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Orchestrate in Agentforce Vibes plans and builds multistep Salesforce apps in parallel",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "What the Agentforce Specialist exam covers and how to prepare for it",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce in Claude reaches general availability with 76 skills and agent identity",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Connecting a Node.js service to Salesforce with the OAuth JWT bearer flow",
+      "outcome": "kept",
+      "reason": "headline: \"node\" was removed; reason to read: \"node\" was removed; summary: \"node\" was removed"
+    },
+    {
+      "title": "Bulkifying an Apex Trigger to avoid SOQL and DML governor Limits",
+      "outcome": "corrected",
+      "reason": "summary: \"system\" was removed"
+    }
+  ],
+  "figures": [
+    {
+      "title": "What an AppExchange listing does not show before you install",
+      "outcome": "drawn",
+      "kind": "timeline"
+    }
+  ],
+  "model": {
+    "calls": 23,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 127442,
+        "output": 23012
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-18T06:34:16.983Z"
+}

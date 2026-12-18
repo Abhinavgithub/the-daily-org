@@ -4,7 +4,7 @@ original_title: Generate PDFs from Apex with Blob.toPdf() in Spring '26
 url: https://dev.to/juanma_garrido_1974/generate-pdfs-from-apex-with-blobtopdf-in-spring-26-1jbb
 source: dev.to
 source_type: community
-date: 2026-12-15
+date: 2026-12-18
 section: apex-and-platform
 personas:
   - developer
@@ -41,6 +41,7 @@ figure:
   icons:
     - doc
     - code
+held_from: 2026-12-15
 ---
 
 The author notes that Blob.toPdf() already existed, but in Spring '26 it uses the same rendering engine as Visualforce. The practical gains are better support for fonts and international characters, and more consistent output across generated documents. Developers can now build a PDF from HTML directly in Apex, without a Visualforce page.

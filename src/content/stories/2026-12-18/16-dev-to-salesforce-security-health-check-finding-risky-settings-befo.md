@@ -4,7 +4,7 @@ original_title: "Salesforce Security Health Check: Finding Risky Settings Before
 url: https://dev.to/rohanmehta/salesforce-security-health-check-finding-risky-settings-before-an-auditor-does-4al3
 source: dev.to
 source_type: community
-date: 2026-12-15
+date: 2026-12-18
 section: flow-and-admin
 personas:
   - admin
@@ -32,6 +32,7 @@ figure:
     - Ask why each setting is as it is
     - Test changes in a sandbox
     - Log results and rerun monthly
+held_from: 2026-12-15
 ---
 
 Salesforce orgs drift over time, as temporary permissions, loosened sharing settings and relaxed password policies accumulate. Security Health Check compares an org's security settings against a Salesforce baseline and produces a score, a list of risks and a route to fixing the worst ones first. The article presents it as the tool to use when an auditor, a customer questionnaire or an incident asks for proof that the org is configured safely.

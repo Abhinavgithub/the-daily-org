@@ -4,7 +4,7 @@ original_title: Generate a Consumer Key and Consumer Secret for MCAE/Pardot API
 url: https://www.simplysfdc.com/2026/12/generate-consumer-key-and-consumer.html
 source: SimplySfdc
 source_type: community
-date: 2026-12-15
+date: 2026-12-18
 section: integration
 personas:
   - admin
@@ -34,6 +34,7 @@ figure:
     - Copy Consumer Key and Consumer Secret
     - Gather Business Unit ID and access token
 image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhouSCQR814SYMIAxm2SZ0AhyphenhyphenlmkcLMbykskmfueadwmhpZQvkXVsiRuFn5Ov_ychaaBkn7Ag_tZiibjbiIPzt9QUeAJBZjeCiGDYVdGtJRgyp4YReYbLf0nSQtDhP8wM0h4qpzRTOzwAxqi_CvT61xcZgbHfuxiyNRmkwqVUkUY3DoGmN_beF018Hc7Vk/w1200-h630-p-k-no-nu/image.png
+held_from: 2026-12-15
 ---
 
 Salesforce now recommends External Client Apps over traditional Connected Apps for this kind of integration. The article walks through creating one in Setup through External Client App Manager, giving it a name, a contact email and a Local distribution state.

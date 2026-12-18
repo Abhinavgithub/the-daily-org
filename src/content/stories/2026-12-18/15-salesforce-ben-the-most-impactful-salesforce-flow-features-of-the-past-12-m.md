@@ -4,7 +4,7 @@ original_title: The Most Impactful Salesforce Flow Features of the Past 12 Month
 url: https://www.salesforceben.com/the-most-impactful-salesforce-flow-features-of-the-past-12-months/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-15
+date: 2026-12-18
 section: flow-and-admin
 personas:
   - admin
@@ -26,6 +26,7 @@ model: anthropic/claude-haiku-5.5
 figure:
   kind: none
 image: https://www.salesforceben.com/wp-content/uploads/2026/12/topflow26_1.webp
+held_from: 2026-12-15
 ---
 
 Ross Collie reviews ten Flow features released across Spring '26, Summer '26 and Winter '27, which he says retired many long-standing workarounds. The list opens with Flow Test Mode, a beta in Winter '27 that gives admins a dedicated testing experience enabled through Process Automation Settings, useful for complex automations where a small change can have unintended effects elsewhere.

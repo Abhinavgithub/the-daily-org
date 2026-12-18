@@ -4,7 +4,7 @@ original_title: Stop Chasing the Best AI Model for Salesforce
 url: https://www.salesforceben.com/stop-chasing-the-best-ai-model-for-salesforce/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-15
+date: 2026-12-18
 section: agentforce-and-ai
 personas:
   - developer
@@ -38,6 +38,7 @@ figure:
     points:
       - Same Claude Opus 4.5 model
       - 55.4% of SWE-bench Pro solved
+held_from: 2026-12-15
 ---
 
 The author argues that the question of which AI model is best for Salesforce is the wrong one. In his experience the harness, the software layer that gives a model tools to take action, drives most of the improvement in performance. He cites a SWE-bench Pro result in which the same Claude Opus 4.5 model solved 45.9% of problems on its own but 55.4% through Claude Code, and a report of around 20% gains from choosing a harness.
