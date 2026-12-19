@@ -1,0 +1,23 @@
+{
+  "kind": "release",
+  "ranAt": "2026-12-19T06:33:47.531Z",
+  "day": "2026-12-19",
+  "seconds": 66,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [],
+  "articles": [],
+  "proofread": [],
+  "figures": [],
+  "model": {
+    "calls": 7,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 12802,
+        "output": 8486
+      }
+    }
+  },
+  "statsAt": "2026-12-19T06:34:53.836Z"
+}

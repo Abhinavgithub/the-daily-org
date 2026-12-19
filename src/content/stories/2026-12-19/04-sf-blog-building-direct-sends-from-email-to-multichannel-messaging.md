@@ -4,7 +4,7 @@ original_title: Building Direct Sends from Email to Multichannel Messaging
 url: https://www.salesforce.com/blog/building-direct-sends-from-email-to-multichannel-messaging/
 source: Salesforce Blog
 source_type: official
-date: 2026-12-16
+date: 2026-12-19
 section: integration
 personas:
   - developer
@@ -35,6 +35,7 @@ figure:
   icons:
     - mail
     - layers
+held_from: 2026-12-16
 ---
 
 The Direct Send API was built so that application teams, such as checkout, can hand a send decision straight to Marketing Cloud rather than relying on marketing teams. The design started from the application developer's side: the calling application supplies its own recipient identifier and personalization values, so no CDP lookup is needed. The authors describe the High Scale Flow team as owning the shared infrastructure and messaging foundation, with channel service teams building features on top of it.

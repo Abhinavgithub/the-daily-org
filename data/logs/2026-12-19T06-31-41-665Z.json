@@ -1,0 +1,354 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-19T06:31:41.665Z",
+  "day": "2026-12-19",
+  "seconds": 124,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 7
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 2
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 2
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 1
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 2
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 10
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 5
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 0
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 2
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 8
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ",
+      "url": "https://developer.salesforce.com/blogs/2026/12/builder-central-developer-edition-jp",
+      "source": "Salesforce Developers Blog",
+      "outcome": "dropped",
+      "reason": "not in English"
+    },
+    {
+      "title": "5 AI Compliance Tips For Startups",
+      "url": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Record-Triggered Flows can raise agent operation costs tenfold under new pricing",
+      "url": "https://dev.to/juanma_garrido_1974/how-a-salesforce-flow-can-multiply-enterprise-ai-agent-costs-by-10x-2iib",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: How a Salesforce Flow Can Multiply Enterprise AI Agent Costs by 10x"
+    },
+    {
+      "title": "Strong Opinions, Fast Iteration: What Squads That Ship Have in Common",
+      "url": "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads/",
+      "source": "Salesforce News",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Healthy Skin Starts With Healthy Relationships: How LEO Pharma Is Connecting With Healthcare Professionals",
+      "url": "https://www.salesforce.com/blog/leo-pharma-agentforce/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce Authenticator app retires in 2027: admins must migrate MFA users",
+      "url": "https://www.salesforceben.com/salesforce-to-retire-salesforce-authenticator-in-2027/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Salesforce to Retire Salesforce Authenticator in 2027"
+    },
+    {
+      "title": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
+      "url": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Spring '27 brings monthly scheduled flows, fault email control and sharing changes",
+      "url": "https://salesforcebreak.com/2026/12/18/winter-27-flows/",
+      "source": "Salesforce Break",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: What’s Coming for Salesforce Flow in Spring ‘27"
+    },
+    {
+      "title": "Claude Code Over Copilot: The Salesforce Developer’s New Preferred Tool",
+      "url": "https://www.salesforceben.com/claude-code-over-copilot-the-salesforce-developers-new-preferred-tool/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Top 8 SF Ben Expert Author Articles to Read Before Spring ‘27",
+      "url": "https://www.salesforceben.com/top-8-sf-ben-expert-author-articles-to-read-before-spring-27/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce vs. ServiceNow: Who Was 2026's Best Performer?",
+      "url": "https://dev.to/jack_f571ac77d5b2a/salesforce-vs-servicenow-who-was-2026s-best-performer-44i3",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Next Best Action: Putting the Right Recommendation on the Record Page",
+      "url": "https://dev.to/rohanmehta/salesforce-next-best-action-putting-the-right-recommendation-on-the-record-page-5gh7",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "MuleSoft Agent Network 2.0 on Hyperforce + Informatica CDGC: Bridging Agentforce and M365 Copilot",
+      "url": "https://dev.to/niranjan_potter/mulesoft-agent-network-20-on-hyperforce-informatica-cdgc-bridging-agentforce-and-m365-copilot-1k60",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "How Salesforce Integration Helps Businesses Build a Connected Digital Ecosystem?",
+      "url": "https://dev.to/tabdelta/how-salesforce-integration-helps-businesses-build-a-connected-digital-ecosystem-5ede",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce disables the MyRepChat Connected App after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000296",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "Salesforce disables the Exalate Connected App after unauthorized access",
+      "url": "https://status.salesforce.com/generalmessages/20000297",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "Salesforce suspends TM Metrices and OCR Connected Apps after TechnoMile incident",
+      "url": "https://status.salesforce.com/generalmessages/20000298",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 8,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    },
+    {
+      "title": "How Direct Sends bring transactional messaging to five channels in Marketing Cloud",
+      "url": "https://www.salesforce.com/blog/building-direct-sends-from-email-to-multichannel-messaging/",
+      "source": "Salesforce Blog",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-16; printed today, having waited its days for room"
+    },
+    {
+      "title": "Governing which external tools can access your Salesforce org through Connected Apps",
+      "url": "https://dev.to/rohanmehta/salesforce-connected-apps-governing-which-tools-can-touch-your-org-5a9i",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-16; printed today, having waited its days for room"
+    },
+    {
+      "title": "Letting customers' Personal agents reach Salesforce through a gateway",
+      "url": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
+      "source": "Salesforce Architects",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-17 for a quieter day, and printed today"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce disables the MyRepChat Connected App after suspicious activity",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce disables the Exalate Connected App after unauthorized access",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce suspends TM Metrices and OCR Connected Apps after TechnoMile incident",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Record-Triggered Flows can raise agent operation costs tenfold under new pricing",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce Authenticator app retires in 2027: admins must migrate MFA users",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Spring '27 brings monthly scheduled flows, fault email control and sharing changes",
+      "outcome": "unchanged"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Governing which external tools can access your Salesforce org through Connected Apps",
+      "outcome": "drawn",
+      "kind": "steps"
+    }
+  ],
+  "model": {
+    "calls": 21,
+    "retries": {
+      "invalid diagram": 1
+    },
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 94897,
+        "output": 13758
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-19T06:33:45.872Z"
+}

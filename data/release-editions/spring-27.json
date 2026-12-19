@@ -1,0 +1,1201 @@
+{
+  "release": {
+    "name": "Spring '27",
+    "number": "266.0.0",
+    "slug": "spring-27"
+  },
+  "notesPublished": "2026-12-18T18:17:54.000Z",
+  "builtAt": "2026-12-19T06:34:53.835Z",
+  "checkedAt": "2026-12-19T06:34:53.835Z",
+  "entries": [
+    {
+      "topic": "release-notes.rn_einstein_copilot.htm",
+      "area": "Agentforce and Generative AI",
+      "product": "Agentforce and Generative AI Release Notes",
+      "title": "Agentforce and Generative AI Release Notes",
+      "hash": "1e9a6b39f03d"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_builder.htm",
+      "area": "Automation",
+      "product": "Flow Builder",
+      "title": "Flow Builder Updates",
+      "hash": "ac21ff0b86a5"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_builder_screen_flows.htm",
+      "area": "Automation",
+      "product": "Flow Builder",
+      "title": "Screen Flow Updates",
+      "hash": "165110023f21"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_marketing_cloud.htm",
+      "area": "Automation",
+      "product": "Flow Builder",
+      "title": "Flow Marketing Cloud Updates",
+      "hash": "1445976add3d"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_debug.htm",
+      "area": "Automation",
+      "product": "Flow Builder",
+      "title": "Flow Testing and Debugging",
+      "hash": "00361802f5c8"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_mgmt.htm",
+      "area": "Automation",
+      "product": "Flow Builder",
+      "title": "Flow Management and Deployment",
+      "hash": "1ba523aae991"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_mfi_custom_connectors_high_scale.htm",
+      "area": "Automation",
+      "product": "MuleSoft for Flow: Integration",
+      "title": "Run Custom Connector Actions Natively in the High Scale Flow Engine",
+      "hash": "b4d7b04c0c40"
+    },
+    {
+      "topic": "release-notes.rn_ai_relationship_research.htm",
+      "area": "Automation",
+      "product": "Automation for Customer 360 Apps and Industries",
+      "title": "AI Relationship Research",
+      "hash": "79f881f4bfb7"
+    },
+    {
+      "topic": "release-notes.rn_batch_management.htm",
+      "area": "Automation",
+      "product": "Automation for Customer 360 Apps and Industries",
+      "title": "Batch Management",
+      "hash": "4b7dd9ff0230"
+    },
+    {
+      "topic": "release-notes.rn_business_rules_engine_intro.htm",
+      "area": "Automation",
+      "product": "Automation for Customer 360 Apps and Industries",
+      "title": "Business Rules Engine",
+      "hash": "df208a5b5c19"
+    },
+    {
+      "topic": "release-notes.rn_ctx_intro.htm",
+      "area": "Automation",
+      "product": "Automation for Customer 360 Apps and Industries",
+      "title": "Context Service",
+      "hash": "b93b1a78a5b5"
+    },
+    {
+      "topic": "release-notes.rn_data_processing_engine.htm",
+      "area": "Automation",
+      "product": "Automation for Customer 360 Apps and Industries",
+      "title": "Data Processing Engine",
+      "hash": "287f5f4a141e"
+    },
+    {
+      "topic": "release-notes.rn_omnistudio.htm",
+      "area": "Automation",
+      "product": "Automation for Customer 360 Apps and Industries",
+      "title": "Omnistudio",
+      "hash": "866510265695"
+    },
+    {
+      "topic": "release-notes.rn_cdp_2027_spring_direct_dmo_related_list_api.htm",
+      "area": "Data 360",
+      "product": "Act on Data",
+      "title": "Manage Related List Enrichments Using Agents or Code",
+      "hash": "27f41b3415fb"
+    },
+    {
+      "topic": "release-notes.rn_cdp_2027_spring_engagement_timeline_api.htm",
+      "area": "Data 360",
+      "product": "Act on Data",
+      "title": "Manage Engagement Timelines Using Agents or Code",
+      "hash": "8091116e3120"
+    },
+    {
+      "topic": "release-notes.rn_sales_aif_ai_partners.htm",
+      "area": "Sales",
+      "product": "AI Agents for Sales",
+      "title": "Give Your Sellers Salesforce Data and Skills in Their AI Tools",
+      "hash": "2c8cdde9f48a"
+    },
+    {
+      "topic": "release-notes.rn_sales_agents_sdr.htm",
+      "area": "Sales",
+      "product": "AI Agents for Sales",
+      "title": "Agentforce Engagement",
+      "hash": "149b7d860456"
+    },
+    {
+      "topic": "release-notes.rn_sales_agents_prospecting.htm",
+      "area": "Sales",
+      "product": "AI Agents for Sales",
+      "title": "Agentforce Prospecting",
+      "hash": "f5d74637453b"
+    },
+    {
+      "topic": "release-notes.rn_sales_agents_sales_mgmt.htm",
+      "area": "Sales",
+      "product": "AI Agents for Sales",
+      "title": "Agentforce Sales Management",
+      "hash": "f0cdd15d16b1"
+    },
+    {
+      "topic": "release-notes.rn_sales_ci_momentum.htm",
+      "area": "Sales",
+      "product": "Momentum",
+      "title": "Capture and Review Sales Conversations with Momentum",
+      "hash": "9e2fbd587511"
+    },
+    {
+      "topic": "release-notes.rn_sales_productivity_mci_global_auth_google_zoom.htm",
+      "area": "Sales",
+      "product": "Momentum",
+      "title": "Connect Google Workspace and Zoom to Momentum Capture By Using Global Authorization",
+      "hash": "3efadfffd85c"
+    },
+    {
+      "topic": "release-notes.rn_sales_productivity_mci_momentum_eac_together.htm",
+      "area": "Sales",
+      "product": "Momentum",
+      "title": "Momentum Capture Is Now Compatible with Einstein Activity Capture for User-Authorized Connected Orgs",
+      "hash": "b31eb458b4d0"
+    },
+    {
+      "topic": "release-notes.rn_sales_hvs_cadences_in_claude.htm",
+      "area": "Sales",
+      "product": "Sales Engagement",
+      "title": "Build Sales Engagement Cadences Conversationally with Salesforce in Claude",
+      "hash": "a40d82077317"
+    },
+    {
+      "topic": "release-notes.rn_sales_engagement_salesforce_voice.htm",
+      "area": "Sales",
+      "product": "Sales Engagement",
+      "title": "Complete Sales Engagement Cadence Call Steps with Salesforce Voice",
+      "hash": "48c18f7f24a4"
+    },
+    {
+      "topic": "release-notes.rn_sales_forecast_category_suggestion.htm",
+      "area": "Sales",
+      "product": "Salesforce Forecasting",
+      "title": "Set Forecast Categories from Deal Evidence with Forecast Category Suggestions",
+      "hash": "2c9c9aa2ff1b"
+    },
+    {
+      "topic": "release-notes.rn_sales_basic_insights_customize.htm",
+      "area": "Sales",
+      "product": "Pipeline Inspection",
+      "title": "Tune Basic Insights to Match How Your Business Closes Deals",
+      "hash": "58c1e50e5319"
+    },
+    {
+      "topic": "release-notes.rn_sales_deal_insights_expanded.htm",
+      "area": "Sales",
+      "product": "Pipeline Inspection",
+      "title": "Spot Slipping Deals Sooner with Expanded Deal Insights",
+      "hash": "1e5f1e2a3f79"
+    },
+    {
+      "topic": "release-notes.rn_sales_deal_insights_custom.htm",
+      "area": "Sales",
+      "product": "Pipeline Inspection",
+      "title": "Create Custom Deal Insights to Match Your Sales Process",
+      "hash": "7d774bb65b4f"
+    },
+    {
+      "topic": "release-notes.rn_sales_deal_insights_data360.htm",
+      "area": "Sales",
+      "product": "Pipeline Inspection",
+      "title": "Analyze Deal Activity by Publishing Deal Insights to Data 360",
+      "hash": "85c1f445f8cc"
+    },
+    {
+      "topic": "release-notes.rn_sales_productivity_email_configuration.htm",
+      "area": "Sales",
+      "product": "Email, Calendar, and Integrations",
+      "title": "Email Configuration",
+      "hash": "b73a49b6f1bc"
+    },
+    {
+      "topic": "release-notes.rn_sales_productivity_einstein_activity_capture.htm",
+      "area": "Sales",
+      "product": "Email, Calendar, and Integrations",
+      "title": "Einstein Activity Capture",
+      "hash": "3c668c3f25dc"
+    },
+    {
+      "topic": "release-notes.rn_sales_sfo.htm",
+      "area": "Sales",
+      "product": "Email, Calendar, and Integrations",
+      "title": "Salesforce for Outlook (Retiring)",
+      "hash": "a3e36ec00458"
+    },
+    {
+      "topic": "release-notes.rn_sales_inbox1.htm",
+      "area": "Sales",
+      "product": "Email, Calendar, and Integrations",
+      "title": "Salesforce Inbox",
+      "hash": "9fc2e4125027"
+    },
+    {
+      "topic": "release-notes.rn_sales_salesforce_to_salesforce_retiring_ru.htm",
+      "area": "Sales",
+      "product": "Other Changes in Sales",
+      "title": "Salesforce to Salesforce Is Being Retired (Release Update)",
+      "hash": "6763cfe0b691"
+    },
+    {
+      "topic": "release-notes.rn_einstein_article_recommendations.htm",
+      "area": "Service",
+      "product": "AI Solutions for Service",
+      "title": "Einstein Article Recommendations",
+      "hash": "e174bb231976"
+    },
+    {
+      "topic": "release-notes.rn_enhanced_summaries.htm",
+      "area": "Service",
+      "product": "AI Solutions for Service",
+      "title": "Enhanced Summaries",
+      "hash": "5c0f35a8a7f9"
+    },
+    {
+      "topic": "release-notes.rn_einstein_work_summaries.htm",
+      "area": "Service",
+      "product": "AI Solutions for Service",
+      "title": "Einstein Work Summaries",
+      "hash": "ffa057a055be"
+    },
+    {
+      "topic": "release-notes.rn_afcc.htm",
+      "area": "Service",
+      "product": "Contact Center",
+      "title": "Salesforce Contact Center Voice",
+      "hash": "1ea078c924f2"
+    },
+    {
+      "topic": "release-notes.rn_pcc_voice.htm",
+      "area": "Service",
+      "product": "Contact Center",
+      "title": "Partner Contact Center Voice",
+      "hash": "7c3711ad839b"
+    },
+    {
+      "topic": "release-notes.rn_messaging_service.htm",
+      "area": "Service",
+      "product": "Contact Center",
+      "title": "Messaging",
+      "hash": "b6f371dcae64"
+    },
+    {
+      "topic": "release-notes.rn_entitlements_sra_notifications.htm",
+      "area": "Service",
+      "product": "Entitlements and Milestones",
+      "title": "Act on SLA Milestones Faster with Proactive Notification Cards in Service Rep Assistant (Beta)",
+      "hash": "cf24ca62e0ca"
+    },
+    {
+      "topic": "release-notes.rn_feedback_management_survey_for_voice.htm",
+      "area": "Service",
+      "product": "Feedback Management",
+      "title": "Collect Customer Feedback After a Call with Voice Surveys",
+      "hash": "699594e3b1fd"
+    },
+    {
+      "topic": "release-notes.rn_feedback_management_surveys_headless_setup.htm",
+      "area": "Service",
+      "product": "Feedback Management",
+      "title": "Configure Surveys with an AI Assistant",
+      "hash": "724c50699df2"
+    },
+    {
+      "topic": "release-notes.rn_knowledge_similarity_accuracy.htm",
+      "area": "Service",
+      "product": "Knowledge",
+      "title": "Get More Accurate Knowledge Similarity Results",
+      "hash": "c64408e58ef1"
+    },
+    {
+      "topic": "release-notes.rn_knowledge_article_editor.htm",
+      "area": "Service",
+      "product": "Knowledge",
+      "title": "Create Better Knowledge Articles with the Improved Lightning Article Editor",
+      "hash": "129b08d536c2"
+    },
+    {
+      "topic": "release-notes.rn_service_catalog_retire.htm",
+      "area": "Service",
+      "product": "Service Catalog",
+      "title": "Service Catalog Is Scheduled for Retirement",
+      "hash": "20d5cdbbc8fa"
+    }
+  ],
+  "model": "anthropic/claude-haiku-5.5",
+  "link": "https://help.salesforce.com/s/articleView?id={topic}&release=266&type=5",
+  "notes": "https://help.salesforce.com/s/articleView?id=release-notes.salesforce_release_notes.htm&release=266&type=5",
+  "areas": [
+    {
+      "name": "Agentforce and Generative AI",
+      "topic": "release-notes.rn_einstein.htm",
+      "features": []
+    },
+    {
+      "name": "Automation",
+      "topic": "release-notes.rn_automate.htm",
+      "features": [
+        {
+          "topic": "release-notes.rn_automate_flow_builder.htm",
+          "product": "Flow Builder",
+          "name": "Dynamic path spacing in Flow Builder",
+          "says": "Dynamic path spacing lets you see more of your flow on the canvas.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder.htm",
+          "product": "Flow Builder",
+          "name": "More schedule-triggered flow runs per day",
+          "says": "You can run more schedule-triggered flows and scheduled and asynchronous paths each day.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder.htm",
+          "product": "Flow Builder",
+          "name": "Monthly, yearly, and custom weekly flow schedules",
+          "says": "Scheduled flows can run on monthly, yearly, and custom weekly schedules.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder.htm",
+          "product": "Flow Builder",
+          "name": "Get Records map output",
+          "says": "Get Records can return map output, which simplifies record matching.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder.htm",
+          "product": "Flow Builder",
+          "name": "Returning collection items without Loop elements",
+          "says": "You can return multiple items from a collection without using Loop elements.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder.htm",
+          "product": "Flow Builder",
+          "name": "Parallel processing of Platform Event batches",
+          "says": "Batches of platform events can be processed in less time with parallel processing.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder_screen_flows.htm",
+          "product": "Flow Builder",
+          "name": "Side panel screen editing in Flow Builder",
+          "says": "Flow screens can be edited in a side panel while the canvas stays in view.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder_screen_flows.htm",
+          "product": "Flow Builder",
+          "name": "Adjustable window size for Quick Action Screen Flows",
+          "says": "You can adjust the window size for screen flows launched from quick actions.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_builder_screen_flows.htm",
+          "product": "Flow Builder",
+          "name": "Flow Quick Actions without record selection",
+          "says": "Flow quick actions can be run from list views and related lists without selecting records.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_debug.htm",
+          "product": "Flow Builder",
+          "name": "Test Mode on by default",
+          "says": "Test Mode is available to start testing and is on by default.",
+          "score": 8
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_debug.htm",
+          "product": "Flow Builder",
+          "name": "Path testing for schedule-triggered and Screen Flows",
+          "says": "Every path in schedule-triggered flows and screen flows can be tested.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_debug.htm",
+          "product": "Flow Builder",
+          "name": "Testing with record collection inputs",
+          "says": "Flows can be tested with record collection inputs.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_debug.htm",
+          "product": "Flow Builder",
+          "name": "Mock output to skip Wait element waits",
+          "says": "Wait elements can be skipped during testing with mock output.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_debug.htm",
+          "product": "Flow Builder",
+          "name": "New subject lines for flow error emails",
+          "says": "Flow error emails have new subject lines so they can be triaged at a glance.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_mgmt.htm",
+          "product": "Flow Builder",
+          "name": "Left navigation pane in the Automation app",
+          "says": "A new left navigation pane lets you move between automation tasks in the Automation app.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_mgmt.htm",
+          "product": "Flow Builder",
+          "name": "Bulk cleanup of old flow versions",
+          "says": "Old flow versions can be cleaned up in bulk before you hit the version limit.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_mgmt.htm",
+          "product": "Flow Builder",
+          "name": "Force delete of flow versions blocked by saved interviews",
+          "says": "Flow versions blocked by saved interviews can be removed with force delete.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_mgmt.htm",
+          "product": "Flow Builder",
+          "name": "Deploying flows as active from the pipeline",
+          "says": "Flows can be deployed as active from your deployment pipeline.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_automate_flow_mgmt.htm",
+          "product": "Flow Builder",
+          "name": "Easier navigation of process Automation Settings",
+          "says": "Process Automation Settings can be navigated and updated more easily.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_ai_relationship_research.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "AI Relationship Research",
+          "says": "An AI feature discovers and analyzes relationship intelligence about people and organizations connected to Salesforce records, drawing on CRM records, public web content, and Data 360, and presents top-ranked connections within the workflow.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_batch_management.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Resubmission of failed batch job parts",
+          "says": "Only the failed parts of a batch job run can be resubmitted, so succeeded records are not reprocessed; availability depends on process type and licenses.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_business_rules_engine_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Visual canvas for AI-powered intelligent decisions",
+          "says": "Intelligent decisions powered by AI can be built and tested on a visual canvas.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_business_rules_engine_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Deactivation of unused decision tables and versions",
+          "says": "Decision tables and decision table versions can be deactivated when only inactive flows reference them.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_business_rules_engine_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Local list variables returned as arrays from expression sets",
+          "says": "Local list variables can be returned as arrays in expression set results for use in flows, Apex, and other callers without adding context definition nodes.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_ctx_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Derived attributes in context definitions",
+          "says": "Derived attributes can be created directly in context definitions using simple text, numeric, and date transformations.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_ctx_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Many-to-many relationships via junction objects in Context Service",
+          "says": "Many-to-many relationships can be modeled using junction objects instead of custom Apex orchestration.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_ctx_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Context node mapping to non-customizable objects",
+          "says": "Context nodes can be mapped to non-customizable objects such as LoginHistory, Profile, and ContentDocument.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_ctx_intro.htm",
+          "product": "Automation for Customer 360 Apps and Industries",
+          "name": "Offline business processes in mobile apps",
+          "says": "Business processes can keep running offline in mobile applications, with saved changes synchronized when connectivity returns.",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "name": "Data 360",
+      "topic": "release-notes.rn_c360_truth.htm",
+      "features": [
+        {
+          "topic": "release-notes.rn_cdp_2027_spring_direct_dmo_related_list_api.htm",
+          "product": "Act on Data",
+          "name": "Create, read and delete DMO relationships for Related List Enrichments via agents or Connect REST API",
+          "says": "Admins and developers can create, read and delete direct data model object relationships for Identity Resolution-based Related List Enrichments in Data 360 using agents or Connect REST API calls.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_cdp_2027_spring_direct_dmo_related_list_api.htm",
+          "product": "Act on Data",
+          "name": "Duplicate and deploy Direct-DMO relationships across record pages and orgs programmatically",
+          "says": "Direct-DMO relationships can be duplicated and deployed across multiple record pages and orgs programmatically, rather than configured manually for each one.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_cdp_2027_spring_direct_dmo_related_list_api.htm",
+          "product": "Act on Data",
+          "name": "Build Related List Enrichment setup into apps and integrations",
+          "says": "Enrichment setup can be built into apps and integrations so admins and users no longer need to configure each relationship manually.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_cdp_2027_spring_engagement_timeline_api.htm",
+          "product": "Act on Data",
+          "name": "Configure engagement timelines via Connect REST API, Apex or AI agents",
+          "says": "Engagement timelines can be configured using Connect REST API, Apex, or AI agents in Data 360.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_cdp_2027_spring_engagement_timeline_api.htm",
+          "product": "Act on Data",
+          "name": "Duplicate and deploy engagement timelines across record pages and orgs",
+          "says": "Engagement timelines can be duplicated and deployed across multiple record pages and orgs with scripts or agents instead of configuring each record page manually.",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "name": "Sales",
+      "topic": "release-notes.rn_sales.htm",
+      "features": [
+        {
+          "topic": "release-notes.rn_sales_aif_ai_partners.htm",
+          "product": "AI Agents for Sales",
+          "name": "Salesforce data and skills in third-party AI tools",
+          "says": "Sellers can prep for calls, review deals and pipeline, and update records without leaving Claude, ChatGPT, Microsoft 365 Copilot, AWS Quick, Grok Bot, or Google Gemini.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_sales_agents_sdr.htm",
+          "product": "AI Agents for Sales",
+          "name": "Agentforce Engagement pricing and rules",
+          "says": "Admins can control costs with the Leads Worked pricing model and adapt agents' approach with custom engagement rules.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_sales_agents_prospecting.htm",
+          "product": "AI Agents for Sales",
+          "name": "Agentforce Prospecting",
+          "says": "Agentforce automates prospect research using data from Salesforce accounts, reports, and connected third-party vendors, freeing reps to grow relationships and close deals.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_sales_agents_sales_mgmt.htm",
+          "product": "AI Agents for Sales",
+          "name": "Agentforce Sales Management",
+          "says": "Admins can create and deploy an agent to help reps throughout the sales process.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_sales_ci_momentum.htm",
+          "product": "Momentum",
+          "name": "Momentum conversation capture",
+          "says": "Momentum automatically captures recorded sales conversations and structures them in Salesforce with insights and deal risks, letting reps prepare for calls and review recordings, summaries, and next steps.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_sales_ci_momentum.htm",
+          "product": "Momentum",
+          "name": "Momentum insights surfaced across Salesforce",
+          "says": "Buying signals and deal risks from Momentum's data foundation are surfaced in relevant areas across Salesforce.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_sales_productivity_mci_global_auth_google_zoom.htm",
+          "product": "Momentum",
+          "name": "Global authorization for Google Workspace and Zoom in Momentum",
+          "says": "Admins can use global authorization to connect Momentum to Google Workspace and Zoom, reducing per-user setup and giving admins more control over data connections.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_sales_productivity_mci_momentum_eac_together.htm",
+          "product": "Momentum",
+          "name": "Momentum Capture compatible with Einstein Activity Capture",
+          "says": "Momentum Capture and Einstein Activity Capture can run in the same org, with some users moved to Momentum while others stay on Einstein Activity Capture.",
+          "score": 8
+        },
+        {
+          "topic": "release-notes.rn_sales_productivity_mci_momentum_eac_together.htm",
+          "product": "Momentum",
+          "name": "Momentum video call capture and conversation analysis",
+          "says": "Momentum users automatically capture video calls with calendar events and email, and get Executive Briefs, Call Coaching, and Smart Clips.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_sales_hvs_cadences_in_claude.htm",
+          "product": "Sales Engagement",
+          "name": "Conversational cadence building in Claude (beta)",
+          "says": "Users can describe Sales Engagement cadences in plain language in Claude, which drafts steps, timing, templates, and exit rules and saves them to Salesforce only after approval.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_sales_engagement_salesforce_voice.htm",
+          "product": "Sales Engagement",
+          "name": "Cadence call steps with Salesforce Voice",
+          "says": "Reps place cadence call steps from their assigned phone numbers with Salesforce Voice, leave prerecorded voicemails with one click, and log results, creating a voice call record and task on the Activity Timeline.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_sales_forecast_category_suggestion.htm",
+          "product": "Salesforce Forecasting",
+          "name": "Forecast category suggestions",
+          "says": "The pipeline agent suggests a forecast category based on opportunity score, score trend, and deal insights, explains why, and names the insights behind it; reps can apply, change, or decline it.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_sales_basic_insights_customize.htm",
+          "product": "Pipeline Inspection",
+          "name": "Tunable basic insight thresholds and priorities",
+          "says": "Admins can adjust thresholds and priorities for individual conditions in basic insights while keeping calculated defaults for the rest, where previously insights could only be turned on or off.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_sales_deal_insights_expanded.htm",
+          "product": "Pipeline Inspection",
+          "name": "Expanded AI-powered deal insights",
+          "says": "Sales reps and managers can see on Pipeline Inspection and Forecasts pages why a deal might slip, such as missing approvals, contract delays, or high switching costs.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_sales_deal_insights_custom.htm",
+          "product": "Pipeline Inspection",
+          "name": "Custom deal insights",
+          "says": "Admins can tailor deal insights to sales stages, approval steps, and risk terms, using generative AI to read conversations or turning existing flow logic into basic insights, shown alongside existing insights.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_sales_deal_insights_data360.htm",
+          "product": "Pipeline Inspection",
+          "name": "Publishing deal insights to Data 360",
+          "says": "Basic and custom deal insights can be published to a Data 360 data space and analyzed alongside other customer data in dashboards showing deal execution trends.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_sales_productivity_einstein_activity_capture.htm",
+          "product": "Email, Calendar, and Integrations",
+          "name": "Einstein Activity capture Microsoft Graph authentication",
+          "says": "Microsoft Office 365 authentication is upgraded to Microsoft Graph, and Activity 360 Reporting, Activity Metrics, and Activities Analytics Dashboard are being prepared for retirement.",
+          "score": 8
+        },
+        {
+          "topic": "release-notes.rn_sales_sfo.htm",
+          "product": "Email, Calendar, and Integrations",
+          "name": "Salesforce for Outlook retirement date moved up",
+          "says": "Full product retirement for Salesforce for Outlook is rescheduled from December 2027 to January 30, 2027.",
+          "score": 8
+        },
+        {
+          "topic": "release-notes.rn_sales_salesforce_to_salesforce_retiring_ru.htm",
+          "product": "Other Changes in Sales",
+          "name": "Salesforce to Salesforce retirement",
+          "says": "Salesforce to Salesforce is retired in this release, and integrations should migrate to Partner Cloud, Data Cloud One, the Salesforce Connect Cross-Org Adapter, MuleSoft Anypoint, or MuleSoft for Flow to avoid disruption.",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "name": "Service",
+      "topic": "release-notes.rn_service.htm",
+      "features": [
+        {
+          "topic": "release-notes.rn_einstein_article_recommendations.htm",
+          "product": "AI Solutions for Service",
+          "name": "Einstein Article Recommendations renamed to Find Service Replies",
+          "says": "Einstein Article Recommendations is now called Find Service Replies in Setup, and relevant articles for cases come from Agentforce Article Recommendations in Enterprise Knowledge.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_einstein_article_recommendations.htm",
+          "product": "AI Solutions for Service",
+          "name": "Agentforce Article Recommendations for Cases",
+          "says": "Switching to Agentforce Article Recommendations for Cases gives more accurate article recommendations grounded in Data 360.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_enhanced_summaries.htm",
+          "product": "AI Solutions for Service",
+          "name": "Enhanced Case Summaries in nine more languages",
+          "says": "Reps can now generate Enhanced Case Summaries in nine more languages.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_einstein_work_summaries.htm",
+          "product": "AI Solutions for Service",
+          "name": "Work Summaries in nine more languages",
+          "says": "Reps can now generate Work Summaries for Enhanced Messaging and Voice Calls in nine more languages.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_afcc.htm",
+          "product": "Contact Center",
+          "name": "Salesforce Contact Center voice",
+          "says": "The built-in telephony offering in Salesforce Contact Center (formerly Agentforce Contact Center) gets enhancements to its AI-first contact center voice capabilities.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_pcc_voice.htm",
+          "product": "Contact Center",
+          "name": "Partner Contact Center Voice",
+          "says": "Third-party contact centers such as Amazon Connect can connect with Salesforce through Partner Contact Center Voice (formerly Salesforce Voice with Telephony Providers and Service Cloud Voice), with enhanced voice for inbound service and proactive outbound engagement.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_messaging_service.htm",
+          "product": "Contact Center",
+          "name": "Messaging enhancements for reps and supervisors",
+          "says": "Reps and supervisors can resolve customer issues more efficiently over Salesforce Contact Center Messaging channels and Partner Contact Center Messaging.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_entitlements_sra_notifications.htm",
+          "product": "Entitlements and Milestones",
+          "name": "Proactive SLA milestone notification cards in Service Rep Assistant (Beta)",
+          "says": "Service Rep Assistant shows a contextual card in the chat when a case SLA milestone enters its warning or violation window, with the exact action needed to stay compliant.",
+          "score": 7
+        },
+        {
+          "topic": "release-notes.rn_feedback_management_survey_for_voice.htm",
+          "product": "Feedback Management",
+          "name": "Voice surveys triggered through Flow (Feedback Management)",
+          "says": "Voice surveys can be set up in Survey Builder and triggered through Flow so customers respond with keypad (DTMF) input, with responses stored by Feedback Management.",
+          "score": 5
+        },
+        {
+          "topic": "release-notes.rn_knowledge_similarity_accuracy.htm",
+          "product": "Knowledge",
+          "name": "More accurate Knowledge Similarity results",
+          "says": "Knowledge Similarity better matches articles by meaning and distinguishes articles that use similar terms but answer different questions.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_knowledge_article_editor.htm",
+          "product": "Knowledge",
+          "name": "Improved Lightning Article Editor",
+          "says": "Updates to the Lightning Article Editor give knowledge authors a more reliable editing experience.",
+          "score": 6
+        },
+        {
+          "topic": "release-notes.rn_service_catalog_retire.htm",
+          "product": "Service Catalog",
+          "name": "Service Catalog retirement",
+          "says": "Service Catalog is scheduled for retirement in Spring '28.",
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "enforced": [
+    {
+      "topic": "release-notes.rn_security_block_direct_login.htm",
+      "name": "Block direct login for single sign-on users without Salesforce-Registered MFA",
+      "says": "Salesforce blocks direct login (username and password) for users who log in via single sign-on (SSO) and who haven’t registered a multi-factor authentication (MFA) method in Salesforce. This change affects orgs that use SSO and direct login.",
+      "when": "Enforced with This Release",
+      "deadline": "7 Jan 2027",
+      "roles": [
+        "admin"
+      ],
+      "action": "Have SSO users register an MFA method in Salesforce now, since direct login is blocked for SSO users without one once this is enforced.",
+      "phrases": [
+        "direct login",
+        "single sign-on MFA",
+        "Salesforce-Registered MFA"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_experiences_conceal_pii_guests_enforced.htm",
+      "name": "Conceal personal information fields from Guest users",
+      "says": "Set field visibility for guest users without affecting your settings for other external users. Turn on Independent Guest Field Masking to hide certain fields specifically from guest users.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "admin"
+      ],
+      "action": "Turn on Independent Guest Field Masking and set field visibility for guest users so personal information is hidden only from them, leaving other external users' settings unchanged.",
+      "phrases": [
+        "Independent Guest Field Masking",
+        "guest user field visibility",
+        "personal information fields"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_general_accessibility_todo_listboxes_ru_262.htm",
+      "name": "Enable accessibility enhancements for To Do lists and Lightning dual listboxes when zoom is greater than 200%",
+      "says": "To help meet Web Content Accessibility Guidelines (WCAG) 2.2 for Resize and Reflow, enable Lightning Experience to adapt the behavior of To Do lists and Lightning dual listboxes when viewed at high magnification. This is part of our effort to comply with WCAG 2.2 Resize and Reflow guidelines.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "developer",
+        "admin"
+      ],
+      "action": "Test To Do lists and Lightning dual listboxes at zoom above 200% to confirm they behave correctly under the WCAG 2.2 Resize and Reflow changes.",
+      "phrases": [
+        "Lightning dual listbox",
+        "WCAG 2.2 Resize and Reflow",
+        "To Do lists zoom"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_general_sat_perm.htm",
+      "name": "Grant the View Setup Audit Trail permission to access the Setup Audit Trail",
+      "says": "Control access to the Setup Audit Trail with the dedicated View Setup Audit Trail user permission. The View Setup and Configuration permission no longer grants access to the Setup Audit Trail, so admins can choose whether users with Setup access can see this specific page.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "admin"
+      ],
+      "action": "Assign the View Setup Audit Trail permission to the users who should see the Setup Audit Trail, since View Setup and Configuration no longer grants access.",
+      "phrases": [
+        "View Setup Audit Trail",
+        "Setup Audit Trail access",
+        "View Setup and Configuration"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_security_require_sso.htm",
+      "name": "Migrate to an easier way to require single sign-on",
+      "says": "Salesforce is making it easier for you to require single sign-on (SSO) for your users. If you currently require SSO by using a legacy configuration, this release update automatically migrates your org to a simpler configuration.",
+      "when": "Enforced with This Release",
+      "deadline": "7 Jan 2027",
+      "roles": [
+        "admin"
+      ],
+      "action": "Review any legacy SSO requirement configuration, which will be migrated automatically to the simpler configuration; confirm the result matches your intended login policy.",
+      "phrases": [
+        "require single sign-on",
+        "legacy SSO configuration",
+        "SSO migration"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_security_oauth_useragent.htm",
+      "name": "OAuth user-agent and hybrid user-agent flows retirement",
+      "says": "Salesforce is retiring the OAuth user-agent flow and the OAuth hybrid user-agent flow. For better security, update your integrations to use the OAuth web-server flow or hybrid web-server flow with the Proof Key for Code Exchange (PKCE) extension.",
+      "when": "Enforced with This Release",
+      "deadline": "20 Feb 2027",
+      "roles": [
+        "developer",
+        "architect"
+      ],
+      "action": "Move integrations from the OAuth user-agent and hybrid user-agent flows to the web-server or hybrid web-server flow with PKCE.",
+      "phrases": [
+        "OAuth user-agent flow",
+        "hybrid web-server flow",
+        "Proof Key for Code Exchange"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_lc_rus_remove_nonpublic_fields_ru.htm",
+      "name": "Remove Non-Public Fields from record Data in Aura Action Responses",
+      "says": "To improve security, Salesforce is removing non-public system fields from record data returned in Aura action responses. This update filters out internal system fields that aren’t part of the public Salesforce API.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "developer"
+      ],
+      "action": "Check Aura components and custom code that depend on non-public system fields in record data from Aura action responses, and remove that dependency.",
+      "phrases": [
+        "Aura action responses",
+        "non-public system fields",
+        "record data filtering"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_security_oauth_unpw.htm",
+      "name": "Retirement of OAuth 2.0 username-password flow for Connected Apps",
+      "says": "When this release update is enforced, we'll stop supporting the OAuth 2.0 username-password flow for connected apps. This update will break all connected app integrations that use this flow.",
+      "when": "Enforced with This Release",
+      "deadline": "20 Feb 2027",
+      "roles": [
+        "developer",
+        "architect"
+      ],
+      "action": "Migrate Connected App integrations that use the OAuth 2.0 username-password flow to another supported flow, because they will break when this is enforced.",
+      "phrases": [
+        "OAuth 2.0 username-password flow",
+        "connected app integrations",
+        "username-password flow retirement"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_sf_connect_xorg_legacy_auth_retiring_ru.htm",
+      "name": "Salesforce Connect cross-org adapter legacy authentication is being retired",
+      "says": "The password and OAuth 2.0 authentication methods for the Salesforce Connect cross-org adapter are retired in this release. The password authentication method relies on the SOAP login() call, which stops functioning after Summer ’27.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "admin",
+        "developer"
+      ],
+      "action": "Switch Salesforce Connect cross-org adapter connections from password or OAuth 2.0 authentication to a supported method before Summer '27 breaks the SOAP login() dependency.",
+      "phrases": [
+        "Salesforce Connect cross-org adapter",
+        "cross-org authentication",
+        "password authentication retirement"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_sales_salesforce_to_salesforce_retiring_ru.htm",
+      "name": "Salesforce to Salesforce is being retired",
+      "says": "Salesforce to Salesforce is retired in this release. Salesforce has more powerful and integrated solutions that align with modern business needs.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "admin",
+        "architect"
+      ],
+      "action": "Identify any Salesforce to Salesforce usage and plan a replacement with a more integrated solution, since the feature is retired in this release.",
+      "phrases": [
+        "Salesforce to Salesforce",
+        "Salesforce to Salesforce retirement",
+        "cross-org sharing"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_api_soap_login_six_months.htm",
+      "name": "SOAP API login() disabled for orgs without recent SOAP activity",
+      "says": "As part of the phased retirement of the legacy SOAP API login() call, Salesforce is turning off SOAP login() in orgs that haven’t used it in the last six months. Turning off unused login methods reduces the ways someone can get into your org without authentication.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "developer",
+        "admin",
+        "architect"
+      ],
+      "action": "Check whether your org has used SOAP login() in the last six months; if it has not, plan for it to be turned off, and move any remaining callers to supported login methods.",
+      "phrases": [
+        "SOAP API login()",
+        "SOAP login retirement",
+        "unused login methods"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_api_soap_login_broad_ip_range.htm",
+      "name": "SOAP API login() with a broad IP range requires a security token",
+      "says": "To meet new security requirements, include the user's security token in each OAuth login() call. Salesforce requires the token when a broad login IP range is configured for an org or for the user’s profile.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "developer",
+        "admin"
+      ],
+      "action": "Include each user's security token in every OAuth login() call for orgs or profiles configured with a broad login IP range.",
+      "phrases": [
+        "SOAP API login()",
+        "security token",
+        "broad login IP range"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_sharing_apex_recalc_enforced.htm",
+      "name": "Update Apex code and flows for changed sharing recalculation behavior",
+      "says": "To optimize performance after large-scale updates to groups or roles, Salesforce now performs some sharing recalculations asynchronously. If Apex code and flows require that share records be updated immediately, the code and flows can break when this release update is enforced.",
+      "when": "Enforced with This Release",
+      "roles": [
+        "developer",
+        "architect"
+      ],
+      "action": "Review Apex code and flows that need share records updated immediately after large group or role changes, and adjust them for asynchronous sharing recalculation.",
+      "phrases": [
+        "sharing recalculation",
+        "asynchronous sharing",
+        "share records Apex"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_email_update_filters_notifications.htm",
+      "name": "Update email filters to allow notifications.force.com",
+      "says": "If you filter inbound email by domain, update those filters so users continue to receive system-generated email, such as password resets. Salesforce sends that email from notifications.force.com instead of salesforce.com.",
+      "when": "Scheduled to Be Enforced Before Summer ’27",
+      "deadline": "21 Jan 2027",
+      "roles": [
+        "admin"
+      ],
+      "action": "Update inbound email domain filters to allow notifications.force.com so system-generated email such as password resets still arrives.",
+      "phrases": [
+        "notifications.force.com",
+        "inbound email filters",
+        "password reset email"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_update_instanced_urls_in_api_traffic.htm",
+      "name": "Update instanced URLs in API traffic",
+      "says": "To prevent disruption when Salesforce ends support for API traffic that uses an incorrect instanced URL, make sure that API traffic to your org uses the org's My Domain login URL. First available in Summer ’25, this release update was scheduled to be enforced in Spring ’26, but we postponed enforcement to a phased schedule.",
+      "when": "Scheduled to Be Enforced Before Summer ’27",
+      "roles": [
+        "developer",
+        "architect"
+      ],
+      "action": "Make sure API traffic to your org uses the org's My Domain login URL rather than an incorrect instanced URL, before enforcement on the phased schedule.",
+      "phrases": [
+        "instanced URL",
+        "My Domain login URL",
+        "API traffic URL"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_apex_block_exec_anon_ru.htm",
+      "name": "Block Apex anonymous code execution from managed packages",
+      "says": "To strengthen subscriber org security, block managed package session IDs from authenticating anonymous Apex code. If you enable this update, installed managed packages can no longer use UserInfo.getSessionId() to obtain a session ID and then use the session ID to execute anonymous Apex.",
+      "when": "Scheduled to Be Enforced in Summer ’27",
+      "roles": [
+        "developer",
+        "architect"
+      ],
+      "action": "Check whether installed managed packages rely on UserInfo.getSessionId() to run anonymous Apex, since enabling this block will stop that.",
+      "phrases": [
+        "anonymous Apex execution",
+        "UserInfo.getSessionId()",
+        "managed package session ID"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_api_upcoming_retirement.htm",
+      "name": "SOAP API login() call in SOAP API versions 31.0 through 64.0 is being retired",
+      "says": "In Summer ‘27, the SOAP API login() call in SOAP API versions 31.0 through 64.0 will no longer be supported and no longer be available.",
+      "when": "Scheduled to Be Enforced in Summer ’27",
+      "roles": [
+        "developer",
+        "architect"
+      ],
+      "action": "Move integrations using the SOAP API login() call in versions 31.0 through 64.0 to a supported login method before Summer '27.",
+      "phrases": [
+        "SOAP API login()",
+        "SOAP API versions 31.0 through 64.0",
+        "login call retirement"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_product_configurator_optimize_performance_ru.htm",
+      "name": "Optimize performance for revenue management",
+      "says": "This update optimizes the Configuration API to speed up processing times in Product Configurator. Enable the test run in a sandbox environment to confirm that the optimizations work with your setup.",
+      "when": "Scheduled to Be Enforced in Summer ’27",
+      "roles": [
+        "admin",
+        "developer"
+      ],
+      "action": "Run the test in a sandbox to confirm the Configuration API optimizations work with your Product Configurator setup before Summer '27.",
+      "phrases": [
+        "Configuration API",
+        "Product Configurator performance",
+        "revenue management optimization"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_vf_accessible_pdf_ru.htm",
+      "name": "Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)",
+      "says": "With this update enabled, Visualforce pages rendered with renderAs=\"pdf\" use the accessible PDF rendering engine, which produces tagged PDF/UA output. Tagged PDFs include the document structure and metadata that assistive technologies such as screen readers rely on.",
+      "when": "Scheduled to Be Enforced in Summer ’27",
+      "roles": [
+        "developer"
+      ],
+      "action": "Enable the beta and test Visualforce pages rendered with renderAs=\"pdf\" to see how the tagged PDF/UA output behaves for your documents.",
+      "phrases": [
+        "tagged PDF",
+        "accessible PDF rendering",
+        "Visualforce renderAs pdf"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_lsc_customer_engagement_contact_point_social_active_field_ru.htm",
+      "name": "Switch to the Active field for rejected Contact Point Social records in Life Sciences Cloud",
+      "says": "If your org has Life Sciences Cloud with Account Management, update your Contact Point Social customizations to filter on the Active field. Your reports, flows, and integrations then keep finding records that data change requests reject.",
+      "when": "Scheduled to Be Enforced in Summer ’27",
+      "roles": [
+        "admin",
+        "developer"
+      ],
+      "action": "Update Contact Point Social customizations to filter on the Active field so reports, flows, and integrations keep finding records that data change requests reject.",
+      "phrases": [
+        "Contact Point Social",
+        "Active field filter",
+        "Life Sciences Cloud"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_lc_rus_lwc_module_access_ru.htm",
+      "name": "Enforce access checks for Lightning Web Component module references",
+      "says": "This release update blocks Aura components and Lightning web components (LWC) from referencing LWC modules that aren't publicly exposed to other namespaces. If you have Lightning pages, Lightning apps, or Experience Cloud sites that use custom Lightning components, test these components in a sandbox to find any references to unexposed LWC modules.",
+      "when": "Scheduled to Be Enforced in Winter ’28",
+      "roles": [
+        "developer"
+      ],
+      "action": "Test custom Lightning components in a sandbox to find references to LWC modules that are not publicly exposed, and expose or replace them.",
+      "phrases": [
+        "Lightning Web Component module references",
+        "unexposed LWC modules",
+        "LWC access checks"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_security_tls_1_3.htm",
+      "name": "Ensure that browsers and connected systems support TLS 1.3",
+      "says": "To maintain HTTPS connections to and from the Salesforce Platform, verify that your browsers, integrations, and external endpoints support TLS 1.3. First available in Spring ’27, this update is automatically enabled in sandboxes in Summer ’27 and is enforced in Winter ’28.",
+      "when": "Scheduled to Be Enforced in Winter ’28",
+      "roles": [
+        "admin",
+        "architect"
+      ],
+      "action": "Verify that browsers, integrations, and external endpoints support TLS 1.3, and test sandboxes where it is enabled in Summer '27.",
+      "phrases": [
+        "TLS 1.3",
+        "HTTPS connections",
+        "TLS 1.3 enforcement"
+      ]
+    },
+    {
+      "topic": "release-notes.rn_lc_rus_aura_access_ru.htm",
+      "name": "Update callbacks for server-fetched Aura components",
+      "says": "To improve org security, custom Aura components added to standard Salesforce components no longer inherit internal access from that Salesforce component. Therefore, code that runs with the access of your custom Aura component, such as its callbacks and code wrapped in $A.getCallback(), can't use that inherited access.",
+      "when": "Scheduled to Be Enforced in Winter ’28",
+      "roles": [
+        "developer"
+      ],
+      "action": "Review custom Aura components added to standard components for callbacks or $A.getCallback() code that relied on inherited internal access, and rework it.",
+      "phrases": [
+        "server-fetched Aura components",
+        "$A.getCallback()",
+        "inherited internal access"
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "topic": "release-notes.rn_sales_salesforce_to_salesforce_retiring_ru.htm",
+      "name": "Salesforce to Salesforce retirement"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_mgmt.htm",
+      "name": "Deploying flows as active from the pipeline"
+    },
+    {
+      "topic": "release-notes.rn_automate_flow_mgmt.htm",
+      "name": "Bulk cleanup of old flow versions"
+    },
+    {
+      "topic": "release-notes.rn_service_catalog_retire.htm",
+      "name": "Service Catalog retirement"
+    }
+  ]
+}

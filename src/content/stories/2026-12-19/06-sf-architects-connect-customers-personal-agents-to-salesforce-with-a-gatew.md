@@ -4,7 +4,7 @@ original_title: Connect Customers’ Personal Agents to Salesforce With a Gatewa
 url: https://www.salesforce.com/blog/personal-agent-protocol-gateway/
 source: Salesforce Architects
 source_type: official
-date: 2026-12-17
+date: 2026-12-19
 section: architecture
 personas:
   - architect
@@ -34,6 +34,7 @@ figure:
     - Authorization server issues the agent tokens
     - Gateway runs calls as the signed-in customer
 image: https://www.salesforce.com/blog/wp-content/uploads/sites/2/2026/12/flow.png?strip=all&#038;quality=95
+held_from: 2026-12-17
 ---
 
 The article introduces the Personal Agent Protocol, known as Poppy, an open specification that lets a customer's personal agent act for them with limited, revocable access rather than a shared password. It contrasts this with the older options of blocking agents or letting them log in with a customer's credentials. The Architect Relations team built a proof of concept with a gateway, an Experience Cloud site running an Agentforce Service Agent, an External Client App in a trial org, and a test agent.

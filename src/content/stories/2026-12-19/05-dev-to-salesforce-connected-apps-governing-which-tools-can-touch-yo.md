@@ -4,7 +4,7 @@ original_title: "Salesforce Connected Apps: Governing Which Tools Can Touch Your
 url: https://dev.to/rohanmehta/salesforce-connected-apps-governing-which-tools-can-touch-your-org-5a9i
 source: dev.to
 source_type: community
-date: 2026-12-16
+date: 2026-12-19
 section: architecture
 personas:
   - admin
@@ -23,6 +23,22 @@ depth_score: 5
 novelty_score: 3
 utility_score: 7
 model: anthropic/claude-haiku-5.5
+held_from: 2026-12-16
+figure:
+  kind: steps
+  caption: The suggested quarterly Connected Apps cleanup, in order, takes about an hour
+  steps:
+    - List every app with owner and last-used date
+    - Revoke tokens for apps with no owner
+    - Revoke tokens for apps with no recent use
+    - Confirm Permitted Users setting for survivors
+    - Confirm refresh token expiry suits data
+  icons:
+    - doc
+    - person
+    - clock
+    - lock
+    - check
 ---
 
 A Connected App is the registered identity an external tool uses when it connects to Salesforce through OAuth. It sets the callback URLs the tool may return to, the OAuth scopes it can request and the policies that govern its sessions. Because tokens are issued against the app, every API call the tool makes can be traced back to it.
