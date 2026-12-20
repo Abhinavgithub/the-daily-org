@@ -4,7 +4,7 @@ original_title: "Flow Tags in Salesforce: Organize and Govern Your Flows"
 url: https://salesforcebreak.com/2026/12/16/flow-tags/
 source: Salesforce Break
 source_type: community
-date: 2026-12-17
+date: 2026-12-20
 section: flow-and-admin
 personas:
   - admin
@@ -39,6 +39,7 @@ figure:
     - doc
     - gear
 image: https://salesforcebreak.com/wp-content/uploads/2026/12/Gemini_Generated_Image_fjdzorfjdzorfjdz.jpeg
+held_from: 2026-12-17
 ---
 
 Large Salesforce orgs accumulate hundreds of similarly named flows, and naming conventions and spreadsheets have been the usual workaround. Flow Tags, now live in production, give a native way to classify flows. Tags sit in two layers: tag categories, such as Business Unit or Trigger Object, and the specific tags nested under them. A single flow can hold up to eight tags, letting an admin classify it by ownership, business function and technical role at once.

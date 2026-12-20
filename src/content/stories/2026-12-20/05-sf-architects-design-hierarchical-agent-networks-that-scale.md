@@ -4,7 +4,7 @@ original_title: Design Hierarchical Agent Networks That Scale
 url: https://www.salesforce.com/blog/design-hierarchical-agent-networks/
 source: Salesforce Architects
 source_type: official
-date: 2026-12-17
+date: 2026-12-20
 section: agentforce-and-ai
 personas:
   - architect
@@ -32,6 +32,7 @@ figure:
     - Domain broker routes within its domain
     - Specialist agent runs a minimal toolset
 image: https://www.salesforce.com/blog/wp-content/themes/salesforce-blog/dist/images/offer-block/offer-illustration-layout-one.png
+held_from: 2026-12-17
 ---
 
 The article argues that agents usually start small and grow into monoliths as tools and edge-case instructions accumulate. Because one context window is shared across all tasks, intermediate results pile up and carry into later steps, causing context bloat, higher token cost, slower responses and, eventually, instruction paralysis where overlapping tool definitions lead the model to pick the wrong action. Splitting work into smaller agents also makes each one easier to test and change without retesting the whole agent.

@@ -4,7 +4,7 @@ original_title: How Do Salesforce’s Unified Testing APIs Work? Use Cases and B
 url: https://www.salesforceben.com/how-do-salesforces-unified-testing-apis-work-use-cases-and-best-practices/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-17
+date: 2026-12-20
 section: devops
 personas:
   - developer
@@ -27,6 +27,7 @@ model: anthropic/claude-haiku-5.5
 figure:
   kind: none
 image: https://www.salesforceben.com/wp-content/uploads/2026/12/testapi1.webp
+held_from: 2026-12-17
 ---
 
 The Test Discovery and Test Runner APIs are Tooling API REST resources that let a single client find and run both Apex test classes and automated Flow tests. Previously these two kinds of test sat in disconnected tools. They have been available from Winter '26 (API v65.0) in Enterprise, Performance, Unlimited and Developer editions.

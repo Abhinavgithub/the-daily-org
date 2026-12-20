@@ -4,7 +4,7 @@ original_title: Salesforce in Claude Boasts Over 70 Skills as It Goes GA
 url: https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-18
+date: 2026-12-20
 section: agentforce-and-ai
 personas:
   - admin
@@ -31,6 +31,7 @@ figure:
     - Enable the Salesforce in Claude connector
     - Install the plugin from the Anthropic directory
     - Follow the Set up help article
+held_from: 2026-12-18
 ---
 
 Salesforce has announced general availability of Salesforce in Claude, expanding the tool beyond the 37 sales skills it launched with in open beta to include skills for marketing, commerce and revenue teams. Users can now plan and run marketing campaigns, work through deals from quote to renewal, and work with B2B buyers. The Anthropic plugin directory listing for version 1.0.4 shows 76 skills available in the Salesforce plugin.

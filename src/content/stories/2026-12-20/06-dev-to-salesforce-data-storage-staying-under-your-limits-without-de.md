@@ -4,7 +4,7 @@ original_title: "Salesforce Data Storage: Staying Under Your Limits Without Dele
 url: https://dev.to/rohanmehta/salesforce-data-storage-staying-under-your-limits-without-deleting-history-3bkl
 source: dev.to
 source_type: community
-date: 2026-12-17
+date: 2026-12-20
 section: flow-and-admin
 personas:
   - admin
@@ -33,6 +33,7 @@ figure:
     - Link heavy files from an external system
     - Automate deletion of expired log records
     - Alert on monthly growth rate
+held_from: 2026-12-17
 ---
 
 Salesforce orgs have two storage buckets, data storage for records and file storage for attachments and documents, and admins who watch only one are often caught off guard. The article recommends checking Setup > Data > Storage Usage monthly and after large data loads, since the per-object breakdown usually shows a few objects, such as large Custom Object logs or Cases with long email threads, consuming most of the space.

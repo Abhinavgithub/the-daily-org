@@ -4,7 +4,7 @@ original_title: Salesforce Agentforce Specialist Certification Guide & Tips
 url: https://www.salesforceben.com/salesforce-agentforce-specialist-certification-guide-tips/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-18
+date: 2026-12-20
 section: agentforce-and-ai
 personas:
   - developer
@@ -43,6 +43,7 @@ figure:
     - check
     - shield
     - flow
+held_from: 2026-12-18
 ---
 
 The Agentforce Specialist certification tests how to configure, apply, test and deploy Agentforce from a sandbox. The exam has 60 multiple-choice and multiple-select questions, 105 minutes, a 72% pass mark, a $200 fee and $100 retakes, with no prerequisites. The author suggests the Platform Administrator and Platform App Builder certifications as useful background if your Salesforce foundations are thin.

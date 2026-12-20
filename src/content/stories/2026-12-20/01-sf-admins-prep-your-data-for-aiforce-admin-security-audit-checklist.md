@@ -4,7 +4,7 @@ original_title: "Prep Your Data for AIforce: Admin Security Audit Checklist"
 url: https://admin.salesforce.com/blog/2026/prep-your-data-for-aiforce-admin-security-audit-checklist
 source: Salesforce Admins Blog
 source_type: official
-date: 2026-12-17
+date: 2026-12-20
 section: agentforce-and-ai
 personas:
   - admin
@@ -26,6 +26,7 @@ utility_score: 8
 model: anthropic/claude-haiku-5.5
 figure:
   kind: none
+held_from: 2026-12-17
 ---
 
 Salesforce admin Kate Lessard argues that permission and security work matters more in the agentic era. AI agents query the underlying data model rather than the page layout, so fields hidden from the screen but accessible to a user can be exposed. Good enough security, such as broad profiles, hidden-but-accessible fields and legacy Sharing Rules, is no longer adequate.

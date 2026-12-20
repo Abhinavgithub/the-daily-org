@@ -4,7 +4,7 @@ original_title: Your HubSpot-Salesforce Sync Is Running. But Is Your CRM Data Ac
 url: https://dev.to/anuragsfdc/your-hubspot-salesforce-sync-is-running-but-is-your-crm-data-actually-right-6p1
 source: dev.to
 source_type: community
-date: 2026-12-17
+date: 2026-12-20
 section: integration
 personas:
   - admin
@@ -34,6 +34,7 @@ figure:
     - Understand deletion behaviour
     - Monitor API usage and sync errors
     - Run a regular health check
+held_from: 2026-12-17
 ---
 
 A HubSpot-Salesforce integration can look healthy while data problems go unnoticed. Contacts sync and teams can see records, but duplicates, overwritten fields and quiet sync errors often trace back to poor field mapping, unclear data ownership or weakly defined sync rules.

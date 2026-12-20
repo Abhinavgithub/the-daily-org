@@ -4,7 +4,7 @@ original_title: Making AI Implementation Agents More Impactful with Deterministi
 url: https://salesforcedevops.net/index.php/2026/12/17/making-ai-agents-more-impactful-deterministic-insights/
 source: SalesforceDevOps.net
 source_type: community
-date: 2026-12-18
+date: 2026-12-20
 section: agentforce-and-ai
 personas:
   - architect
@@ -27,6 +27,7 @@ model: anthropic/claude-haiku-5.5
 figure:
   kind: none
 image: https://salesforcedevops.net/wp-content/uploads/2026/12/image-10-1024x694.png
+held_from: 2026-12-18
 ---
 
 The author, reflecting on a Data 360 implementation done with an AI agent, argues that agents should become more impactful through two complementary routes: authoritative guidance and deterministic insights. Authoritative guidance means packaging documented best practices, such as contact-point architecture and the risks of shared email addresses for identity resolution, into reusable recipes so future work starts from past lessons. He notes that capturing this knowledge raises questions about validation, confidentiality, generality and currency that architecture practices will need to manage.

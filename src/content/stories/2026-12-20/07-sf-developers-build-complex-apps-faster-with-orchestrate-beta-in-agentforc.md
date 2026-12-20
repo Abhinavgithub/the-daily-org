@@ -4,7 +4,7 @@ original_title: Build Complex Apps Faster with Orchestrate (Beta) in Agentforce 
 url: https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes
 source: Salesforce Developers Blog
 source_type: official
-date: 2026-12-18
+date: 2026-12-20
 section: agentforce-and-ai
 personas:
   - developer
@@ -40,6 +40,7 @@ figure:
     - code
     - rocket
 image: https://d259t2jj6zp7qm.cloudfront.net/images/20261217082449/Generic-D-11-e1797524709689.png?w=1000
+held_from: 2026-12-18
 ---
 
 Complex Salesforce apps span Custom Objects, Apex, Lightning Web Components, Permission Sets and other metadata. Orchestrate, now in open Beta in Agentforce Vibes, turns a single prompt into a plan and builds the app through sub-agents rather than generating code one turn at a time. The author demonstrates it with a Deal Desk Discount Approval Lightning app, where sales reps model discounts and higher-risk requests route to a manager queue.
