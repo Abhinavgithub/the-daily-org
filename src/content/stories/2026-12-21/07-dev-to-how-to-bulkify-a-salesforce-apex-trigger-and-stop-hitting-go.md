@@ -4,7 +4,7 @@ original_title: How to Bulkify a Salesforce Apex Trigger (and Stop Hitting Gover
 url: https://dev.to/procyon-vignesh/how-to-bulkify-a-salesforce-apex-trigger-and-stop-hitting-governor-limits-4faa
 source: dev.to
 source_type: community
-date: 2026-12-18
+date: 2026-12-21
 section: apex-and-platform
 personas:
   - developer
@@ -43,6 +43,7 @@ figure:
   icons:
     - code
     - check
+held_from: 2026-12-18
 ---
 
 A trigger that works with one record in the UI can fail when 200 records arrive through Data Loader or an integration. The cause is usually SOQL or DML inside a loop. Synchronous Apex is limited to 100 SOQL queries and 150 DML statements per transaction, and a trigger receives records in batches of up to 200. One query or update per record therefore exceeds the limit and the transaction fails with a System.LimitException.

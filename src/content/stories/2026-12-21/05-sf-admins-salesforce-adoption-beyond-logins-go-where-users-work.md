@@ -4,7 +4,7 @@ original_title: "Salesforce Adoption Beyond Logins: Go Where Users Work"
 url: https://admin.salesforce.com/blog/2026/salesforce-adoption-beyond-logins-go-where-users-work
 source: Salesforce Admins Blog
 source_type: official
-date: 2026-12-18
+date: 2026-12-21
 section: flow-and-admin
 personas:
   - admin
@@ -39,6 +39,7 @@ figure:
       - Tracks stage progression velocity
       - Tracks populated Next Steps
       - Tracks manual data-entry time saved
+held_from: 2026-12-18
 ---
 
 The author argues that falling login numbers often mean users have moved their work to AI assistants and messaging tools, not that they have stopped needing Salesforce. The fix is to remove friction and meet users inside Slack, Teams, email and AI assistants, while saving them time rather than adding administrative work.

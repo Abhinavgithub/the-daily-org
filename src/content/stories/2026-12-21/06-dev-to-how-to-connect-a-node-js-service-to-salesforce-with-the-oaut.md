@@ -4,7 +4,7 @@ original_title: How to Connect a Node.js Service to Salesforce with the OAuth JW
 url: https://dev.to/procyon-vignesh/how-to-connect-a-nodejs-service-to-salesforce-with-the-oauth-jwt-bearer-flow-3lgm
 source: dev.to
 source_type: community
-date: 2026-12-18
+date: 2026-12-21
 section: integration
 personas:
   - developer
@@ -31,6 +31,7 @@ figure:
     - POST assertion to /services/oauth2/token
     - Receive access_token and instance_url
     - Call REST API with Bearer token
+held_from: 2026-12-18
 ---
 
 The JWT bearer flow suits backend jobs that must call the Salesforce API without a person logging in. Instead of a password or browser redirect, the service signs a short-lived token with a private key, and Salesforce validates it against a certificate uploaded to the app. The article sets out what is needed: an org where you can create an app, Node.js 18 or later for built-in fetch, and OpenSSL to create a key pair.

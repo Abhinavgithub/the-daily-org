@@ -1,0 +1,259 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-21T06:31:40.280Z",
+  "day": "2026-12-21",
+  "seconds": 70,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 7
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 1
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 2
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 3
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 3
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 1
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 10
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "The Three Shifts That Will Define Enterprise AI Next Year",
+      "url": "https://www.salesforce.com/news/linked-content/the-three-shifts-that-will-define-enterprise-ai-next-year/",
+      "source": "Salesforce News",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Salesforce Developers Who Write Apex but Cannot Design a Data Model",
+      "url": "https://dev.to/juanma_garrido_1974/salesforce-developers-who-write-apex-but-cannot-design-a-data-model-4ooj",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Using maps to look up records in Flow without loops",
+      "url": "https://salesforcetime.com/2026/12/20/how-to-use-maps-in-salesforce-flow/",
+      "source": "Salesforce Time",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: How to Use Maps in Salesforce Flow"
+    },
+    {
+      "title": "Using Opportunity Teams and splits to settle deal credit before it is disputed",
+      "url": "https://dev.to/rohanmehta/salesforce-opportunity-teams-splitting-credit-without-splitting-hairs-2e1d",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Salesforce Opportunity Teams: Splitting Credit Without Splitting Hairs"
+    },
+    {
+      "title": "Replicating Salesforce data into Snowflake: load, sync and freshness design",
+      "url": "https://dev.to/rajeev_gupta_388f9db57d79/salesforce-to-snowflake-replication-technical-guide-2jn0",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Salesforce to Snowflake Replication: Technical Guide"
+    },
+    {
+      "title": "Spring '27 brings monthly schedules, screen panels and easier flow testing",
+      "url": "https://salesforcebreak.com/2026/12/18/spring-27-flows/",
+      "source": "Salesforce Break",
+      "outcome": "published",
+      "score": 9,
+      "reason": "the same story as \"Spring '27 brings monthly scheduled flows, fault email control and sharing changes\", printed on 2026-12-19, found by its headline; printed as a line under it"
+    },
+    {
+      "title": "Measure Salesforce adoption by where users work, not by logins",
+      "url": "https://admin.salesforce.com/blog/2026/salesforce-adoption-beyond-logins-go-where-users-work",
+      "source": "Salesforce Admins Blog",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-18; printed today, having waited its days for room"
+    },
+    {
+      "title": "Connecting a Node.js service to Salesforce with the OAuth JWT bearer flow",
+      "url": "https://dev.to/procyon-vignesh/how-to-connect-a-nodejs-service-to-salesforce-with-the-oauth-jwt-bearer-flow-3lgm",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-18; printed today, having waited its days for room"
+    },
+    {
+      "title": "Bulkifying an Apex Trigger to avoid SOQL and DML governor Limits",
+      "url": "https://dev.to/procyon-vignesh/how-to-bulkify-a-salesforce-apex-trigger-and-stop-hitting-governor-limits-4faa",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-18; printed today, having waited its days for room"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Using maps to look up Records in flow without loops",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Using Opportunity Teams and Splits to settle deal credit before it is disputed",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Replicating Salesforce Data into Snowflake: Load, sync and freshness design",
+      "outcome": "corrected",
+      "reason": "summary: \"cdc\" was removed"
+    },
+    {
+      "title": "Spring '27 brings monthly schedules, Screen panels and easier Flow testing",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 6,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 30559,
+        "output": 6810
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-21T06:32:49.810Z"
+}

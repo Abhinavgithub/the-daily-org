@@ -42,6 +42,10 @@ figure:
     - rocket
     - rocket
 image: https://salesforcebreak.com/wp-content/uploads/2026/12/Gemini_Generated_Image_f74bea8b75f5ee52-1024x576.jpeg
+also:
+  - title: What’s Coming for Salesforce Flow in Spring ‘27
+    url: https://salesforcebreak.com/2026/12/18/spring-27-flows/
+    source: Salesforce Break
 ---
 
 Salesforce has not yet published the official Spring '27 release notes, but preview orgs, product manager posts and the RoadmapExchange give a fair picture of what Flow Builders can expect. The author expects monthly and yearly scheduled flows, with an interval option, a specific day of the month and a last-day-of-month option. Weekly schedules gain more recurrence options, and schedule-triggered flows get a manual batch size setting so large jobs can run in smaller pieces.
