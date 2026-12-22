@@ -5,6 +5,11 @@
     "stages": [
       {
         "place": "sandboxes",
+        "from": "2027-01-09",
+        "to": "2027-01-09"
+      },
+      {
+        "place": "production",
         "from": "2027-02-06",
         "to": "2027-02-06"
       },
@@ -16,12 +21,33 @@
     ]
   },
   {
+    "name": "Summer '27",
+    "who": "orgs",
+    "stages": [
+      {
+        "place": "sandboxes",
+        "from": "2027-05-08",
+        "to": "2027-05-08"
+      },
+      {
+        "place": "production",
+        "from": "2027-06-11",
+        "to": "2027-06-12"
+      }
+    ]
+  },
+  {
     "name": "Winter '28",
     "who": "orgs",
     "stages": [
       {
         "place": "sandboxes",
-        "from": "2027-10-09",
+        "from": "2027-09-04",
+        "to": "2027-09-04"
+      },
+      {
+        "place": "production",
+        "from": "2027-10-08",
         "to": "2027-10-09"
       }
     ]
