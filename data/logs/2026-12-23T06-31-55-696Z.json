@@ -1,0 +1,371 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-23T06:31:55.696Z",
+  "day": "2026-12-23",
+  "seconds": 148,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 9
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 1
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 1
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 0
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 4
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 9
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 1
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 0
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 3
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 0
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 0
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+      "url": "https://www.salesforce.com/blog/agent-swarm/",
+      "source": "Salesforce Blog",
+      "outcome": "dropped",
+      "reason": "none of the paper's keywords"
+    },
+    {
+      "title": "Open Source Salesforce Alternatives: What to Look For",
+      "url": "https://dev.to/mubashira_mubi/open-source-salesforce-alternatives-what-to-look-for-1g33",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Element Groups and collapsible paths for tidier Flow Builder canvases",
+      "url": "https://salesforcebreak.com/2026/12/22/flow-element-groups/",
+      "source": "Salesforce Break",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Spring '27 changes for admins: reporting, dashboards, security and setup",
+      "url": "https://www.salesforceben.com/top-15-salesforce-spring-27-features-for-admins/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Top 15 Salesforce Spring ’27 Features for Admins"
+    },
+    {
+      "title": "Hosted MCP servers versus a local MCP server for Salesforce AI agents",
+      "url": "https://developer.salesforce.com/blogs/2026/12/safer-ai-agents-with-mcp-identity-access-and-tracing",
+      "source": "Salesforce Developers Blog",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Safer AI Agents with MCP, Identity, Access, and Tracing"
+    },
+    {
+      "title": "Building an Agentforce Service Agent that reads uploaded files into Cases",
+      "url": "https://www.infallibletechie.com/2026/12/salesforce-agentforce-service-agent-file-handling.html",
+      "source": "InfallibleTechie",
+      "outcome": "held",
+      "score": 8,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Spring '27 sales updates and the retirements admins must plan for",
+      "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-sales/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 8,
+      "reason": "article title: Top Salesforce Spring ’27 Features for Sales"
+    },
+    {
+      "title": "Chat-Based CRMs Are Here and the Conversation Is Easy",
+      "url": "https://www.salesforce.com/blog/small-business/chat-based-crms-for-small-teams/",
+      "source": "Salesforce Blog",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Spring '27 changes for Service Cloud: SLA alerts, voice calls and Knowledge",
+      "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-service-cloud/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Top Salesforce Spring ’27 Features for Service Cloud"
+    },
+    {
+      "title": "Spring '27 brings ten Flow Builder and Screen Flow changes to know about",
+      "url": "https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Best Slack Apps for Finance Teams",
+      "url": "https://dev.to/antonkorolkov/best-slack-apps-for-finance-teams-1naf",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce Spring ’27 Confirms the End of Agentforce Cloud Branding",
+      "url": "https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/",
+      "source": "Salesforce Ben",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Salesforce Price Books: Keeping Every Quote Honest",
+      "url": "https://dev.to/rohanmehta/salesforce-price-books-keeping-every-quote-honest-42ep",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Salesforce Retires Trailhead GO: Is the Mobile App Era Over?",
+      "url": "https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/",
+      "source": "Salesforce Ben",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Salesforce Managed Services: In-House Team vs a Salesforce Managed Services Provider",
+      "url": "https://dev.to/m_ijaz/salesforce-managed-services-in-house-team-vs-a-salesforce-managed-services-provider-mnf",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 2
+    },
+    {
+      "title": "Salesforce suspends 17 third-party integrations over suspicious token use",
+      "url": "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 7,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "How MCP Apps bring interactive interfaces to AI chat and what Salesforce has committed to",
+      "url": "https://www.salesforceben.com/the-salesforce-professionals-guide-to-mcp-apps/",
+      "source": "Salesforce Ben",
+      "outcome": "held",
+      "score": 6,
+      "reason": "the day had its 4 stories; held for a quieter day"
+    },
+    {
+      "title": "Salesforce Developers Now Rank AI Above Layoffs as Their Top Career Risk",
+      "url": "https://www.salesforceben.com/salesforce-developers-now-rank-ai-above-layoffs-as-their-top-career-risk/",
+      "source": "Salesforce Ben",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Salesforce suspends revenue.io Connected Apps after suspicious activity",
+      "url": "https://status.salesforce.com/generalmessages/20000301",
+      "source": "Salesforce Trust",
+      "outcome": "published",
+      "score": 7,
+      "reason": "printed in the Bulletin as an alert (security advisory), whatever its score"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Salesforce suspends revenue.io Connected Apps after suspicious activity",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Element Groups and Collapsible Paths for tidier Flow Builder canvases",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Spring '27 changes for admins: Reporting, Dashboards, security and Setup",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Hosted MCP servers versus a local MCP Server for Salesforce AI agents",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Building an Agentforce Service Agent that reads uploaded files into Cases",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce spring '27 Sales updates and the retirements admins must plan for",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Spring '27 changes for Service cloud: SLA alerts, Voice Calls and Knowledge",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Spring '27 brings ten Flow Builder and Screen Flow changes to know about",
+      "outcome": "unchanged"
+    },
+    {
+      "title": "Salesforce suspends 17 third-party integrations over suspicious token use",
+      "outcome": "corrected"
+    },
+    {
+      "title": "How MCP Apps bring interactive interfaces to AI chat and what Salesforce has committed to",
+      "outcome": "corrected"
+    }
+  ],
+  "figures": [
+    {
+      "title": "Salesforce spring '27 Sales updates and the retirements admins must plan for",
+      "outcome": "drawn",
+      "kind": "timeline"
+    },
+    {
+      "title": "Spring '27 changes for Service cloud: SLA alerts, Voice Calls and Knowledge",
+      "outcome": "drawn",
+      "kind": "timeline"
+    }
+  ],
+  "model": {
+    "calls": 24,
+    "retries": {
+      "invalid diagram": 2
+    },
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 142293,
+        "output": 21201
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-23T06:34:23.382Z"
+}
