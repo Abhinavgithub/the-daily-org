@@ -4,7 +4,7 @@ original_title: Salesforce Agentforce Service Agent File Handling
 url: https://www.infallibletechie.com/2026/12/salesforce-agentforce-service-agent-file-handling.html
 source: InfallibleTechie
 source_type: community
-date: 2026-12-23
+date: 2026-12-25
 section: agentforce-and-ai
 personas:
   - developer
@@ -39,6 +39,8 @@ figure:
     - search
     - robot
     - database
+held_from: 2026-12-23
+figure_image: /figures/2026-12-25/04-infallibletechie-salesforce-agentforce-service-agent-file-handling.png
 ---
 
 The article walks through a working Agentforce Service Agent that accepts customer files such as VPN logs, screenshots and receipts, and uses them to create support Cases. It explains the supported file types (PNG, JPEG, PDF), the 5 MB per-file limit, the five-files-per-message and ten-files-per-conversation caps, the channels that accept uploads, and the restriction to OpenAI GPT 4.1 at the documented release.

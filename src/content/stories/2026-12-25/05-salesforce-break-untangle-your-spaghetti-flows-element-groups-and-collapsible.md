@@ -4,7 +4,7 @@ original_title: "Untangle Your Spaghetti Flows: Element Groups and Collapsible P
 url: https://salesforcebreak.com/2026/12/22/flow-element-groups/
 source: Salesforce Break
 source_type: community
-date: 2026-12-23
+date: 2026-12-25
 section: flow-and-admin
 personas:
   - admin
@@ -43,6 +43,7 @@ figure:
     - flow
     - layers
 image: https://salesforcebreak.com/wp-content/uploads/2026/12/Salesforce-Flow-Group-Element.webp
+held_from: 2026-12-23
 ---
 
 Large Record-Triggered Flows quickly become hard to read as Decisions, Loops, Assignments and Fault Paths spread across the Auto-Layout canvas. The article argues that breaking everything into Subflows is often excessive for a single Flow, and presents Salesforce's recent canvas tools as a lighter alternative.

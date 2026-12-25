@@ -4,7 +4,7 @@ original_title: "Salesforce to Snowflake Integration, Tested: Formula Fields, De
 url: https://dev.to/techsourabh/salesforce-to-snowflake-integration-tested-formula-fields-deletes-and-api-limits-5ak
 source: dev.to
 source_type: community
-date: 2026-12-22
+date: 2026-12-25
 section: integration
 personas:
   - developer
@@ -40,6 +40,7 @@ figure:
     - clock
     - gear
 image: https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffgaoud6xtnfny70f1669.png
+held_from: 2026-12-22
 ---
 
 The author built a Salesforce to Snowflake pipeline with Estuary's Salesforce connector on a free Developer Edition org, syncing Account, Contact and Opportunity, and ran eight tests in Snowflake. The connector loads existing records once and then polls Salesforce for changes, and with default settings new records, updates, deletes and a new Custom Field arrived about 8 to 10 minutes after they were saved in Salesforce. The author notes the connector's Salesforce access requirements, and that a Developer Edition org worked in practice despite the docs asking for Enterprise-tier access.
