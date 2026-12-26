@@ -4,7 +4,7 @@ original_title: 10 New Salesforce Flow Features in Spring ’27
 url: https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-23
+date: 2026-12-26
 section: flow-and-admin
 personas:
   - admin
@@ -36,6 +36,12 @@ figure:
     - flow
     - clock
 image: https://www.salesforceben.com/wp-content/uploads/2026/12/image-eeb39c74.png
+also:
+  - title: "Salesforce Spring ’27: 10 New Flow Builder Features Every Admin and Architect Should Know"
+    url: https://salesforcecodex.com/salesforce/salesforce-flow-features-spring-27/
+    source: SalesforceCodex
+held_from: 2026-12-23
+figure_image: /figures/2026-12-26/01-salesforce-ben-10-new-salesforce-flow-features-in-spring-27.png
 ---
 
 The author works through ten changes to Salesforce Flow in the Spring '27 release, drawing on the release notes. The first concerns data access: the Get Records element can now output a Map, with one field used as a key, so developers no longer need to loop through a collection to find a record. Scheduling changes follow. Scheduled-Triggered Flows can run up to half a million interviews a day, or 200 times the number of user licenses, whichever is greater, and the shared daily limit for scheduled and asynchronous paths rises to the same figure. Schedules also gain monthly, yearly and custom weekly options, so a flow can be set to run only on certain weekdays without a Formula Field to check the day.

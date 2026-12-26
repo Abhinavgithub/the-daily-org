@@ -4,7 +4,7 @@ original_title: Why Does Salesforce Keep Disabling Third-Party Integrations?
 url: https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-23
+date: 2026-12-26
 section: architecture
 personas:
   - admin
@@ -39,6 +39,7 @@ figure:
     - shield
     - lock
     - plug
+held_from: 2026-12-23
 ---
 
 Between November 10 and December 14, Salesforce issued 17 security advisories about suspending third-party integrations, several of them in the same month. Salesforce says the suspensions are preventive measures taken when activity suggests customer data may be at risk, not evidence of a flaw in its core platform. Third-party apps usually connect through Connected Apps or External Client Apps using OAuth tokens, so a compromised credential could expose many customer orgs through one provider. When a suspension happens, Salesforce revokes access and refresh tokens, blocks new authorizations, and may disable associated managed packages. Customers can be left without contract generation, invoicing or automated data transfers, and restoration depends on the provider completing remediation.

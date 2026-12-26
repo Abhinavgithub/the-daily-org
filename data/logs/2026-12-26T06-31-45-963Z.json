@@ -1,0 +1,247 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-26T06:31:45.963Z",
+  "day": "2026-12-26",
+  "seconds": 64,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 5
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 0
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 1
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 1
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 0
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 1
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 12
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Health-Cloud-Accredited-Professional (AP-211): The Salesforce Health Cloud Exam and How to Pass It",
+      "url": "https://dev.to/study4pass/health-cloud-accredited-professional-ap-211-the-salesforce-health-cloud-exam-and-how-to-pass-it-446n",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce Certified Agentforce Specialist (AI-201) Study Guide (2026): Domain Weights, Core Traps, and Practice Questions",
+      "url": "https://dev.to/juan_7c60262690ae7b4f7f68/salesforce-certified-agentforce-specialist-ai-201-study-guide-2026-domain-weights-core-traps-l7d",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Salesforce ELT: Extract, Load & Transform Salesforce Data",
+      "url": "https://dev.to/rajeev_gupta_388f9db57d79/salesforce-elt-extract-load-transform-salesforce-data-4ofe",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Salesforce Agentforce explained: AI agents that manage your sales conversations",
+      "url": "https://dev.to/kawsarlog/salesforce-agentforce-explained-ai-agents-that-manage-your-sales-conversations-4b7k",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Salesforce Spring ’27: 10 New Flow Builder Features Every Admin and Architect Should Know",
+      "url": "https://salesforcecodex.com/salesforce/salesforce-flow-features-spring-27/",
+      "source": "SalesforceCodex",
+      "outcome": "published",
+      "score": 7,
+      "reason": "the same story as \"Spring '27 brings ten Flow Builder and Screen Flow changes to know about\", found by its headline; printed as a line under it"
+    },
+    {
+      "title": "Salesforce Products: The Catalogue Behind Every Quote",
+      "url": "https://dev.to/rohanmehta/salesforce-products-the-catalogue-behind-every-quote-1o5",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    },
+    {
+      "title": "Best Salesforce Replication Tool in 2026",
+      "url": "https://dev.to/rajeev_gupta_388f9db57d79/best-salesforce-replication-tool-in-2026-4gao",
+      "source": "dev.to",
+      "outcome": "not-relevant",
+      "score": 3
+    },
+    {
+      "title": "Spring '27 brings ten Flow Builder and Screen Flow changes to know about",
+      "url": "https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-23; printed today, having waited its days for room"
+    },
+    {
+      "title": "Salesforce suspends 17 third-party integrations over suspicious token use",
+      "url": "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 7,
+      "reason": "held since 2026-12-23; printed today, having waited its days for room"
+    },
+    {
+      "title": "How MCP Apps bring interactive interfaces to AI chat and what Salesforce has committed to",
+      "url": "https://www.salesforceben.com/the-salesforce-professionals-guide-to-mcp-apps/",
+      "source": "Salesforce Ben",
+      "outcome": "published",
+      "score": 6,
+      "reason": "held since 2026-12-23; printed today, having waited its days for room"
+    }
+  ],
+  "proofread": [],
+  "figures": [],
+  "model": {
+    "calls": 7,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 44535,
+        "output": 5004
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-26T06:32:50.163Z"
+}

@@ -4,7 +4,7 @@ original_title: The Salesforce Professional’s Guide to MCP Apps
 url: https://www.salesforceben.com/the-salesforce-professionals-guide-to-mcp-apps/
 source: Salesforce Ben
 source_type: community
-date: 2026-12-23
+date: 2026-12-26
 section: agentforce-and-ai
 personas:
   - developer
@@ -32,6 +32,7 @@ figure:
     - Resource fetch of the HTML
     - Sandboxed rendering in an iframe
     - Bidirectional communication with host
+held_from: 2026-12-23
 ---
 
 MCP Apps extend the Model Context Protocol so that AI tools can return interactive HTML interfaces, such as dashboards, forms or visualizations, inside a chat or other surface. The article presents them as a step beyond MCP responses that were mostly static text, images or structured data. It argues that MCP Apps stay within the conversation, can call MCP tools for fresh data without the extra APIs and state management a separate web app would need, and can delegate actions to the host's connected abilities.
