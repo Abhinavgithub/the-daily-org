@@ -1,0 +1,219 @@
+{
+  "kind": "pipeline",
+  "ranAt": "2026-12-28T06:31:55.696Z",
+  "day": "2026-12-28",
+  "seconds": 54,
+  "finished": true,
+  "trigger": "workflow_dispatch",
+  "feeds": [
+    {
+      "id": "salesforce-trust",
+      "name": "Salesforce Trust",
+      "items": 5
+    },
+    {
+      "id": "sf-cli",
+      "name": "Salesforce CLI",
+      "items": 0
+    },
+    {
+      "id": "sf-code-analyzer",
+      "name": "Salesforce Code Analyzer",
+      "items": 0
+    },
+    {
+      "id": "lwc",
+      "name": "Lightning Web Components",
+      "items": 0
+    },
+    {
+      "id": "sf-developers",
+      "name": "Salesforce Developers Blog",
+      "items": 1
+    },
+    {
+      "id": "sf-admins",
+      "name": "Salesforce Admins Blog",
+      "items": 0
+    },
+    {
+      "id": "sf-engineering",
+      "name": "Salesforce Engineering",
+      "items": 0
+    },
+    {
+      "id": "sf-architects",
+      "name": "Salesforce Architects",
+      "items": 0
+    },
+    {
+      "id": "sf-news",
+      "name": "Salesforce News",
+      "items": 0
+    },
+    {
+      "id": "sf-blog",
+      "name": "Salesforce Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-ben",
+      "name": "Salesforce Ben",
+      "items": 0
+    },
+    {
+      "id": "andy-in-the-cloud",
+      "name": "Andy in the Cloud",
+      "items": 0
+    },
+    {
+      "id": "beyond-the-cloud",
+      "name": "Beyond the Cloud",
+      "items": 0
+    },
+    {
+      "id": "bob-buzzard",
+      "name": "Bob Buzzard Blog",
+      "items": 0
+    },
+    {
+      "id": "salesforce-time",
+      "name": "Salesforce Time",
+      "items": 1
+    },
+    {
+      "id": "cloud-odyssey",
+      "name": "Cloud Odyssey",
+      "items": 0,
+      "error": "fetch failed (5 attempts: fetch failed, fetch failed, fetch failed, fetch failed, fetch failed)"
+    },
+    {
+      "id": "infallibletechie",
+      "name": "InfallibleTechie",
+      "items": 1
+    },
+    {
+      "id": "salesforcecodex",
+      "name": "SalesforceCodex",
+      "items": 1
+    },
+    {
+      "id": "salesforce-break",
+      "name": "Salesforce Break",
+      "items": 0
+    },
+    {
+      "id": "nebula-consulting",
+      "name": "Nebula Consulting",
+      "items": 0
+    },
+    {
+      "id": "jitendra-zaa",
+      "name": "Jitendra Zaa",
+      "items": 0
+    },
+    {
+      "id": "simplysfdc",
+      "name": "SimplySfdc",
+      "items": 0
+    },
+    {
+      "id": "salesforcedevops-net",
+      "name": "SalesforceDevOps.net",
+      "items": 1
+    },
+    {
+      "id": "dev-to",
+      "name": "dev.to",
+      "items": 10
+    },
+    {
+      "id": "dev-to-agentforce",
+      "name": "dev.to (Agentforce)",
+      "items": 1
+    },
+    {
+      "id": "reddit-salesforce",
+      "name": "r/salesforce",
+      "items": 0,
+      "error": "HTTP 429 (2 attempts: HTTP 404, HTTP 429)"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Slack × Claude Code × Salesforce で作る、AIforce を活用した業務依頼・調整エージェント",
+      "url": "https://developer.salesforce.com/blogs/2026/12/jp-request-coordination-agent-with-slack-claude-code-salesforce",
+      "source": "Salesforce Developers Blog",
+      "outcome": "dropped",
+      "reason": "not in English"
+    },
+    {
+      "title": "Sending texts from Apex without sending them twice",
+      "url": "https://dev.to/prince_6a5fbc059971cef8c8/sending-texts-from-apex-without-sending-them-twice-39nc",
+      "source": "dev.to",
+      "outcome": "published",
+      "score": 6,
+      "reason": "article title: Sending Texts From Apex Without Sending Them Twice"
+    },
+    {
+      "title": "Use the latest alias to keep Salesforce REST API calls on the newest version",
+      "url": "https://www.infallibletechie.com/2026/12/simplify-salesforce-rest-api-version-management.html",
+      "source": "InfallibleTechie",
+      "outcome": "published",
+      "score": 7,
+      "reason": "article title: Simplify Salesforce REST API Version Management"
+    },
+    {
+      "title": "2027: The Year AI Has to Explain Itself",
+      "url": "https://salesforcedevops.net/index.php/2026/12/27/enterprise-ai-predictions-2027/",
+      "source": "SalesforceDevOps.net",
+      "outcome": "not-relevant",
+      "score": 4
+    },
+    {
+      "title": "Salesforce Campaign Influence: Proving Which Marketing Actually Creates Revenue",
+      "url": "https://dev.to/rohanmehta/salesforce-campaign-influence-proving-which-marketing-actually-creates-revenue-38bb",
+      "source": "dev.to",
+      "outcome": "below-threshold",
+      "score": 5,
+      "reason": "scored 5, the threshold is 6; printed in brief"
+    }
+  ],
+  "proofread": [
+    {
+      "title": "Sending texts from Apex without sending them twice",
+      "outcome": "corrected"
+    },
+    {
+      "title": "Use the latest alias to keep Salesforce REST API calls on the newest version",
+      "outcome": "kept",
+      "reason": "summary: \"database\" was removed"
+    }
+  ],
+  "figures": [],
+  "model": {
+    "calls": 5,
+    "retries": {},
+    "usage": {
+      "anthropic/claude-haiku-5.5": {
+        "input": 25227,
+        "output": 4349
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "Release dates",
+      "ok": true
+    },
+    {
+      "name": "The share price",
+      "ok": true
+    },
+    {
+      "name": "Known Issues",
+      "ok": true
+    }
+  ],
+  "statsAt": "2026-12-28T06:32:49.615Z"
+}
